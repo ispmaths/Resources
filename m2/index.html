@@ -138,7 +138,7 @@ const sets=()=>S.set==="all"?P.sets:P.sets.filter(s=>s.key===S.set);
 function chQs(n){const out=[];for(const s of sets()){const c=s.chapters.find(c=>c.n===n);c.qs.forEach((q,i)=>out.push(Object.assign({set:s.key,pos:i+1},q)))}return out}
 function uniq(list){const seen=new Set;return list.filter(q=>!seen.has(q.id)&&seen.add(q.id))}
 function stats(list){let d=0,m=0,got=0,att=0;for(const q of uniq(list)){m+=q.marks;const r=S.q[q.id];if(r&&r.s!=null){d++;got+=r.s;att+=q.marks}}return{c:uniq(list).length,d,m,got,att}}
-const allQs=()=>{let o=[];for(let n=1;n<=8;n++)o=o.concat(chQs(n).map(q=>Object.assign(q,{ch:n})));return o};
+const allQs=()=>{let o=[];for(let n=1;n<=6;n++)o=o.concat(chQs(n).map(q=>Object.assign(q,{ch:n})));return o};
 const title=n=>P.sets[0].chapters[n-1].title;
 const short=p=>p.replace("January","Jan").replace("October","Oct").replace(" (withdrawn paper)"," (withdrawn)");
 const pct=(a,b)=>b?Math.round(100*a/b):0;
@@ -195,7 +195,7 @@ function home(){
     <p>Every past paper question sorted into the six chapters of the M2 textbook. Try a question, check it against the real mark scheme, then record your score so you can see where to focus.</p>
     <div class="stats"><div><b>${t.c}</b><span>questions</span></div><div><b>${t.d}</b><span>attempted</span></div><div><b>${t.att?pct(t.got,t.att)+"%":"–"}</b><span>of marks scored</span></div><div><b>3</b><span>practice mocks</span></div></div>
     <div style="margin-top:22px">${setSeg()}</div></div></section>
-  <main><div class="wrap"><div class="grid">${[1,2,3,4,5,6,7,8].map(n=>{const st=stats(chQs(n));
+  <main><div class="wrap"><div class="grid">${[1,2,3,4,5,6].map(n=>{const st=stats(chQs(n));
     return `<a class="ch" href="#ch-${n}"><div class="num">${n}</div><h3>${esc(title(n))}</h3><small>${st.c} questions · ${st.m} marks</small>
     <div class="bar" title="Attempted"><i class="d" style="width:${pct(st.d,st.c)}%"></i></div>
     <div class="meta"><span>${st.d} of ${st.c} tried</span><span>${st.att?pct(st.got,st.att)+"% of marks":"not started"}</span></div></a>`}).join("")}
@@ -205,7 +205,7 @@ let chFilter="all",chSearch="";
 function chapter(n){
   const list=chQs(n).map(q=>Object.assign(q,{ch:n})),st=stats(list),secs=P.sets[0].chapters[n-1].sections;
   return `<section class="hero"><div class="wrap">
-    <div class="row sp"><a href="#" style="color:#fff;font-weight:600">← All chapters</a><div class="row">${n>1?`<a style="color:#fff" href="#ch-${n-1}">← Ch ${n-1}</a>`:""}${n<8?`<a style="color:#fff" href="#ch-${n+1}">Ch ${n+1} →</a>`:""}</div></div>
+    <div class="row sp"><a href="#" style="color:#fff;font-weight:600">← All chapters</a><div class="row">${n>1?`<a style="color:#fff" href="#ch-${n-1}">← Ch ${n-1}</a>`:""}${n<6?`<a style="color:#fff" href="#ch-${n+1}">Ch ${n+1} →</a>`:""}</div></div>
     <h1 style="margin-top:14px">${n}. ${esc(title(n))}</h1>
     <p>${esc(CH_SPEC[n])}</p>
     <ul class="sections">${secs.map(([a,b])=>`<li style="background:rgba(255,255,255,.14)">${a} ${esc(b)}</li>`).join("")}</ul>
@@ -238,7 +238,7 @@ function practice(){
     <table class="tbl"><tr><th>Question</th><th>Chapter</th><th>Score</th></tr>${PR.list.map(q=>{const r=S.q[q.id]||{};return `<tr><td>${esc(short(q.paper))} ${esc(q.unit)} Q${q.q}</td><td>${q.ch}</td><td>${r.s!=null?r.s:"–"} / ${q.marks}</td></tr>`}).join("")}</table>
     <div class="row" style="margin-top:16px"><button class="pri" id="again">New session</button></div></div></div></main>`}
   return `<main><div class="wrap"><h2>Practice session</h2><p style="color:var(--mut);max-width:62ch">Get a random mix of questions, one at a time. Questions you haven't tried come first.</p>
-    <div class="panel"><h3 style="margin-bottom:10px">Chapters</h3><div class="chips" id="pch">${[1,2,3,4,5,6,7,8].map(n=>`<button data-c="${n}" class="on" aria-pressed="true" style="padding:0 12px">${n}. ${esc(title(n))}</button>`).join("")}</div>
+    <div class="panel"><h3 style="margin-bottom:10px">Chapters</h3><div class="chips" id="pch">${[1,2,3,4,5,6].map(n=>`<button data-c="${n}" class="on" aria-pressed="true" style="padding:0 12px">${n}. ${esc(title(n))}</button>`).join("")}</div>
     <h3 style="margin:18px 0 10px">How many questions</h3><div class="chips" id="pn">${[3,5,8,12].map(k=>`<button data-k="${k}" class="${k===5?"on":""}">${k}</button>`).join("")}</div>
     <h3 style="margin:18px 0 10px">Papers</h3>${setSeg()}
     <h3 style="margin:18px 0 10px">Include</h3><select id="pinc"><option value="todo">Not tried yet first</option><option value="low">Only ones I scored under 70% or marked to revisit</option><option value="any">Anything</option></select>
@@ -280,7 +280,7 @@ function tick(){const el=$("#clock");if(!el||!MK){clearInterval(clockT);return}
   el.textContent=(left<0?"+":"")+h+":"+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");el.style.color=left<0?"var(--red2)":left<6e5?"var(--red2)":""}
 // ------- progress
 function progress(){
-  const rows=[1,2,3,4,5,6,7,8].map(n=>({n,...stats(chQs(n))}));
+  const rows=[1,2,3,4,5,6].map(n=>({n,...stats(chQs(n))}));
   const flagged=uniq(allQs()).filter(q=>(S.q[q.id]||{}).f);
   const weak=rows.filter(r=>r.d>=2).sort((a,b)=>a.got/a.att-b.got/b.att).slice(0,3);
   return `<main><div class="wrap"><h2>My progress</h2><div style="margin:14px 0 20px">${setSeg()}</div>
