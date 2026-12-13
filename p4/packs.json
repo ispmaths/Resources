@@ -1,0 +1,12035 @@
+{
+"sets": [
+{
+"key": "old",
+"label": "C4 & C34 papers (2005\u20132019)",
+"chapters": [
+{
+"n": 1,
+"title": "Proof",
+"sections": [
+[
+"1.1",
+"Proof by contradiction"
+]
+],
+"qs": []
+},
+{
+"n": 2,
+"title": "Partial fractions",
+"sections": [
+[
+"2.1",
+"Partial fractions"
+],
+[
+"2.2",
+"Repeated factors"
+],
+[
+"2.3",
+"Improper fractions"
+]
+],
+"qs": [
+{
+"id": "June 2005|C4 (6666)|3",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2005JuneC4-3q.webp",
+841,
+196
+]
+],
+"mi": [
+[
+"2005JuneC4-3m.webp",
+979,
+542
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|5",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2006JanuaryC4-5q.webp",
+847,
+282
+]
+],
+"mi": [
+[
+"2006JanuaryC4-5m.webp",
+979,
+897
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|2",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2006JuneC4-2q.webp",
+842,
+305
+]
+],
+"mi": [
+[
+"2006JuneC4-2m.webp",
+979,
+3455
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|4",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2007JanuaryC4-4q.webp",
+847,
+337
+]
+],
+"mi": [
+[
+"2007JanuaryC4-4m.webp",
+979,
+3020
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|4",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2007JuneC4-4q.webp",
+842,
+253
+]
+],
+"mi": [
+[
+"2007JuneC4-4m.webp",
+979,
+2413
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|7",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2008JuneC4-7q.webp",
+842,
+288
+]
+],
+"mi": [
+[
+"2008JuneC4-7m.webp",
+979,
+1485
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|3",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2009JuneC4-3q.webp",
+842,
+275
+]
+],
+"mi": [
+[
+"2009JuneC4-3m.webp",
+1009,
+671
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|5",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2010JuneC4-5q.webp",
+842,
+283
+]
+],
+"mi": [
+[
+"2010JuneC4-5m.webp",
+979,
+506
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|3",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2011JanuaryC4-3q.webp",
+844,
+399
+]
+],
+"mi": [
+[
+"2011JanuaryC4-3m.webp",
+979,
+735
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|1",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2011JuneC4-1q.webp",
+844,
+151
+]
+],
+"mi": [
+[
+"2011JuneC4-1m.webp",
+979,
+373
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|8",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2012JanuaryC4-8q.webp",
+844,
+596
+]
+],
+"mi": [
+[
+"2012JanuaryC4-8m.webp",
+979,
+2628
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|1",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2012JuneC4-1q.webp",
+844,
+335
+]
+],
+"mi": [
+[
+"2012JuneC4-1m.webp",
+979,
+680
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|3",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-3q.webp",
+844,
+70
+]
+],
+"mi": [
+[
+"2013JanuaryC4-3m.webp",
+979,
+2062
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|1",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-1q.webp",
+844,
+134
+]
+],
+"mi": [
+[
+"2013JuneRC4-1m.webp",
+979,
+927
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|6",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2013JuneWithdrawnC4-6q.webp",
+894,
+464
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-6m.webp",
+979,
+968
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|2",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2014JanuaryIALC4-2q.webp",
+835,
+380
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-2m.webp",
+980,
+2286
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|4",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2014JuneRC4-4q.webp",
+845,
+800
+]
+],
+"mi": [
+[
+"2014JuneRC4-4m.webp",
+980,
+3033
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|6",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2014JuneC34-6q.webp",
+835,
+358
+]
+],
+"mi": [
+[
+"2014JuneC34-6m.webp",
+1009,
+1473
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|7",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2015JuneC4-7q.webp",
+844,
+655
+]
+],
+"mi": [
+[
+"2015JuneC4-7m.webp",
+980,
+3210
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|2",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2015JuneC34-2q.webp",
+835,
+374
+]
+],
+"mi": [
+[
+"2015JuneC34-2m.webp",
+980,
+2043
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|9",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2016JanuaryC34-9q.webp",
+835,
+288
+]
+],
+"mi": [
+[
+"2016JanuaryC34-9m.webp",
+980,
+1494
+]
+]
+},
+{
+"id": "June 2016|C34 (IAL)|13",
+"paper": "June 2016",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2016JuneC34-13q.webp",
+835,
+874
+]
+],
+"mi": [
+[
+"2016JuneC34-13m.webp",
+1009,
+1843
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|3",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2017JanuaryC34-3q.webp",
+835,
+287
+]
+],
+"mi": [
+[
+"2017JanuaryC34-3m.webp",
+980,
+1189
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|5",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneC34-5q.webp",
+835,
+394
+]
+],
+"mi": [
+[
+"2017JuneC34-5m.webp",
+980,
+1698
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|5",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2018JanuaryC34-5q.webp",
+835,
+258
+]
+],
+"mi": [
+[
+"2018JanuaryC34-5m.webp",
+980,
+1771
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|3",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2018JuneC4-3q.webp",
+835,
+687
+]
+],
+"mi": [
+[
+"2018JuneC4-3m.webp",
+980,
+3603
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|13",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2018JuneC34-13q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2018JuneC34-13m.webp",
+980,
+1506
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|5",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2018OctoberC34-5q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2018OctoberC34-5m.webp",
+980,
+1418
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|2",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2019JanuaryC34-2q.webp",
+835,
+420
+]
+],
+"mi": [
+[
+"2019JanuaryC34-2m.webp",
+980,
+2515
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|11",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2019JuneC34-11q.webp",
+835,
+1097
+]
+],
+"mi": [
+[
+"2019JuneC34-11m.webp",
+980,
+1618
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|6",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"SpecimenC4-6q.webp",
+905,
+320
+]
+],
+"mi": [
+[
+"SpecimenC4-6m.webp",
+979,
+586
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Coordinate geometry in the (x, y) plane",
+"sections": [
+[
+"3.1",
+"Parametric equations"
+],
+[
+"3.2",
+"Using trigonometric identities"
+],
+[
+"3.3",
+"Curve sketching"
+]
+],
+"qs": [
+{
+"id": "June 2005|C4 (6666)|6",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2005JuneC4-6q.webp",
+841,
+381
+]
+],
+"mi": [
+[
+"2005JuneC4-6m.webp",
+979,
+841
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|4",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2006JuneC4-4q.webp",
+842,
+622
+]
+],
+"mi": [
+[
+"2006JuneC4-4m.webp",
+979,
+3597
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|6",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2007JuneC4-6q.webp",
+842,
+373
+]
+],
+"mi": [
+[
+"2007JuneC4-6m.webp",
+979,
+4918
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|7",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2008JanuaryC4-7q.webp",
+842,
+878
+]
+],
+"mi": [
+[
+"2008JanuaryC4-7m.webp",
+979,
+2758
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|5",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2009JuneC4-5q.webp",
+842,
+854
+]
+],
+"mi": [
+[
+"2009JuneC4-5m.webp",
+1009,
+1032
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|6",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2011JanuaryC4-6q.webp",
+844,
+764
+]
+],
+"mi": [
+[
+"2011JanuaryC4-6m.webp",
+979,
+1094
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|6",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2012JuneC4-6q.webp",
+844,
+819
+]
+],
+"mi": [
+[
+"2012JuneC4-6m.webp",
+979,
+881
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|4",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2013JuneC4-4q.webp",
+844,
+426
+]
+],
+"mi": [
+[
+"2013JuneC4-4m.webp",
+979,
+3307
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|3",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2013JuneWithdrawnC4-3q.webp",
+894,
+442
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-3m.webp",
+979,
+1077
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|7",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2013JuneRC4-7q.webp",
+844,
+1225
+]
+],
+"mi": [
+[
+"2013JuneRC4-7m.webp",
+979,
+3405
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|5",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneC4-5q.webp",
+845,
+816
+]
+],
+"mi": [
+[
+"2014JuneC4-5m.webp",
+980,
+1989
+]
+]
+},
+{
+"id": "January 2015|C34 (IAL)|9",
+"paper": "January 2015",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2015JanuaryC34-9q.webp",
+835,
+889
+]
+],
+"mi": [
+[
+"2015JanuaryC34-9m.webp",
+979,
+2263
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|5",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 6,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2015JuneC4-5q.webp",
+844,
+419
+]
+],
+"mi": [
+[
+"2015JuneC4-5m.webp",
+980,
+2887
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|13",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2016JanuaryC34-13q.webp",
+835,
+622
+]
+],
+"mi": [
+[
+"2016JanuaryC34-13m.webp",
+980,
+2253
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|13",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2017JanuaryC34-13q.webp",
+835,
+900
+]
+],
+"mi": [
+[
+"2017JanuaryC34-13m.webp",
+980,
+2028
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|1",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2017JuneC4-1q.webp",
+835,
+489
+]
+],
+"mi": [
+[
+"2017JuneC4-1m.webp",
+980,
+1872
+]
+]
+},
+{
+"id": "October 2017|C34 (IAL)|10",
+"paper": "October 2017",
+"unit": "C34 (IAL)",
+"q": "10",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2017OctoberC34-10q.webp",
+835,
+949
+]
+],
+"mi": [
+[
+"2017OctoberC34-10m.webp",
+980,
+1962
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|11",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2018JanuaryC34-11q.webp",
+835,
+1010
+]
+],
+"mi": [
+[
+"2018JanuaryC34-11m.webp",
+980,
+2319
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|2",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2018JuneC34-2q.webp",
+835,
+373
+]
+],
+"mi": [
+[
+"2018JuneC34-2m.webp",
+980,
+1844
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|3",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2019JuneC34-3q.webp",
+835,
+418
+]
+],
+"mi": [
+[
+"2019JuneC34-3m.webp",
+980,
+1116
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Binomial expansion",
+"sections": [
+[
+"4.1",
+"Expanding (1 + x)\u207f"
+],
+[
+"4.2",
+"Expanding (a + bx)\u207f"
+],
+[
+"4.3",
+"Using partial fractions"
+]
+],
+"qs": [
+{
+"id": "June 2005|C4 (6666)|1",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2005JuneC4-1q.webp",
+841,
+193
+]
+],
+"mi": [
+[
+"2005JuneC4-1m.webp",
+979,
+487
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|5",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2006JanuaryC4-5q.webp",
+847,
+282
+]
+],
+"mi": [
+[
+"2006JanuaryC4-5m.webp",
+979,
+897
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|2",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2006JuneC4-2q.webp",
+842,
+305
+]
+],
+"mi": [
+[
+"2006JuneC4-2m.webp",
+979,
+3455
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|1",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-1q.webp",
+847,
+134
+]
+],
+"mi": [
+[
+"2007JanuaryC4-1m.webp",
+979,
+1729
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|1",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2007JuneC4-1q.webp",
+842,
+157
+]
+],
+"mi": [
+[
+"2007JuneC4-1m.webp",
+979,
+2327
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|2",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2008JanuaryC4-2q.webp",
+842,
+275
+]
+],
+"mi": [
+[
+"2008JanuaryC4-2m.webp",
+979,
+2025
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|5",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2008JuneC4-5q.webp",
+842,
+219
+]
+],
+"mi": [
+[
+"2008JuneC4-5m.webp",
+979,
+1050
+]
+]
+},
+{
+"id": "January 2009|C4 (6666)|3",
+"paper": "January 2009",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2009JanuaryC4-3q.webp",
+842,
+468
+]
+],
+"mi": [
+[
+"2009JanuaryC4-3m.webp",
+979,
+1610
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|1",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2009JuneC4-1q.webp",
+842,
+142
+]
+],
+"mi": [
+[
+"2009JuneC4-1m.webp",
+1009,
+578
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|1",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-1q.webp",
+842,
+349
+]
+],
+"mi": [
+[
+"2010JanuaryC4-1m.webp",
+979,
+447
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|5",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2010JuneC4-5q.webp",
+842,
+283
+]
+],
+"mi": [
+[
+"2010JuneC4-5m.webp",
+979,
+506
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|5",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2011JanuaryC4-5q.webp",
+844,
+494
+]
+],
+"mi": [
+[
+"2011JanuaryC4-5m.webp",
+979,
+704
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|2",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2011JuneC4-2q.webp",
+844,
+168
+]
+],
+"mi": [
+[
+"2011JuneC4-2m.webp",
+979,
+401
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|3",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-3q.webp",
+844,
+488
+]
+],
+"mi": [
+[
+"2012JanuaryC4-3m.webp",
+979,
+2259
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|3",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JuneC4-3q.webp",
+844,
+433
+]
+],
+"mi": [
+[
+"2012JuneC4-3m.webp",
+979,
+532
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|1",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-1q.webp",
+844,
+239
+]
+],
+"mi": [
+[
+"2013JanuaryC4-1m.webp",
+979,
+1428
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|2",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneC4-2q.webp",
+844,
+370
+]
+],
+"mi": [
+[
+"2013JuneC4-2m.webp",
+979,
+3469
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|1",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-1q.webp",
+894,
+374
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-1m.webp",
+979,
+959
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|4",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-4q.webp",
+844,
+316
+]
+],
+"mi": [
+[
+"2013JuneRC4-4m.webp",
+979,
+2230
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|1",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-1q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-1m.webp",
+980,
+3017
+]
+]
+},
+{
+"id": "January 2014|C34 (IAL)|6",
+"paper": "January 2014",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2014JanuaryC34-6q.webp",
+835,
+340
+]
+],
+"mi": [
+[
+"2014JanuaryC34-6m.webp",
+979,
+2076
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|2",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneC4-2q.webp",
+845,
+228
+]
+],
+"mi": [
+[
+"2014JuneC4-2m.webp",
+980,
+1200
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|1",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-1q.webp",
+845,
+422
+]
+],
+"mi": [
+[
+"2014JuneRC4-1m.webp",
+980,
+2650
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|5",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneC34-5q.webp",
+835,
+145
+]
+],
+"mi": [
+[
+"2014JuneC34-5m.webp",
+1009,
+1085
+]
+]
+},
+{
+"id": "January 2015|C34 (IAL)|5",
+"paper": "January 2015",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JanuaryC34-5q.webp",
+835,
+404
+]
+],
+"mi": [
+[
+"2015JanuaryC34-5m.webp",
+979,
+1562
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|1",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JuneC4-1q.webp",
+844,
+483
+]
+],
+"mi": [
+[
+"2015JuneC4-1m.webp",
+980,
+2981
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|2",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JuneC34-2q.webp",
+835,
+374
+]
+],
+"mi": [
+[
+"2015JuneC34-2m.webp",
+980,
+2043
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|1",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2016JanuaryC34-1q.webp",
+835,
+149
+]
+],
+"mi": [
+[
+"2016JanuaryC34-1m.webp",
+980,
+1143
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|1",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneC4-1q.webp",
+835,
+202
+]
+],
+"mi": [
+[
+"2016JuneC4-1m.webp",
+1009,
+2055
+]
+]
+},
+{
+"id": "June 2016|C34 (IAL)|3",
+"paper": "June 2016",
+"unit": "C34 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016JuneC34-3q.webp",
+835,
+520
+]
+],
+"mi": [
+[
+"2016JuneC34-3m.webp",
+1009,
+1027
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|3",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JanuaryC34-3q.webp",
+835,
+287
+]
+],
+"mi": [
+[
+"2017JanuaryC34-3m.webp",
+980,
+1189
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|2",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneC4-2q.webp",
+835,
+428
+]
+],
+"mi": [
+[
+"2017JuneC4-2m.webp",
+980,
+1986
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|4",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneC34-4q.webp",
+835,
+421
+]
+],
+"mi": [
+[
+"2017JuneC34-4m.webp",
+980,
+1770
+]
+]
+},
+{
+"id": "October 2017|C34 (IAL)|7",
+"paper": "October 2017",
+"unit": "C34 (IAL)",
+"q": "7",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017OctoberC34-7q.webp",
+835,
+589
+]
+],
+"mi": [
+[
+"2017OctoberC34-7m.webp",
+980,
+1721
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|2",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JanuaryC34-2q.webp",
+835,
+240
+]
+],
+"mi": [
+[
+"2018JanuaryC34-2m.webp",
+980,
+2246
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|1",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JuneC4-1q.webp",
+835,
+346
+]
+],
+"mi": [
+[
+"2018JuneC4-1m.webp",
+980,
+3337
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|4",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneC34-4q.webp",
+835,
+504
+]
+],
+"mi": [
+[
+"2018JuneC34-4m.webp",
+980,
+1223
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|6",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018OctoberC34-6q.webp",
+835,
+450
+]
+],
+"mi": [
+[
+"2018OctoberC34-6m.webp",
+980,
+2414
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|2",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2019JanuaryC34-2q.webp",
+835,
+420
+]
+],
+"mi": [
+[
+"2019JanuaryC34-2m.webp",
+980,
+2515
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|10",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "10",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2019JuneC34-10q.webp",
+835,
+414
+]
+],
+"mi": [
+[
+"2019JuneC34-10m.webp",
+980,
+1675
+]
+]
+},
+{
+"id": "Specimen paper|C34 (IAL)|4",
+"paper": "Specimen paper",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"SpecimenC34-4q.webp",
+823,
+504
+]
+],
+"mi": [
+[
+"SpecimenC34-4m.webp",
+980,
+915
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|1",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"SpecimenC4-1q.webp",
+905,
+97
+]
+],
+"mi": [
+[
+"SpecimenC4-1m.webp",
+979,
+266
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "Differentiation",
+"sections": [
+[
+"5.1",
+"Parametric differentiation"
+],
+[
+"5.2",
+"Implicit differentiation"
+],
+[
+"5.3",
+"Rates of change"
+]
+],
+"qs": [
+{
+"id": "June 2005|C4 (6666)|2",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JuneC4-2q.webp",
+841,
+167
+]
+],
+"mi": [
+[
+"2005JuneC4-2m.webp",
+979,
+747
+]
+]
+},
+{
+"id": "June 2005|C4 (6666)|6",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2005JuneC4-6q.webp",
+841,
+381
+]
+],
+"mi": [
+[
+"2005JuneC4-6m.webp",
+979,
+841
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|1",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2006JanuaryC4-1q.webp",
+847,
+181
+]
+],
+"mi": [
+[
+"2006JanuaryC4-1m.webp",
+979,
+430
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|1",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2006JuneC4-1q.webp",
+842,
+181
+]
+],
+"mi": [
+[
+"2006JuneC4-1m.webp",
+979,
+3504
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|4",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2006JuneC4-4q.webp",
+842,
+622
+]
+],
+"mi": [
+[
+"2006JuneC4-4m.webp",
+979,
+3597
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|3",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-3q.webp",
+847,
+307
+]
+],
+"mi": [
+[
+"2007JanuaryC4-3m.webp",
+979,
+2520
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|5",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-5q.webp",
+847,
+272
+]
+],
+"mi": [
+[
+"2007JanuaryC4-5m.webp",
+979,
+934
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|6",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-6q.webp",
+847,
+186
+]
+],
+"mi": [
+[
+"2007JanuaryC4-6m.webp",
+979,
+1384
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|6",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2007JuneC4-6q.webp",
+842,
+373
+]
+],
+"mi": [
+[
+"2007JuneC4-6m.webp",
+979,
+4918
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|5",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2008JanuaryC4-5q.webp",
+842,
+227
+]
+],
+"mi": [
+[
+"2008JanuaryC4-5m.webp",
+979,
+2247
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|3",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2008JuneC4-3q.webp",
+842,
+559
+]
+],
+"mi": [
+[
+"2008JuneC4-3m.webp",
+979,
+845
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|4",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2008JuneC4-4q.webp",
+842,
+215
+]
+],
+"mi": [
+[
+"2008JuneC4-4m.webp",
+979,
+1021
+]
+]
+},
+{
+"id": "January 2009|C4 (6666)|1",
+"paper": "January 2009",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2009JanuaryC4-1q.webp",
+842,
+190
+]
+],
+"mi": [
+[
+"2009JanuaryC4-1m.webp",
+979,
+899
+]
+]
+},
+{
+"id": "January 2009|C4 (6666)|5",
+"paper": "January 2009",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2009JanuaryC4-5q.webp",
+842,
+850
+]
+],
+"mi": [
+[
+"2009JanuaryC4-5m.webp",
+979,
+757
+]
+]
+},
+{
+"id": "January 2009|C4 (6666)|7",
+"paper": "January 2009",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2009JanuaryC4-7q.webp",
+842,
+776
+]
+],
+"mi": [
+[
+"2009JanuaryC4-7m.webp",
+979,
+1211
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|4",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2009JuneC4-4q.webp",
+842,
+277
+]
+],
+"mi": [
+[
+"2009JuneC4-4m.webp",
+1009,
+858
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|5",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2009JuneC4-5q.webp",
+842,
+854
+]
+],
+"mi": [
+[
+"2009JuneC4-5m.webp",
+1009,
+1032
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|3",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-3q.webp",
+842,
+388
+]
+],
+"mi": [
+[
+"2010JanuaryC4-3m.webp",
+979,
+516
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|6",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-6q.webp",
+842,
+106
+]
+],
+"mi": [
+[
+"2010JanuaryC4-6m.webp",
+979,
+463
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|3",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2010JuneC4-3q.webp",
+842,
+153
+]
+],
+"mi": [
+[
+"2010JuneC4-3m.webp",
+979,
+301
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|4",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneC4-4q.webp",
+842,
+324
+]
+],
+"mi": [
+[
+"2010JuneC4-4m.webp",
+979,
+447
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|2",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2011JanuaryC4-2q.webp",
+844,
+223
+]
+],
+"mi": [
+[
+"2011JanuaryC4-2m.webp",
+979,
+191
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|3",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2011JuneC4-3q.webp",
+844,
+635
+]
+],
+"mi": [
+[
+"2011JuneC4-3m.webp",
+979,
+336
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|5",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2011JuneC4-5q.webp",
+844,
+142
+]
+],
+"mi": [
+[
+"2011JuneC4-5m.webp",
+979,
+653
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|1",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-1q.webp",
+844,
+230
+]
+],
+"mi": [
+[
+"2012JanuaryC4-1m.webp",
+979,
+1635
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|5",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-5q.webp",
+844,
+671
+]
+],
+"mi": [
+[
+"2012JanuaryC4-5m.webp",
+979,
+1886
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|2",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2012JuneC4-2q.webp",
+844,
+665
+]
+],
+"mi": [
+[
+"2012JuneC4-2m.webp",
+979,
+488
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|5",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2012JuneC4-5q.webp",
+844,
+227
+]
+],
+"mi": [
+[
+"2012JuneC4-5m.webp",
+979,
+829
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|6",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2012JuneC4-6q.webp",
+844,
+819
+]
+],
+"mi": [
+[
+"2012JuneC4-6m.webp",
+979,
+881
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|4",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneC4-4q.webp",
+844,
+426
+]
+],
+"mi": [
+[
+"2013JuneC4-4m.webp",
+979,
+3307
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|7",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JuneC4-7q.webp",
+844,
+369
+]
+],
+"mi": [
+[
+"2013JuneC4-7m.webp",
+979,
+2259
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|2",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-2q.webp",
+844,
+203
+]
+],
+"mi": [
+[
+"2013JuneRC4-2m.webp",
+979,
+1991
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|3",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-3q.webp",
+894,
+442
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-3m.webp",
+979,
+1077
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|5",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-5q.webp",
+894,
+372
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-5m.webp",
+979,
+919
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|3",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-3q.webp",
+835,
+447
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-3m.webp",
+980,
+1421
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|6",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "6",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-6q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-6m.webp",
+980,
+1163
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|7",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-7q.webp",
+835,
+557
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-7m.webp",
+980,
+3512
+]
+]
+},
+{
+"id": "January 2014|C34 (IAL)|5",
+"paper": "January 2014",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2014JanuaryC34-5q.webp",
+835,
+351
+]
+],
+"mi": [
+[
+"2014JanuaryC34-5m.webp",
+979,
+2178
+]
+]
+},
+{
+"id": "January 2014|C34 (IAL)|11",
+"paper": "January 2014",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2014JanuaryC34-11q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2014JanuaryC34-11m.webp",
+979,
+4069
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|1",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneC4-1q.webp",
+845,
+270
+]
+],
+"mi": [
+[
+"2014JuneC4-1m.webp",
+980,
+2295
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|4",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneC4-4q.webp",
+845,
+646
+]
+],
+"mi": [
+[
+"2014JuneC4-4m.webp",
+980,
+1155
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|3",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-3q.webp",
+845,
+188
+]
+],
+"mi": [
+[
+"2014JuneRC4-3m.webp",
+980,
+2235
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|5",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-5q.webp",
+845,
+363
+]
+],
+"mi": [
+[
+"2014JuneRC4-5m.webp",
+980,
+963
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|8",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-8q.webp",
+845,
+1045
+]
+],
+"mi": [
+[
+"2014JuneRC4-8m.webp",
+980,
+3335
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|2",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JuneC34-2q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2014JuneC34-2m.webp",
+1009,
+885
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|8",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneC34-8q.webp",
+835,
+206
+]
+],
+"mi": [
+[
+"2014JuneC34-8m.webp",
+1009,
+738
+]
+]
+},
+{
+"id": "January 2015|C34 (IAL)|6",
+"paper": "January 2015",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JanuaryC34-6q.webp",
+835,
+276
+]
+],
+"mi": [
+[
+"2015JanuaryC34-6m.webp",
+979,
+2225
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|2",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JuneC4-2q.webp",
+844,
+293
+]
+],
+"mi": [
+[
+"2015JuneC4-2m.webp",
+980,
+3285
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|5",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2015JuneC4-5q.webp",
+844,
+419
+]
+],
+"mi": [
+[
+"2015JuneC4-5m.webp",
+980,
+2887
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|1",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JuneC34-1q.webp",
+835,
+326
+]
+],
+"mi": [
+[
+"2015JuneC34-1m.webp",
+980,
+1654
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|9",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2015JuneC34-9q.webp",
+835,
+814
+]
+],
+"mi": [
+[
+"2015JuneC34-9m.webp",
+980,
+1856
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|10",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "10",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2015JuneC34-10q.webp",
+835,
+469
+]
+],
+"mi": [
+[
+"2015JuneC34-10m.webp",
+980,
+2332
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|3",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JanuaryC34-3q.webp",
+835,
+217
+]
+],
+"mi": [
+[
+"2016JanuaryC34-3m.webp",
+980,
+1010
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|13",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2016JanuaryC34-13q.webp",
+835,
+622
+]
+],
+"mi": [
+[
+"2016JanuaryC34-13m.webp",
+980,
+2253
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|3",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016JuneC4-3q.webp",
+835,
+401
+]
+],
+"mi": [
+[
+"2016JuneC4-3m.webp",
+1009,
+2195
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|5",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneC4-5q.webp",
+835,
+820
+]
+],
+"mi": [
+[
+"2016JuneC4-5m.webp",
+1009,
+2028
+]
+]
+},
+{
+"id": "June 2016|C34 (IAL)|2",
+"paper": "June 2016",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneC34-2q.webp",
+835,
+218
+]
+],
+"mi": [
+[
+"2016JuneC34-2m.webp",
+1009,
+1109
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|1",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JanuaryC34-1q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2017JanuaryC34-1m.webp",
+980,
+961
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|13",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2017JanuaryC34-13q.webp",
+835,
+900
+]
+],
+"mi": [
+[
+"2017JanuaryC34-13m.webp",
+980,
+2028
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|1",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneC4-1q.webp",
+835,
+489
+]
+],
+"mi": [
+[
+"2017JuneC4-1m.webp",
+980,
+1872
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|4",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneC4-4q.webp",
+835,
+356
+]
+],
+"mi": [
+[
+"2017JuneC4-4m.webp",
+980,
+2414
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|1",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneC34-1q.webp",
+835,
+178
+]
+],
+"mi": [
+[
+"2017JuneC34-1m.webp",
+980,
+1030
+]
+]
+},
+{
+"id": "October 2017|C34 (IAL)|2",
+"paper": "October 2017",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017OctoberC34-2q.webp",
+835,
+251
+]
+],
+"mi": [
+[
+"2017OctoberC34-2m.webp",
+980,
+2081
+]
+]
+},
+{
+"id": "October 2017|C34 (IAL)|10",
+"paper": "October 2017",
+"unit": "C34 (IAL)",
+"q": "10",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017OctoberC34-10q.webp",
+835,
+949
+]
+],
+"mi": [
+[
+"2017OctoberC34-10m.webp",
+980,
+1962
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|1",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JanuaryC34-1q.webp",
+835,
+273
+]
+],
+"mi": [
+[
+"2018JanuaryC34-1m.webp",
+980,
+1051
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|11",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JanuaryC34-11q.webp",
+835,
+1010
+]
+],
+"mi": [
+[
+"2018JanuaryC34-11m.webp",
+980,
+2319
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|2",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneC4-2q.webp",
+835,
+317
+]
+],
+"mi": [
+[
+"2018JuneC4-2m.webp",
+980,
+3090
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|4",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JuneC4-4q.webp",
+835,
+920
+]
+],
+"mi": [
+[
+"2018JuneC4-4m.webp",
+980,
+1822
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|5",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JuneC4-5q.webp",
+835,
+831
+]
+],
+"mi": [
+[
+"2018JuneC4-5m.webp",
+980,
+1689
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|2",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JuneC34-2q.webp",
+835,
+373
+]
+],
+"mi": [
+[
+"2018JuneC34-2m.webp",
+980,
+1844
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|7",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "7",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2018JuneC34-7q.webp",
+835,
+531
+]
+],
+"mi": [
+[
+"2018JuneC34-7m.webp",
+980,
+1122
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|2",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018OctoberC34-2q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2018OctoberC34-2m.webp",
+980,
+1130
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|4",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2019JanuaryC34-4q.webp",
+835,
+266
+]
+],
+"mi": [
+[
+"2019JanuaryC34-4m.webp",
+980,
+1758
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|8",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2019JanuaryC34-8q.webp",
+835,
+435
+]
+],
+"mi": [
+[
+"2019JanuaryC34-8m.webp",
+980,
+2197
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|3",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2019JuneC34-3q.webp",
+835,
+418
+]
+],
+"mi": [
+[
+"2019JuneC34-3m.webp",
+980,
+1116
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|4",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2019JuneC34-4q.webp",
+835,
+296
+]
+],
+"mi": [
+[
+"2019JuneC34-4m.webp",
+980,
+1533
+]
+]
+},
+{
+"id": "Specimen paper|C34 (IAL)|6",
+"paper": "Specimen paper",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenC34-6q.webp",
+823,
+240
+]
+],
+"mi": [
+[
+"SpecimenC34-6m.webp",
+980,
+1346
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|2",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"SpecimenC4-2q.webp",
+905,
+184
+]
+],
+"mi": [
+[
+"SpecimenC4-2m.webp",
+979,
+213
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|4",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"SpecimenC4-4q.webp",
+905,
+656
+]
+],
+"mi": [
+[
+"SpecimenC4-4m.webp",
+979,
+512
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Integration",
+"sections": [
+[
+"6.1",
+"Area under a parametric curve"
+],
+[
+"6.2",
+"Volumes of revolution around the x-axis"
+],
+[
+"6.3",
+"Integration by substitution"
+],
+[
+"6.4",
+"Integration by parts"
+],
+[
+"6.5",
+"Partial fractions"
+],
+[
+"6.6",
+"Solving differential equations"
+],
+[
+"6.7",
+"Modelling with differential equations"
+]
+],
+"qs": [
+{
+"id": "June 2005|C4 (6666)|3",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2005JuneC4-3q.webp",
+841,
+196
+]
+],
+"mi": [
+[
+"2005JuneC4-3m.webp",
+979,
+542
+]
+]
+},
+{
+"id": "June 2005|C4 (6666)|4",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JuneC4-4q.webp",
+841,
+134
+]
+],
+"mi": [
+[
+"2005JuneC4-4m.webp",
+979,
+522
+]
+]
+},
+{
+"id": "June 2005|C4 (6666)|5",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2005JuneC4-5q.webp",
+841,
+883
+]
+],
+"mi": [
+[
+"2005JuneC4-5m.webp",
+979,
+603
+]
+]
+},
+{
+"id": "June 2005|C4 (6666)|8",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2005JuneC4-8q.webp",
+841,
+615
+]
+],
+"mi": [
+[
+"2005JuneC4-8m.webp",
+979,
+1026
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|3",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2006JanuaryC4-3q.webp",
+847,
+147
+]
+],
+"mi": [
+[
+"2006JanuaryC4-3m.webp",
+979,
+757
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|4",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2006JanuaryC4-4q.webp",
+847,
+555
+]
+],
+"mi": [
+[
+"2006JanuaryC4-4m.webp",
+979,
+599
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|7",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2006JanuaryC4-7q.webp",
+847,
+713
+]
+],
+"mi": [
+[
+"2006JanuaryC4-7m.webp",
+979,
+641
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|8",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2006JanuaryC4-8q.webp",
+847,
+783
+]
+],
+"mi": [
+[
+"2006JanuaryC4-8m.webp",
+979,
+818
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|3",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2006JuneC4-3q.webp",
+842,
+570
+]
+],
+"mi": [
+[
+"2006JuneC4-3m.webp",
+979,
+2445
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|6",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2006JuneC4-6q.webp",
+842,
+992
+]
+],
+"mi": [
+[
+"2006JuneC4-6m.webp",
+979,
+4796
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|7",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2006JuneC4-7q.webp",
+842,
+633
+]
+],
+"mi": [
+[
+"2006JuneC4-7m.webp",
+979,
+3586
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|2",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-2q.webp",
+847,
+960
+]
+],
+"mi": [
+[
+"2007JanuaryC4-2m.webp",
+979,
+1928
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|4",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-4q.webp",
+847,
+337
+]
+],
+"mi": [
+[
+"2007JanuaryC4-4m.webp",
+979,
+3020
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|8",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-8q.webp",
+847,
+569
+]
+],
+"mi": [
+[
+"2007JanuaryC4-8m.webp",
+979,
+1888
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|2",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2007JuneC4-2q.webp",
+842,
+132
+]
+],
+"mi": [
+[
+"2007JuneC4-2m.webp",
+979,
+1189
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|3",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2007JuneC4-3q.webp",
+842,
+135
+]
+],
+"mi": [
+[
+"2007JuneC4-3m.webp",
+979,
+2403
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|4",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2007JuneC4-4q.webp",
+842,
+253
+]
+],
+"mi": [
+[
+"2007JuneC4-4m.webp",
+979,
+2413
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|7",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2007JuneC4-7q.webp",
+842,
+968
+]
+],
+"mi": [
+[
+"2007JuneC4-7m.webp",
+979,
+2502
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|8",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2007JuneC4-8q.webp",
+842,
+839
+]
+],
+"mi": [
+[
+"2007JuneC4-8m.webp",
+979,
+6173
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|3",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2008JanuaryC4-3q.webp",
+842,
+545
+]
+],
+"mi": [
+[
+"2008JanuaryC4-3m.webp",
+979,
+2170
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|4",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2008JanuaryC4-4q.webp",
+842,
+150
+]
+],
+"mi": [
+[
+"2008JanuaryC4-4m.webp",
+979,
+3521
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|7",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2008JanuaryC4-7q.webp",
+842,
+878
+]
+],
+"mi": [
+[
+"2008JanuaryC4-7m.webp",
+979,
+2758
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|8",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2008JanuaryC4-8q.webp",
+842,
+862
+]
+],
+"mi": [
+[
+"2008JanuaryC4-8m.webp",
+979,
+2262
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|2",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2008JuneC4-2q.webp",
+842,
+143
+]
+],
+"mi": [
+[
+"2008JuneC4-2m.webp",
+979,
+1001
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|7",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2008JuneC4-7q.webp",
+842,
+288
+]
+],
+"mi": [
+[
+"2008JuneC4-7m.webp",
+979,
+1485
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|8",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2008JuneC4-8q.webp",
+842,
+965
+]
+],
+"mi": [
+[
+"2008JuneC4-8m.webp",
+979,
+2025
+]
+]
+},
+{
+"id": "January 2009|C4 (6666)|2",
+"paper": "January 2009",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2009JanuaryC4-2q.webp",
+842,
+575
+]
+],
+"mi": [
+[
+"2009JanuaryC4-2m.webp",
+979,
+1079
+]
+]
+},
+{
+"id": "January 2009|C4 (6666)|6",
+"paper": "January 2009",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2009JanuaryC4-6q.webp",
+842,
+357
+]
+],
+"mi": [
+[
+"2009JanuaryC4-6m.webp",
+979,
+1902
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|3",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2009JuneC4-3q.webp",
+842,
+275
+]
+],
+"mi": [
+[
+"2009JuneC4-3m.webp",
+1009,
+671
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|6",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2009JuneC4-6q.webp",
+842,
+678
+]
+],
+"mi": [
+[
+"2009JuneC4-6m.webp",
+1009,
+1005
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|8",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2009JuneC4-8q.webp",
+842,
+918
+]
+],
+"mi": [
+[
+"2009JuneC4-8m.webp",
+1009,
+663
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|2",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-2q.webp",
+842,
+994
+]
+],
+"mi": [
+[
+"2010JanuaryC4-2m.webp",
+979,
+702
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|5",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-5q.webp",
+842,
+290
+]
+],
+"mi": [
+[
+"2010JanuaryC4-5m.webp",
+979,
+596
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|7",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-7q.webp",
+842,
+765
+]
+],
+"mi": [
+[
+"2010JanuaryC4-7m.webp",
+979,
+631
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|8",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-8q.webp",
+842,
+814
+]
+],
+"mi": [
+[
+"2010JanuaryC4-8m.webp",
+979,
+866
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|2",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2010JuneC4-2q.webp",
+842,
+163
+]
+],
+"mi": [
+[
+"2010JuneC4-2m.webp",
+979,
+271
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|6",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneC4-6q.webp",
+842,
+236
+]
+],
+"mi": [
+[
+"2010JuneC4-6m.webp",
+979,
+503
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|8",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2010JuneC4-8q.webp",
+842,
+692
+]
+],
+"mi": [
+[
+"2010JuneC4-8m.webp",
+979,
+735
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|1",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2011JanuaryC4-1q.webp",
+844,
+154
+]
+],
+"mi": [
+[
+"2011JanuaryC4-1m.webp",
+979,
+267
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|3",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2011JanuaryC4-3q.webp",
+844,
+399
+]
+],
+"mi": [
+[
+"2011JanuaryC4-3m.webp",
+979,
+735
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|6",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2011JanuaryC4-6q.webp",
+844,
+764
+]
+],
+"mi": [
+[
+"2011JanuaryC4-6m.webp",
+979,
+1094
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|7",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2011JanuaryC4-7q.webp",
+844,
+524
+]
+],
+"mi": [
+[
+"2011JanuaryC4-7m.webp",
+979,
+648
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|4",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2011JuneC4-4q.webp",
+844,
+1095
+]
+],
+"mi": [
+[
+"2011JuneC4-4m.webp",
+979,
+920
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|7",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2011JuneC4-7q.webp",
+844,
+962
+]
+],
+"mi": [
+[
+"2011JuneC4-7m.webp",
+979,
+829
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|8",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2011JuneC4-8q.webp",
+844,
+289
+]
+],
+"mi": [
+[
+"2011JuneC4-8m.webp",
+979,
+585
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|2",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-2q.webp",
+844,
+133
+]
+],
+"mi": [
+[
+"2012JanuaryC4-2m.webp",
+979,
+1036
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|4",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-4q.webp",
+844,
+725
+]
+],
+"mi": [
+[
+"2012JanuaryC4-4m.webp",
+979,
+1102
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|6",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-6q.webp",
+844,
+1186
+]
+],
+"mi": [
+[
+"2012JanuaryC4-6m.webp",
+979,
+2347
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|8",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-8q.webp",
+844,
+596
+]
+],
+"mi": [
+[
+"2012JanuaryC4-8m.webp",
+979,
+2628
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|1",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2012JuneC4-1q.webp",
+844,
+335
+]
+],
+"mi": [
+[
+"2012JuneC4-1m.webp",
+979,
+680
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|4",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2012JuneC4-4q.webp",
+844,
+148
+]
+],
+"mi": [
+[
+"2012JuneC4-4m.webp",
+979,
+437
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|7",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2012JuneC4-7q.webp",
+844,
+824
+]
+],
+"mi": [
+[
+"2012JuneC4-7m.webp",
+979,
+701
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|2",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-2q.webp",
+844,
+286
+]
+],
+"mi": [
+[
+"2013JanuaryC4-2m.webp",
+979,
+1821
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|4",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-4q.webp",
+844,
+882
+]
+],
+"mi": [
+[
+"2013JanuaryC4-4m.webp",
+979,
+3282
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|5",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-5q.webp",
+844,
+954
+]
+],
+"mi": [
+[
+"2013JanuaryC4-5m.webp",
+979,
+4360
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|6",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-6q.webp",
+844,
+772
+]
+],
+"mi": [
+[
+"2013JanuaryC4-6m.webp",
+979,
+1771
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|8",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-8q.webp",
+844,
+558
+]
+],
+"mi": [
+[
+"2013JanuaryC4-8m.webp",
+979,
+3534
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|1",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JuneC4-1q.webp",
+844,
+134
+]
+],
+"mi": [
+[
+"2013JuneC4-1m.webp",
+979,
+1078
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|3",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JuneC4-3q.webp",
+844,
+1139
+]
+],
+"mi": [
+[
+"2013JuneC4-3m.webp",
+979,
+1554
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|5",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneC4-5q.webp",
+844,
+313
+]
+],
+"mi": [
+[
+"2013JuneC4-5m.webp",
+979,
+1816
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|6",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneC4-6q.webp",
+844,
+517
+]
+],
+"mi": [
+[
+"2013JuneC4-6m.webp",
+979,
+3447
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|2",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-2q.webp",
+894,
+1140
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-2m.webp",
+979,
+1082
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|3",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-3q.webp",
+844,
+215
+]
+],
+"mi": [
+[
+"2013JuneRC4-3m.webp",
+979,
+1281
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|5",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-5q.webp",
+844,
+907
+]
+],
+"mi": [
+[
+"2013JuneRC4-5m.webp",
+979,
+2122
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|6",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-6q.webp",
+894,
+464
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-6m.webp",
+979,
+968
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|7",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-7q.webp",
+844,
+1225
+]
+],
+"mi": [
+[
+"2013JuneRC4-7m.webp",
+979,
+3405
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|7",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-7q.webp",
+894,
+1011
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-7m.webp",
+979,
+1192
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|8",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-8q.webp",
+844,
+634
+]
+],
+"mi": [
+[
+"2013JuneRC4-8m.webp",
+979,
+3984
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|8",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-8q.webp",
+894,
+1045
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-8m.webp",
+979,
+1646
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|2",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-2q.webp",
+835,
+380
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-2m.webp",
+980,
+2286
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|4",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-4q.webp",
+835,
+1170
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-4m.webp",
+980,
+2387
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|5",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-5q.webp",
+835,
+210
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-5m.webp",
+980,
+1138
+]
+]
+},
+{
+"id": "January 2014|C34 (IAL)|9",
+"paper": "January 2014",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2014JanuaryC34-9q.webp",
+835,
+536
+]
+],
+"mi": [
+[
+"2014JanuaryC34-9m.webp",
+979,
+2362
+]
+]
+},
+{
+"id": "January 2014|C34 (IAL)|12",
+"paper": "January 2014",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JanuaryC34-12q.webp",
+835,
+933
+]
+],
+"mi": [
+[
+"2014JanuaryC34-12m.webp",
+979,
+3554
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|3",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JuneC4-3q.webp",
+845,
+1130
+]
+],
+"mi": [
+[
+"2014JuneC4-3m.webp",
+980,
+2320
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|6",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneC4-6q.webp",
+845,
+406
+]
+],
+"mi": [
+[
+"2014JuneC4-6m.webp",
+980,
+2385
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|7",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2014JuneC4-7q.webp",
+845,
+986
+]
+],
+"mi": [
+[
+"2014JuneC4-7m.webp",
+980,
+3371
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|2",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-2q.webp",
+845,
+1014
+]
+],
+"mi": [
+[
+"2014JuneRC4-2m.webp",
+980,
+1801
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|4",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-4q.webp",
+845,
+800
+]
+],
+"mi": [
+[
+"2014JuneRC4-4m.webp",
+980,
+3033
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|7",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-7q.webp",
+845,
+643
+]
+],
+"mi": [
+[
+"2014JuneRC4-7m.webp",
+980,
+1950
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|6",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneC34-6q.webp",
+835,
+358
+]
+],
+"mi": [
+[
+"2014JuneC34-6m.webp",
+1009,
+1473
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|9",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JuneC34-9q.webp",
+835,
+772
+]
+],
+"mi": [
+[
+"2014JuneC34-9m.webp",
+1009,
+1364
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|12",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneC34-12q.webp",
+835,
+770
+]
+],
+"mi": [
+[
+"2014JuneC34-12m.webp",
+1009,
+1100
+]
+]
+},
+{
+"id": "January 2015|C34 (IAL)|4",
+"paper": "January 2015",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JanuaryC34-4q.webp",
+835,
+139
+]
+],
+"mi": [
+[
+"2015JanuaryC34-4m.webp",
+979,
+1119
+]
+]
+},
+{
+"id": "January 2015|C34 (IAL)|9",
+"paper": "January 2015",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2015JanuaryC34-9q.webp",
+835,
+889
+]
+],
+"mi": [
+[
+"2015JanuaryC34-9m.webp",
+979,
+2263
+]
+]
+},
+{
+"id": "January 2015|C34 (IAL)|12",
+"paper": "January 2015",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2015JanuaryC34-12q.webp",
+835,
+1195
+]
+],
+"mi": [
+[
+"2015JanuaryC34-12m.webp",
+979,
+2034
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|3",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JuneC4-3q.webp",
+844,
+949
+]
+],
+"mi": [
+[
+"2015JuneC4-3m.webp",
+980,
+1869
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|6",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JuneC4-6q.webp",
+844,
+795
+]
+],
+"mi": [
+[
+"2015JuneC4-6m.webp",
+980,
+2252
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|7",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2015JuneC4-7q.webp",
+844,
+655
+]
+],
+"mi": [
+[
+"2015JuneC4-7m.webp",
+980,
+3210
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|8",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneC4-8q.webp",
+844,
+954
+]
+],
+"mi": [
+[
+"2015JuneC4-8m.webp",
+980,
+4323
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|8",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneC34-8q.webp",
+835,
+367
+]
+],
+"mi": [
+[
+"2015JuneC34-8m.webp",
+980,
+2395
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|13",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2015JuneC34-13q.webp",
+835,
+1074
+]
+],
+"mi": [
+[
+"2015JuneC34-13m.webp",
+980,
+2957
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|4",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JanuaryC34-4q.webp",
+835,
+1111
+]
+],
+"mi": [
+[
+"2016JanuaryC34-4m.webp",
+980,
+1180
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|8",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016JanuaryC34-8q.webp",
+835,
+267
+]
+],
+"mi": [
+[
+"2016JanuaryC34-8m.webp",
+980,
+2341
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|9",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JanuaryC34-9q.webp",
+835,
+288
+]
+],
+"mi": [
+[
+"2016JanuaryC34-9m.webp",
+980,
+1494
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|2",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016JuneC4-2q.webp",
+835,
+959
+]
+],
+"mi": [
+[
+"2016JuneC4-2m.webp",
+1009,
+2199
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|4",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JuneC4-4q.webp",
+835,
+417
+]
+],
+"mi": [
+[
+"2016JuneC4-4m.webp",
+1009,
+2408
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|6",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2016JuneC4-6q.webp",
+835,
+531
+]
+],
+"mi": [
+[
+"2016JuneC4-6m.webp",
+1009,
+4565
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|7",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2016JuneC4-7q.webp",
+835,
+1016
+]
+],
+"mi": [
+[
+"2016JuneC4-7m.webp",
+1009,
+2160
+]
+]
+},
+{
+"id": "June 2016|C34 (IAL)|5",
+"paper": "June 2016",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneC34-5q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2016JuneC34-5m.webp",
+1009,
+1530
+]
+]
+},
+{
+"id": "June 2016|C34 (IAL)|12",
+"paper": "June 2016",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016JuneC34-12q.webp",
+835,
+983
+]
+],
+"mi": [
+[
+"2016JuneC34-12m.webp",
+1009,
+1232
+]
+]
+},
+{
+"id": "June 2016|C34 (IAL)|13",
+"paper": "June 2016",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2016JuneC34-13q.webp",
+835,
+874
+]
+],
+"mi": [
+[
+"2016JuneC34-13m.webp",
+1009,
+1843
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|5",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JanuaryC34-5q.webp",
+835,
+1122
+]
+],
+"mi": [
+[
+"2017JanuaryC34-5m.webp",
+980,
+1259
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|9",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JanuaryC34-9q.webp",
+835,
+876
+]
+],
+"mi": [
+[
+"2017JanuaryC34-9m.webp",
+980,
+1942
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|12",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JanuaryC34-12q.webp",
+835,
+863
+]
+],
+"mi": [
+[
+"2017JanuaryC34-12m.webp",
+980,
+1259
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|3",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2017JuneC4-3q.webp",
+835,
+1132
+]
+],
+"mi": [
+[
+"2017JuneC4-3m.webp",
+980,
+4004
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|5",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneC4-5q.webp",
+835,
+678
+]
+],
+"mi": [
+[
+"2017JuneC4-5m.webp",
+980,
+2259
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|7",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneC4-7q.webp",
+835,
+1021
+]
+],
+"mi": [
+[
+"2017JuneC4-7m.webp",
+980,
+1524
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|8",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2017JuneC4-8q.webp",
+835,
+983
+]
+],
+"mi": [
+[
+"2017JuneC4-8m.webp",
+980,
+3577
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|2",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneC34-2q.webp",
+835,
+146
+]
+],
+"mi": [
+[
+"2017JuneC34-2m.webp",
+980,
+1681
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|8",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneC34-8q.webp",
+835,
+831
+]
+],
+"mi": [
+[
+"2017JuneC34-8m.webp",
+980,
+1457
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|12",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JuneC34-12q.webp",
+835,
+1057
+]
+],
+"mi": [
+[
+"2017JuneC34-12m.webp",
+980,
+1975
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|14",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "14",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2017JuneC34-14q.webp",
+835,
+1023
+]
+],
+"mi": [
+[
+"2017JuneC34-14m.webp",
+980,
+2380
+]
+]
+},
+{
+"id": "October 2017|C34 (IAL)|8",
+"paper": "October 2017",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017OctoberC34-8q.webp",
+835,
+154
+]
+],
+"mi": [
+[
+"2017OctoberC34-8m.webp",
+980,
+1018
+]
+]
+},
+{
+"id": "October 2017|C34 (IAL)|11",
+"paper": "October 2017",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017OctoberC34-11q.webp",
+835,
+675
+]
+],
+"mi": [
+[
+"2017OctoberC34-11m.webp",
+980,
+2876
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|5",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JanuaryC34-5q.webp",
+835,
+258
+]
+],
+"mi": [
+[
+"2018JanuaryC34-5m.webp",
+980,
+1771
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|6",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2018JanuaryC34-6q.webp",
+835,
+793
+]
+],
+"mi": [
+[
+"2018JanuaryC34-6m.webp",
+980,
+1016
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|14",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "14",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JanuaryC34-14q.webp",
+835,
+955
+]
+],
+"mi": [
+[
+"2018JanuaryC34-14m.webp",
+980,
+2328
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|3",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2018JuneC4-3q.webp",
+835,
+687
+]
+],
+"mi": [
+[
+"2018JuneC4-3m.webp",
+980,
+3603
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|6",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JuneC4-6q.webp",
+835,
+222
+]
+],
+"mi": [
+[
+"2018JuneC4-6m.webp",
+980,
+1565
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|8",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneC4-8q.webp",
+835,
+748
+]
+],
+"mi": [
+[
+"2018JuneC4-8m.webp",
+980,
+3748
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|1",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JuneC34-1q.webp",
+835,
+275
+]
+],
+"mi": [
+[
+"2018JuneC34-1m.webp",
+980,
+2488
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|9",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JuneC34-9q.webp",
+835,
+857
+]
+],
+"mi": [
+[
+"2018JuneC34-9m.webp",
+980,
+2510
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|11",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneC34-11q.webp",
+835,
+799
+]
+],
+"mi": [
+[
+"2018JuneC34-11m.webp",
+980,
+2149
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|13",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018JuneC34-13q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2018JuneC34-13m.webp",
+980,
+1506
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|5",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018OctoberC34-5q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2018OctoberC34-5m.webp",
+980,
+1418
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|8",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018OctoberC34-8q.webp",
+835,
+353
+]
+],
+"mi": [
+[
+"2018OctoberC34-8m.webp",
+980,
+1975
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|12",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018OctoberC34-12q.webp",
+835,
+852
+]
+],
+"mi": [
+[
+"2018OctoberC34-12m.webp",
+980,
+2741
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|13",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018OctoberC34-13q.webp",
+835,
+681
+]
+],
+"mi": [
+[
+"2018OctoberC34-13m.webp",
+980,
+2022
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|7",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2019JanuaryC34-7q.webp",
+835,
+805
+]
+],
+"mi": [
+[
+"2019JanuaryC34-7m.webp",
+980,
+2492
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|9",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2019JanuaryC34-9q.webp",
+835,
+1053
+]
+],
+"mi": [
+[
+"2019JanuaryC34-9m.webp",
+980,
+1277
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|10",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "10",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2019JanuaryC34-10q.webp",
+835,
+1084
+]
+],
+"mi": [
+[
+"2019JanuaryC34-10m.webp",
+980,
+2522
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|2",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2019JuneC34-2q.webp",
+835,
+281
+]
+],
+"mi": [
+[
+"2019JuneC34-2m.webp",
+980,
+1354
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|11",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2019JuneC34-11q.webp",
+835,
+1097
+]
+],
+"mi": [
+[
+"2019JuneC34-11m.webp",
+980,
+1618
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|13",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "13",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2019JuneC34-13q.webp",
+835,
+1047
+]
+],
+"mi": [
+[
+"2019JuneC34-13m.webp",
+980,
+3583
+]
+]
+},
+{
+"id": "Specimen paper|C34 (IAL)|3",
+"paper": "Specimen paper",
+"unit": "C34 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"SpecimenC34-3q.webp",
+823,
+115
+]
+],
+"mi": [
+[
+"SpecimenC34-3m.webp",
+980,
+309
+]
+]
+},
+{
+"id": "Specimen paper|C34 (IAL)|10",
+"paper": "Specimen paper",
+"unit": "C34 (IAL)",
+"q": "10",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"SpecimenC34-10q.webp",
+823,
+943
+]
+],
+"mi": [
+[
+"SpecimenC34-10m.webp",
+980,
+1347
+]
+]
+},
+{
+"id": "Specimen paper|C34 (IAL)|11",
+"paper": "Specimen paper",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenC34-11q.webp",
+823,
+521
+]
+],
+"mi": [
+[
+"SpecimenC34-11m.webp",
+980,
+1237
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|3",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"SpecimenC4-3q.webp",
+905,
+147
+]
+],
+"mi": [
+[
+"SpecimenC4-3m.webp",
+979,
+394
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|6",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"SpecimenC4-6q.webp",
+905,
+320
+]
+],
+"mi": [
+[
+"SpecimenC4-6m.webp",
+979,
+586
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|7",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenC4-7q.webp",
+905,
+671
+]
+],
+"mi": [
+[
+"SpecimenC4-7m.webp",
+979,
+421
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|8",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"SpecimenC4-8q.webp",
+905,
+464
+]
+],
+"mi": [
+[
+"SpecimenC4-8m.webp",
+979,
+678
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Vectors",
+"sections": [
+[
+"7.1",
+"Vectors"
+],
+[
+"7.2",
+"Representing vectors"
+],
+[
+"7.3",
+"Magnitude and direction"
+],
+[
+"7.4",
+"Vectors in 3D"
+],
+[
+"7.5",
+"Geometric problems in 2D"
+],
+[
+"7.6",
+"Geometric problems in 3D"
+],
+[
+"7.7",
+"Position vectors"
+],
+[
+"7.8",
+"3D coordinates"
+],
+[
+"7.9",
+"Equation of a line in 3D"
+],
+[
+"7.10",
+"Points of intersection"
+],
+[
+"7.11",
+"Scalar product"
+]
+],
+"qs": [
+{
+"id": "June 2005|C4 (6666)|7",
+"paper": "June 2005",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2005JuneC4-7q.webp",
+841,
+830
+]
+],
+"mi": [
+[
+"2005JuneC4-7m.webp",
+979,
+732
+]
+]
+},
+{
+"id": "January 2006|C4 (6666)|6",
+"paper": "January 2006",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2006JanuaryC4-6q.webp",
+847,
+506
+]
+],
+"mi": [
+[
+"2006JanuaryC4-6m.webp",
+979,
+575
+]
+]
+},
+{
+"id": "June 2006|C4 (6666)|5",
+"paper": "June 2006",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2006JuneC4-5q.webp",
+842,
+402
+]
+],
+"mi": [
+[
+"2006JuneC4-5m.webp",
+979,
+3608
+]
+]
+},
+{
+"id": "January 2007|C4 (6666)|7",
+"paper": "January 2007",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2007JanuaryC4-7q.webp",
+847,
+457
+]
+],
+"mi": [
+[
+"2007JanuaryC4-7m.webp",
+979,
+5541
+]
+]
+},
+{
+"id": "June 2007|C4 (6666)|5",
+"paper": "June 2007",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2007JuneC4-5q.webp",
+842,
+436
+]
+],
+"mi": [
+[
+"2007JuneC4-5m.webp",
+979,
+4959
+]
+]
+},
+{
+"id": "January 2008|C4 (6666)|6",
+"paper": "January 2008",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2008JanuaryC4-6q.webp",
+842,
+447
+]
+],
+"mi": [
+[
+"2008JanuaryC4-6m.webp",
+979,
+3394
+]
+]
+},
+{
+"id": "June 2008|C4 (6666)|6",
+"paper": "June 2008",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2008JuneC4-6q.webp",
+842,
+569
+]
+],
+"mi": [
+[
+"2008JuneC4-6m.webp",
+979,
+2189
+]
+]
+},
+{
+"id": "January 2009|C4 (6666)|4",
+"paper": "January 2009",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2009JanuaryC4-4q.webp",
+842,
+708
+]
+],
+"mi": [
+[
+"2009JanuaryC4-4m.webp",
+979,
+1665
+]
+]
+},
+{
+"id": "June 2009|C4 (6666)|7",
+"paper": "June 2009",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2009JuneC4-7q.webp",
+842,
+569
+]
+],
+"mi": [
+[
+"2009JuneC4-7m.webp",
+1009,
+1003
+]
+]
+},
+{
+"id": "January 2010|C4 (6666)|4",
+"paper": "January 2010",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2010JanuaryC4-4q.webp",
+842,
+911
+]
+],
+"mi": [
+[
+"2010JanuaryC4-4m.webp",
+979,
+876
+]
+]
+},
+{
+"id": "June 2010|C4 (6666)|7",
+"paper": "June 2010",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2010JuneC4-7q.webp",
+842,
+524
+]
+],
+"mi": [
+[
+"2010JuneC4-7m.webp",
+979,
+935
+]
+]
+},
+{
+"id": "January 2011|C4 (6666)|4",
+"paper": "January 2011",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2011JanuaryC4-4q.webp",
+844,
+424
+]
+],
+"mi": [
+[
+"2011JanuaryC4-4m.webp",
+979,
+562
+]
+]
+},
+{
+"id": "June 2011|C4 (6666)|6",
+"paper": "June 2011",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2011JuneC4-6q.webp",
+844,
+620
+]
+],
+"mi": [
+[
+"2011JuneC4-6m.webp",
+979,
+984
+]
+]
+},
+{
+"id": "January 2012|C4 (6666)|7",
+"paper": "January 2012",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2012JanuaryC4-7q.webp",
+844,
+669
+]
+],
+"mi": [
+[
+"2012JanuaryC4-7m.webp",
+979,
+3154
+]
+]
+},
+{
+"id": "June 2012|C4 (6666)|8",
+"paper": "June 2012",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2012JuneC4-8q.webp",
+844,
+426
+]
+],
+"mi": [
+[
+"2012JuneC4-8m.webp",
+979,
+992
+]
+]
+},
+{
+"id": "January 2013|C4 (6666)|7",
+"paper": "January 2013",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2013JanuaryC4-7q.webp",
+844,
+496
+]
+],
+"mi": [
+[
+"2013JanuaryC4-7m.webp",
+979,
+3326
+]
+]
+},
+{
+"id": "June 2013|C4 (6666)|8",
+"paper": "June 2013",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneC4-8q.webp",
+844,
+472
+]
+],
+"mi": [
+[
+"2013JuneC4-8m.webp",
+979,
+5073
+]
+]
+},
+{
+"id": "June 2013 (withdrawn)|C4 (6666)|4",
+"paper": "June 2013 (withdrawn)",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneWithdrawnC4-4q.webp",
+894,
+878
+]
+],
+"mi": [
+[
+"2013JuneWithdrawnC4-4m.webp",
+979,
+1954
+]
+]
+},
+{
+"id": "June 2013 (R)|C4 (6666)|6",
+"paper": "June 2013 (R)",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JuneRC4-6q.webp",
+844,
+695
+]
+],
+"mi": [
+[
+"2013JuneRC4-6m.webp",
+979,
+3093
+]
+]
+},
+{
+"id": "January 2014|C4 (IAL)|8",
+"paper": "January 2014",
+"unit": "C4 (IAL)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALC4-8q.webp",
+835,
+912
+]
+],
+"mi": [
+[
+"2014JanuaryIALC4-8m.webp",
+980,
+3160
+]
+]
+},
+{
+"id": "January 2014|C34 (IAL)|10",
+"paper": "January 2014",
+"unit": "C34 (IAL)",
+"q": "10",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JanuaryC34-10q.webp",
+835,
+496
+]
+],
+"mi": [
+[
+"2014JanuaryC34-10m.webp",
+979,
+2111
+]
+]
+},
+{
+"id": "June 2014|C4 (6666)|8",
+"paper": "June 2014",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2014JuneC4-8q.webp",
+845,
+972
+]
+],
+"mi": [
+[
+"2014JuneC4-8m.webp",
+980,
+4640
+]
+]
+},
+{
+"id": "June 2014 (R)|C4 (6666)|6",
+"paper": "June 2014 (R)",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneRC4-6q.webp",
+845,
+667
+]
+],
+"mi": [
+[
+"2014JuneRC4-6m.webp",
+980,
+3370
+]
+]
+},
+{
+"id": "June 2014|C34 (IAL)|14",
+"paper": "June 2014",
+"unit": "C34 (IAL)",
+"q": "14",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneC34-14q.webp",
+835,
+790
+]
+],
+"mi": [
+[
+"2014JuneC34-14m.webp",
+1009,
+3833
+]
+]
+},
+{
+"id": "January 2015|C34 (IAL)|11",
+"paper": "January 2015",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2015JanuaryC34-11q.webp",
+835,
+784
+]
+],
+"mi": [
+[
+"2015JanuaryC34-11m.webp",
+979,
+2305
+]
+]
+},
+{
+"id": "June 2015|C4 (6666)|4",
+"paper": "June 2015",
+"unit": "C4 (6666)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JuneC4-4q.webp",
+844,
+633
+]
+],
+"mi": [
+[
+"2015JuneC4-4m.webp",
+980,
+3309
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|4",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneC34-4q.webp",
+835,
+552
+]
+],
+"mi": [
+[
+"2015JuneC34-4m.webp",
+980,
+1835
+]
+]
+},
+{
+"id": "June 2015|C34 (IAL)|12",
+"paper": "June 2015",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneC34-12q.webp",
+835,
+553
+]
+],
+"mi": [
+[
+"2015JuneC34-12m.webp",
+980,
+3161
+]
+]
+},
+{
+"id": "January 2016|C34 (IAL)|12",
+"paper": "January 2016",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2016JanuaryC34-12q.webp",
+835,
+599
+]
+],
+"mi": [
+[
+"2016JanuaryC34-12m.webp",
+980,
+2413
+]
+]
+},
+{
+"id": "June 2016|C4 (6666)|8",
+"paper": "June 2016",
+"unit": "C4 (6666)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2016JuneC4-8q.webp",
+835,
+984
+]
+],
+"mi": [
+[
+"2016JuneC4-8m.webp",
+1009,
+3113
+]
+]
+},
+{
+"id": "June 2016|C34 (IAL)|11",
+"paper": "June 2016",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2016JuneC34-11q.webp",
+835,
+751
+]
+],
+"mi": [
+[
+"2016JuneC34-11m.webp",
+1009,
+2161
+]
+]
+},
+{
+"id": "January 2017|C34 (IAL)|14",
+"paper": "January 2017",
+"unit": "C34 (IAL)",
+"q": "14",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017JanuaryC34-14q.webp",
+835,
+520
+]
+],
+"mi": [
+[
+"2017JanuaryC34-14m.webp",
+980,
+1207
+]
+]
+},
+{
+"id": "June 2017|C4 (6666)|6",
+"paper": "June 2017",
+"unit": "C4 (6666)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017JuneC4-6q.webp",
+835,
+837
+]
+],
+"mi": [
+[
+"2017JuneC4-6m.webp",
+980,
+4652
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|6",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneC34-6q.webp",
+835,
+277
+]
+],
+"mi": [
+[
+"2017JuneC34-6m.webp",
+980,
+1139
+]
+]
+},
+{
+"id": "June 2017|C34 (IAL)|9",
+"paper": "June 2017",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneC34-9q.webp",
+835,
+707
+]
+],
+"mi": [
+[
+"2017JuneC34-9m.webp",
+980,
+1667
+]
+]
+},
+{
+"id": "October 2017|C34 (IAL)|12",
+"paper": "October 2017",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017OctoberC34-12q.webp",
+835,
+680
+]
+],
+"mi": [
+[
+"2017OctoberC34-12m.webp",
+980,
+2401
+]
+]
+},
+{
+"id": "January 2018|C34 (IAL)|7",
+"paper": "January 2018",
+"unit": "C34 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JanuaryC34-7q.webp",
+835,
+570
+]
+],
+"mi": [
+[
+"2018JanuaryC34-7m.webp",
+980,
+2302
+]
+]
+},
+{
+"id": "June 2018|C4 (6666)|7",
+"paper": "June 2018",
+"unit": "C4 (6666)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2018JuneC4-7q.webp",
+835,
+740
+]
+],
+"mi": [
+[
+"2018JuneC4-7m.webp",
+980,
+4982
+]
+]
+},
+{
+"id": "June 2018|C34 (IAL)|8",
+"paper": "June 2018",
+"unit": "C34 (IAL)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018JuneC34-8q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2018JuneC34-8m.webp",
+980,
+2270
+]
+]
+},
+{
+"id": "October 2018|C34 (IAL)|11",
+"paper": "October 2018",
+"unit": "C34 (IAL)",
+"q": "11",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018OctoberC34-11q.webp",
+835,
+766
+]
+],
+"mi": [
+[
+"2018OctoberC34-11m.webp",
+980,
+2520
+]
+]
+},
+{
+"id": "January 2019|C34 (IAL)|6",
+"paper": "January 2019",
+"unit": "C34 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2019JanuaryC34-6q.webp",
+835,
+449
+]
+],
+"mi": [
+[
+"2019JanuaryC34-6m.webp",
+980,
+4065
+]
+]
+},
+{
+"id": "June 2019|C34 (IAL)|12",
+"paper": "June 2019",
+"unit": "C34 (IAL)",
+"q": "12",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2019JuneC34-12q.webp",
+835,
+639
+]
+],
+"mi": [
+[
+"2019JuneC34-12m.webp",
+980,
+2050
+]
+]
+},
+{
+"id": "Specimen paper|C34 (IAL)|9",
+"paper": "Specimen paper",
+"unit": "C34 (IAL)",
+"q": "9",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenC34-9q.webp",
+823,
+496
+]
+],
+"mi": [
+[
+"SpecimenC34-9m.webp",
+980,
+1363
+]
+]
+},
+{
+"id": "Specimen paper|C4 (6666)|5",
+"paper": "Specimen paper",
+"unit": "C4 (6666)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"SpecimenC4-5q.webp",
+905,
+370
+]
+],
+"mi": [
+[
+"SpecimenC4-5m.webp",
+979,
+519
+]
+]
+}
+]
+}
+]
+},
+{
+"key": "new",
+"label": "IAL P4 papers (2018\u20132025)",
+"chapters": [
+{
+"n": 1,
+"title": "Proof",
+"sections": [
+[
+"1.1",
+"Proof by contradiction"
+]
+],
+"qs": [
+{
+"id": "Specimen (2018)|P4 (IAL)|6",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-6q.webp",
+835,
+62
+]
+],
+"mi": [
+[
+"2018SpecimenP4-6m.webp",
+980,
+724
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|1",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-1q.webp",
+835,
+80
+]
+],
+"mi": [
+[
+"2020OctoberP4-1m.webp",
+980,
+1162
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|3",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 2,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-3q.webp",
+835,
+56
+]
+],
+"mi": [
+[
+"2021JanuaryP4-3m.webp",
+980,
+992
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|9",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Vectors), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2021JuneP4-9q.webp",
+835,
+327
+]
+],
+"mi": [
+[
+"2021JuneP4-9m.webp",
+980,
+1752
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|10",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "10",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-10q.webp",
+835,
+613
+]
+],
+"mi": [
+[
+"2021OctoberP4-10m.webp",
+980,
+1079
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|6",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-6q.webp",
+835,
+204
+]
+],
+"mi": [
+[
+"2022JanuaryP4-6m.webp",
+980,
+1009
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|8",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-8q.webp",
+835,
+121
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-8m.webp",
+980,
+498
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|9",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2022JuneP4-9q.webp",
+905,
+148
+]
+],
+"mi": [
+[
+"2022JuneP4-9m.webp",
+980,
+3381
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|8",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-8q.webp",
+905,
+544
+]
+],
+"mi": [
+[
+"2022OctoberP4-8m.webp",
+980,
+982
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|9",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-9q.webp",
+905,
+565
+]
+],
+"mi": [
+[
+"2023JanuaryP4-9m.webp",
+980,
+1625
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|7",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2023JuneP4-7q.webp",
+905,
+100
+]
+],
+"mi": [
+[
+"2023JuneP4-7m.webp",
+980,
+1118
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|4",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-4q.webp",
+905,
+196
+]
+],
+"mi": [
+[
+"2023OctoberP4-4m.webp",
+980,
+3216
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|8",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-8q.webp",
+905,
+156
+]
+],
+"mi": [
+[
+"2024JanuaryP4-8m.webp",
+980,
+991
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|8",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2024JuneP4-8q.webp",
+905,
+674
+]
+],
+"mi": [
+[
+"2024JuneP4-8m.webp",
+980,
+2597
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|2",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-2q.webp",
+905,
+331
+]
+],
+"mi": [
+[
+"2024OctoberP4-2m.webp",
+980,
+1881
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|6",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-6q.webp",
+905,
+106
+]
+],
+"mi": [
+[
+"2025JanuaryP4-6m.webp",
+980,
+2162
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|10",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "10",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2025JuneP4-10q.webp",
+905,
+202
+]
+],
+"mi": [
+[
+"2025JuneP4-10m.webp",
+980,
+1740
+]
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Partial fractions",
+"sections": [
+[
+"2.1",
+"Partial fractions"
+],
+[
+"2.2",
+"Repeated factors"
+],
+[
+"2.3",
+"Improper fractions"
+]
+],
+"qs": [
+{
+"id": "Specimen (2018)|P4 (IAL)|3",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2018SpecimenP4-3q.webp",
+835,
+306
+]
+],
+"mi": [
+[
+"2018SpecimenP4-3m.webp",
+980,
+1584
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|10",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "10",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2021JanuaryP4-10q.webp",
+835,
+639
+]
+],
+"mi": [
+[
+"2021JanuaryP4-10m.webp",
+980,
+2709
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|3",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-3q.webp",
+835,
+441
+]
+],
+"mi": [
+[
+"2021OctoberP4-3m.webp",
+980,
+1679
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|4",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2022JanuaryUnusedP4-4q.webp",
+835,
+436
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-4m.webp",
+980,
+793
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|2",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2022JuneP4-2q.webp",
+905,
+331
+]
+],
+"mi": [
+[
+"2022JuneP4-2m.webp",
+980,
+1214
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|2",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2022OctoberP4-2q.webp",
+905,
+347
+]
+],
+"mi": [
+[
+"2022OctoberP4-2m.webp",
+980,
+1083
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|1",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Binomial expansion), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2023JanuaryP4-1q.webp",
+905,
+291
+]
+],
+"mi": [
+[
+"2023JanuaryP4-1m.webp",
+980,
+2550
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|3",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2023JuneP4-3q.webp",
+905,
+402
+]
+],
+"mi": [
+[
+"2023JuneP4-3m.webp",
+980,
+2277
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|7",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2023OctoberP4-7q.webp",
+905,
+825
+]
+],
+"mi": [
+[
+"2023OctoberP4-7m.webp",
+980,
+3104
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|2",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2024JanuaryP4-2q.webp",
+905,
+404
+]
+],
+"mi": [
+[
+"2024JanuaryP4-2m.webp",
+980,
+1873
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|5",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2024JuneP4-5q.webp",
+905,
+1191
+]
+],
+"mi": [
+[
+"2024JuneP4-5m.webp",
+980,
+2562
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|9",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Integration), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2024OctoberP4-9q.webp",
+905,
+699
+]
+],
+"mi": [
+[
+"2024OctoberP4-9m.webp",
+980,
+2373
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Coordinate geometry in the (x, y) plane",
+"sections": [
+[
+"3.1",
+"Parametric equations"
+],
+[
+"3.2",
+"Using trigonometric identities"
+],
+[
+"3.3",
+"Curve sketching"
+]
+],
+"qs": [
+{
+"id": "Specimen (2018)|P4 (IAL)|7",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-7q.webp",
+835,
+845
+]
+],
+"mi": [
+[
+"2018SpecimenP4-7m.webp",
+980,
+1148
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|4",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-4q.webp",
+835,
+341
+]
+],
+"mi": [
+[
+"2021JanuaryP4-4m.webp",
+980,
+1604
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|3",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-3q.webp",
+835,
+507
+]
+],
+"mi": [
+[
+"2022JanuaryP4-3m.webp",
+980,
+3114
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|2",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-2q.webp",
+835,
+318
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-2m.webp",
+980,
+472
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|1",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 3,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-1q.webp",
+905,
+297
+]
+],
+"mi": [
+[
+"2022OctoberP4-1m.webp",
+980,
+1233
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|2",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-2q.webp",
+905,
+280
+]
+],
+"mi": [
+[
+"2023JanuaryP4-2m.webp",
+980,
+2600
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|3",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2024OctoberP4-3q.webp",
+905,
+998
+]
+],
+"mi": [
+[
+"2024OctoberP4-3m.webp",
+980,
+2381
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|5",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 5 (Differentiation), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2025JuneP4-5q.webp",
+905,
+460
+]
+],
+"mi": [
+[
+"2025JuneP4-5m.webp",
+980,
+2264
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Binomial expansion",
+"sections": [
+[
+"4.1",
+"Expanding (1 + x)\u207f"
+],
+[
+"4.2",
+"Expanding (a + bx)\u207f"
+],
+[
+"4.3",
+"Using partial fractions"
+]
+],
+"qs": [
+{
+"id": "Specimen (2018)|P4 (IAL)|1",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-1q.webp",
+835,
+236
+]
+],
+"mi": [
+[
+"2018SpecimenP4-1m.webp",
+980,
+1171
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|2",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-2q.webp",
+835,
+577
+]
+],
+"mi": [
+[
+"2020OctoberP4-2m.webp",
+980,
+2147
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|1",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-1q.webp",
+835,
+332
+]
+],
+"mi": [
+[
+"2021JanuaryP4-1m.webp",
+980,
+1735
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|1",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JuneP4-1q.webp",
+835,
+457
+]
+],
+"mi": [
+[
+"2021JuneP4-1m.webp",
+980,
+1267
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|4",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-4q.webp",
+835,
+344
+]
+],
+"mi": [
+[
+"2021OctoberP4-4m.webp",
+980,
+1169
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|2",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-2q.webp",
+835,
+310
+]
+],
+"mi": [
+[
+"2022JanuaryP4-2m.webp",
+980,
+1237
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|1",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-1q.webp",
+835,
+295
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-1m.webp",
+980,
+1014
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|1",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JuneP4-1q.webp",
+905,
+571
+]
+],
+"mi": [
+[
+"2022JuneP4-1m.webp",
+980,
+1173
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|4",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-4q.webp",
+905,
+391
+]
+],
+"mi": [
+[
+"2022OctoberP4-4m.webp",
+980,
+2485
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|1",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-1q.webp",
+905,
+291
+]
+],
+"mi": [
+[
+"2023JanuaryP4-1m.webp",
+980,
+2550
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|1",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JuneP4-1q.webp",
+905,
+659
+]
+],
+"mi": [
+[
+"2023JuneP4-1m.webp",
+980,
+2276
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|1",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-1q.webp",
+905,
+266
+]
+],
+"mi": [
+[
+"2023OctoberP4-1m.webp",
+980,
+2326
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|1",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-1q.webp",
+905,
+217
+]
+],
+"mi": [
+[
+"2024JanuaryP4-1m.webp",
+980,
+659
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|8",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JuneP4-8q.webp",
+905,
+674
+]
+],
+"mi": [
+[
+"2024JuneP4-8m.webp",
+980,
+2597
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|1",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-1q.webp",
+905,
+262
+]
+],
+"mi": [
+[
+"2024OctoberP4-1m.webp",
+980,
+1829
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|3",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-3q.webp",
+905,
+421
+]
+],
+"mi": [
+[
+"2025JanuaryP4-3m.webp",
+980,
+2185
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|8",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JuneP4-8q.webp",
+905,
+822
+]
+],
+"mi": [
+[
+"2025JuneP4-8m.webp",
+980,
+2519
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "Differentiation",
+"sections": [
+[
+"5.1",
+"Parametric differentiation"
+],
+[
+"5.2",
+"Implicit differentiation"
+],
+[
+"5.3",
+"Rates of change"
+]
+],
+"qs": [
+{
+"id": "Specimen (2018)|P4 (IAL)|2",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-2q.webp",
+835,
+264
+]
+],
+"mi": [
+[
+"2018SpecimenP4-2m.webp",
+980,
+1189
+]
+]
+},
+{
+"id": "Specimen (2018)|P4 (IAL)|4",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-4q.webp",
+835,
+788
+]
+],
+"mi": [
+[
+"2018SpecimenP4-4m.webp",
+980,
+1701
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|4",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-4q.webp",
+835,
+900
+]
+],
+"mi": [
+[
+"2020OctoberP4-4m.webp",
+980,
+2252
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|6",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-6q.webp",
+835,
+317
+]
+],
+"mi": [
+[
+"2020OctoberP4-6m.webp",
+980,
+2151
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|6",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-6q.webp",
+835,
+270
+]
+],
+"mi": [
+[
+"2021JanuaryP4-6m.webp",
+980,
+1360
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|3",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JuneP4-3q.webp",
+835,
+814
+]
+],
+"mi": [
+[
+"2021JuneP4-3m.webp",
+980,
+885
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|5",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JuneP4-5q.webp",
+835,
+408
+]
+],
+"mi": [
+[
+"2021JuneP4-5m.webp",
+980,
+1123
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|1",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-1q.webp",
+835,
+236
+]
+],
+"mi": [
+[
+"2021OctoberP4-1m.webp",
+980,
+922
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|5",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-5q.webp",
+835,
+889
+]
+],
+"mi": [
+[
+"2021OctoberP4-5m.webp",
+980,
+1372
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|1",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-1q.webp",
+835,
+187
+]
+],
+"mi": [
+[
+"2022JanuaryP4-1m.webp",
+980,
+1251
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|4",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-4q.webp",
+835,
+892
+]
+],
+"mi": [
+[
+"2022JanuaryP4-4m.webp",
+980,
+1862
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|3",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-3q.webp",
+835,
+328
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-3m.webp",
+980,
+811
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|3",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JuneP4-3q.webp",
+905,
+644
+]
+],
+"mi": [
+[
+"2022JuneP4-3m.webp",
+980,
+1064
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|4",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JuneP4-4q.webp",
+905,
+512
+]
+],
+"mi": [
+[
+"2022JuneP4-4m.webp",
+980,
+1826
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|7",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2022JuneP4-7q.webp",
+905,
+636
+]
+],
+"mi": [
+[
+"2022JuneP4-7m.webp",
+980,
+1164
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|6",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-6q.webp",
+905,
+904
+]
+],
+"mi": [
+[
+"2022OctoberP4-6m.webp",
+980,
+1236
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|11",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "11",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-11q.webp",
+905,
+927
+]
+],
+"mi": [
+[
+"2022OctoberP4-11m.webp",
+980,
+2101
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|5",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-5q.webp",
+905,
+881
+]
+],
+"mi": [
+[
+"2023JanuaryP4-5m.webp",
+980,
+1564
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|2",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JuneP4-2q.webp",
+905,
+883
+]
+],
+"mi": [
+[
+"2023JuneP4-2m.webp",
+980,
+1586
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|2",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-2q.webp",
+905,
+630
+]
+],
+"mi": [
+[
+"2023OctoberP4-2m.webp",
+980,
+2796
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|5",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-5q.webp",
+905,
+855
+]
+],
+"mi": [
+[
+"2023OctoberP4-5m.webp",
+980,
+1868
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|3",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-3q.webp",
+905,
+960
+]
+],
+"mi": [
+[
+"2024JanuaryP4-3m.webp",
+980,
+1993
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|4",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-4q.webp",
+905,
+737
+]
+],
+"mi": [
+[
+"2024JanuaryP4-4m.webp",
+980,
+2560
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|9",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-9q.webp",
+905,
+943
+]
+],
+"mi": [
+[
+"2024JanuaryP4-9m.webp",
+980,
+3438
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|3",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2024JuneP4-3q.webp",
+905,
+192
+]
+],
+"mi": [
+[
+"2024JuneP4-3m.webp",
+980,
+1523
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|4",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024JuneP4-4q.webp",
+905,
+848
+]
+],
+"mi": [
+[
+"2024JuneP4-4m.webp",
+980,
+1384
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|3",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-3q.webp",
+905,
+998
+]
+],
+"mi": [
+[
+"2024OctoberP4-3m.webp",
+980,
+2381
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|4",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-4q.webp",
+905,
+822
+]
+],
+"mi": [
+[
+"2024OctoberP4-4m.webp",
+980,
+1760
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|5",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-5q.webp",
+905,
+930
+]
+],
+"mi": [
+[
+"2024OctoberP4-5m.webp",
+980,
+1847
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|2",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-2q.webp",
+905,
+271
+]
+],
+"mi": [
+[
+"2025JanuaryP4-2m.webp",
+980,
+2060
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|9",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-9q.webp",
+905,
+1163
+]
+],
+"mi": [
+[
+"2025JanuaryP4-9m.webp",
+980,
+4739
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|1",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JuneP4-1q.webp",
+905,
+426
+]
+],
+"mi": [
+[
+"2025JuneP4-1m.webp",
+980,
+1644
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|2",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2025JuneP4-2q.webp",
+905,
+221
+]
+],
+"mi": [
+[
+"2025JuneP4-2m.webp",
+980,
+1200
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|5",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2025JuneP4-5q.webp",
+905,
+460
+]
+],
+"mi": [
+[
+"2025JuneP4-5m.webp",
+980,
+2264
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Integration",
+"sections": [
+[
+"6.1",
+"Area under a parametric curve"
+],
+[
+"6.2",
+"Volumes of revolution around the x-axis"
+],
+[
+"6.3",
+"Integration by substitution"
+],
+[
+"6.4",
+"Integration by parts"
+],
+[
+"6.5",
+"Partial fractions"
+],
+[
+"6.6",
+"Solving differential equations"
+],
+[
+"6.7",
+"Modelling with differential equations"
+]
+],
+"qs": [
+{
+"id": "Specimen (2018)|P4 (IAL)|3",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-3q.webp",
+835,
+306
+]
+],
+"mi": [
+[
+"2018SpecimenP4-3m.webp",
+980,
+1584
+]
+]
+},
+{
+"id": "Specimen (2018)|P4 (IAL)|5",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-5q.webp",
+835,
+882
+]
+],
+"mi": [
+[
+"2018SpecimenP4-5m.webp",
+980,
+1885
+]
+]
+},
+{
+"id": "Specimen (2018)|P4 (IAL)|8",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-8q.webp",
+835,
+507
+]
+],
+"mi": [
+[
+"2018SpecimenP4-8m.webp",
+980,
+1229
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|3",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-3q.webp",
+835,
+661
+]
+],
+"mi": [
+[
+"2020OctoberP4-3m.webp",
+980,
+874
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|5",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-5q.webp",
+835,
+741
+]
+],
+"mi": [
+[
+"2020OctoberP4-5m.webp",
+980,
+1231
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|7",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-7q.webp",
+835,
+363
+]
+],
+"mi": [
+[
+"2020OctoberP4-7m.webp",
+980,
+2732
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|9",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-9q.webp",
+835,
+575
+]
+],
+"mi": [
+[
+"2020OctoberP4-9m.webp",
+980,
+1664
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|5",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-5q.webp",
+835,
+270
+]
+],
+"mi": [
+[
+"2021JanuaryP4-5m.webp",
+980,
+1470
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|7",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-7q.webp",
+835,
+749
+]
+],
+"mi": [
+[
+"2021JanuaryP4-7m.webp",
+980,
+2897
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|9",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-9q.webp",
+835,
+886
+]
+],
+"mi": [
+[
+"2021JanuaryP4-9m.webp",
+980,
+2408
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|10",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "10",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-10q.webp",
+835,
+639
+]
+],
+"mi": [
+[
+"2021JanuaryP4-10m.webp",
+980,
+2709
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|2",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JuneP4-2q.webp",
+835,
+826
+]
+],
+"mi": [
+[
+"2021JuneP4-2m.webp",
+980,
+1048
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|4",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021JuneP4-4q.webp",
+835,
+280
+]
+],
+"mi": [
+[
+"2021JuneP4-4m.webp",
+980,
+1170
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|6",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JuneP4-6q.webp",
+835,
+1067
+]
+],
+"mi": [
+[
+"2021JuneP4-6m.webp",
+980,
+1892
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|8",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JuneP4-8q.webp",
+835,
+299
+]
+],
+"mi": [
+[
+"2021JuneP4-8m.webp",
+980,
+1112
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|2",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-2q.webp",
+835,
+220
+]
+],
+"mi": [
+[
+"2021OctoberP4-2m.webp",
+980,
+1018
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|6",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-6q.webp",
+835,
+850
+]
+],
+"mi": [
+[
+"2021OctoberP4-6m.webp",
+980,
+1079
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|8",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-8q.webp",
+835,
+914
+]
+],
+"mi": [
+[
+"2021OctoberP4-8m.webp",
+980,
+1727
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|9",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-9q.webp",
+835,
+953
+]
+],
+"mi": [
+[
+"2021OctoberP4-9m.webp",
+980,
+2040
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|5",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-5q.webp",
+835,
+1010
+]
+],
+"mi": [
+[
+"2022JanuaryP4-5m.webp",
+980,
+2758
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|7",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-7q.webp",
+835,
+932
+]
+],
+"mi": [
+[
+"2022JanuaryP4-7m.webp",
+980,
+3232
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|9",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-9q.webp",
+835,
+539
+]
+],
+"mi": [
+[
+"2022JanuaryP4-9m.webp",
+980,
+3838
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|4",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-4q.webp",
+835,
+436
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-4m.webp",
+980,
+793
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|6",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-6q.webp",
+835,
+175
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-6m.webp",
+980,
+1273
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|7",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-7q.webp",
+835,
+640
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-7m.webp",
+980,
+1318
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|9",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-9q.webp",
+835,
+838
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-9m.webp",
+980,
+1019
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|2",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022JuneP4-2q.webp",
+905,
+331
+]
+],
+"mi": [
+[
+"2022JuneP4-2m.webp",
+980,
+1214
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|5",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JuneP4-5q.webp",
+905,
+516
+]
+],
+"mi": [
+[
+"2022JuneP4-5m.webp",
+980,
+1038
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|8",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JuneP4-8q.webp",
+905,
+1176
+]
+],
+"mi": [
+[
+"2022JuneP4-8m.webp",
+980,
+1194
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|2",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-2q.webp",
+905,
+347
+]
+],
+"mi": [
+[
+"2022OctoberP4-2m.webp",
+980,
+1083
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|5",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-5q.webp",
+905,
+944
+]
+],
+"mi": [
+[
+"2022OctoberP4-5m.webp",
+980,
+1174
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|7",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-7q.webp",
+905,
+502
+]
+],
+"mi": [
+[
+"2022OctoberP4-7m.webp",
+980,
+2355
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|10",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "10",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-10q.webp",
+905,
+910
+]
+],
+"mi": [
+[
+"2022OctoberP4-10m.webp",
+980,
+2560
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|3",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-3q.webp",
+905,
+725
+]
+],
+"mi": [
+[
+"2023JanuaryP4-3m.webp",
+980,
+834
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|4",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-4q.webp",
+905,
+540
+]
+],
+"mi": [
+[
+"2023JanuaryP4-4m.webp",
+980,
+1254
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|7",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-7q.webp",
+905,
+745
+]
+],
+"mi": [
+[
+"2023JanuaryP4-7m.webp",
+980,
+1311
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|8",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-8q.webp",
+905,
+911
+]
+],
+"mi": [
+[
+"2023JanuaryP4-8m.webp",
+980,
+2527
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|3",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JuneP4-3q.webp",
+905,
+402
+]
+],
+"mi": [
+[
+"2023JuneP4-3m.webp",
+980,
+2277
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|5",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JuneP4-5q.webp",
+905,
+364
+]
+],
+"mi": [
+[
+"2023JuneP4-5m.webp",
+980,
+2346
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|6",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JuneP4-6q.webp",
+905,
+654
+]
+],
+"mi": [
+[
+"2023JuneP4-6m.webp",
+980,
+2528
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|8",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023JuneP4-8q.webp",
+905,
+1085
+]
+],
+"mi": [
+[
+"2023JuneP4-8m.webp",
+980,
+3810
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|3",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-3q.webp",
+905,
+529
+]
+],
+"mi": [
+[
+"2023OctoberP4-3m.webp",
+980,
+5176
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|7",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-7q.webp",
+905,
+825
+]
+],
+"mi": [
+[
+"2023OctoberP4-7m.webp",
+980,
+3104
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|8",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-8q.webp",
+905,
+1266
+]
+],
+"mi": [
+[
+"2023OctoberP4-8m.webp",
+980,
+2851
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|2",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-2q.webp",
+905,
+404
+]
+],
+"mi": [
+[
+"2024JanuaryP4-2m.webp",
+980,
+1873
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|5",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-5q.webp",
+905,
+303
+]
+],
+"mi": [
+[
+"2024JanuaryP4-5m.webp",
+980,
+1911
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|7",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-7q.webp",
+905,
+782
+]
+],
+"mi": [
+[
+"2024JanuaryP4-7m.webp",
+980,
+1775
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|1",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2024JuneP4-1q.webp",
+905,
+262
+]
+],
+"mi": [
+[
+"2024JuneP4-1m.webp",
+980,
+1236
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|5",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2024JuneP4-5q.webp",
+905,
+1191
+]
+],
+"mi": [
+[
+"2024JuneP4-5m.webp",
+980,
+2562
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|7",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2024JuneP4-7q.webp",
+905,
+546
+]
+],
+"mi": [
+[
+"2024JuneP4-7m.webp",
+980,
+2550
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|9",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JuneP4-9q.webp",
+905,
+976
+]
+],
+"mi": [
+[
+"2024JuneP4-9m.webp",
+980,
+2483
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|6",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-6q.webp",
+905,
+217
+]
+],
+"mi": [
+[
+"2024OctoberP4-6m.webp",
+980,
+1176
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|7",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-7q.webp",
+905,
+968
+]
+],
+"mi": [
+[
+"2024OctoberP4-7m.webp",
+980,
+2348
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|9",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-9q.webp",
+905,
+699
+]
+],
+"mi": [
+[
+"2024OctoberP4-9m.webp",
+980,
+2373
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|10",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "10",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-10q.webp",
+905,
+925
+]
+],
+"mi": [
+[
+"2024OctoberP4-10m.webp",
+980,
+2728
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|1",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-1q.webp",
+905,
+809
+]
+],
+"mi": [
+[
+"2025JanuaryP4-1m.webp",
+980,
+1261
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|4",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-4q.webp",
+905,
+776
+]
+],
+"mi": [
+[
+"2025JanuaryP4-4m.webp",
+980,
+4299
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|5",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-5q.webp",
+905,
+403
+]
+],
+"mi": [
+[
+"2025JanuaryP4-5m.webp",
+980,
+3221
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|7",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-7q.webp",
+905,
+240
+]
+],
+"mi": [
+[
+"2025JanuaryP4-7m.webp",
+980,
+1015
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|3",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JuneP4-3q.webp",
+905,
+214
+]
+],
+"mi": [
+[
+"2025JuneP4-3m.webp",
+980,
+2411
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|4",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JuneP4-4q.webp",
+905,
+608
+]
+],
+"mi": [
+[
+"2025JuneP4-4m.webp",
+980,
+1680
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|7",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JuneP4-7q.webp",
+905,
+498
+]
+],
+"mi": [
+[
+"2025JuneP4-7m.webp",
+980,
+1015
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|9",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2025JuneP4-9q.webp",
+905,
+1059
+]
+],
+"mi": [
+[
+"2025JuneP4-9m.webp",
+980,
+2465
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Vectors",
+"sections": [
+[
+"7.1",
+"Vectors"
+],
+[
+"7.2",
+"Representing vectors"
+],
+[
+"7.3",
+"Magnitude and direction"
+],
+[
+"7.4",
+"Vectors in 3D"
+],
+[
+"7.5",
+"Geometric problems in 2D"
+],
+[
+"7.6",
+"Geometric problems in 3D"
+],
+[
+"7.7",
+"Position vectors"
+],
+[
+"7.8",
+"3D coordinates"
+],
+[
+"7.9",
+"Equation of a line in 3D"
+],
+[
+"7.10",
+"Points of intersection"
+],
+[
+"7.11",
+"Scalar product"
+]
+],
+"qs": [
+{
+"id": "Specimen (2018)|P4 (IAL)|9",
+"paper": "Specimen (2018)",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2018SpecimenP4-9q.webp",
+835,
+1030
+]
+],
+"mi": [
+[
+"2018SpecimenP4-9m.webp",
+980,
+3027
+]
+]
+},
+{
+"id": "October 2020|P4 (IAL)|8",
+"paper": "October 2020",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2020OctoberP4-8q.webp",
+835,
+624
+]
+],
+"mi": [
+[
+"2020OctoberP4-8m.webp",
+980,
+3015
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|2",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-2q.webp",
+835,
+544
+]
+],
+"mi": [
+[
+"2021JanuaryP4-2m.webp",
+980,
+1833
+]
+]
+},
+{
+"id": "January 2021|P4 (IAL)|8",
+"paper": "January 2021",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021JanuaryP4-8q.webp",
+835,
+257
+]
+],
+"mi": [
+[
+"2021JanuaryP4-8m.webp",
+980,
+1990
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|7",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JuneP4-7q.webp",
+835,
+580
+]
+],
+"mi": [
+[
+"2021JuneP4-7m.webp",
+980,
+2500
+]
+]
+},
+{
+"id": "June 2021|P4 (IAL)|9",
+"paper": "June 2021",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021JuneP4-9q.webp",
+835,
+327
+]
+],
+"mi": [
+[
+"2021JuneP4-9m.webp",
+980,
+1752
+]
+]
+},
+{
+"id": "October 2021|P4 (IAL)|7",
+"paper": "October 2021",
+"unit": "P4 (IAL)",
+"q": "7",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021OctoberP4-7q.webp",
+835,
+544
+]
+],
+"mi": [
+[
+"2021OctoberP4-7m.webp",
+980,
+2264
+]
+]
+},
+{
+"id": "January 2022|P4 (IAL)|8",
+"paper": "January 2022",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JanuaryP4-8q.webp",
+835,
+831
+]
+],
+"mi": [
+[
+"2022JanuaryP4-8m.webp",
+980,
+2953
+]
+]
+},
+{
+"id": "January 2022 (unused)|P4 (IAL)|5",
+"paper": "January 2022 (unused)",
+"unit": "P4 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2022JanuaryUnusedP4-5q.webp",
+835,
+503
+]
+],
+"mi": [
+[
+"2022JanuaryUnusedP4-5m.webp",
+980,
+996
+]
+]
+},
+{
+"id": "June 2022|P4 (IAL)|6",
+"paper": "June 2022",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022JuneP4-6q.webp",
+905,
+483
+]
+],
+"mi": [
+[
+"2022JuneP4-6m.webp",
+980,
+1109
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|3",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "3",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-3q.webp",
+905,
+766
+]
+],
+"mi": [
+[
+"2022OctoberP4-3m.webp",
+980,
+1275
+]
+]
+},
+{
+"id": "October 2022|P4 (IAL)|9",
+"paper": "October 2022",
+"unit": "P4 (IAL)",
+"q": "9",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2022OctoberP4-9q.webp",
+905,
+370
+]
+],
+"mi": [
+[
+"2022OctoberP4-9m.webp",
+980,
+1950
+]
+]
+},
+{
+"id": "January 2023|P4 (IAL)|6",
+"paper": "January 2023",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryP4-6q.webp",
+905,
+458
+]
+],
+"mi": [
+[
+"2023JanuaryP4-6m.webp",
+980,
+1277
+]
+]
+},
+{
+"id": "June 2023|P4 (IAL)|4",
+"paper": "June 2023",
+"unit": "P4 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JuneP4-4q.webp",
+905,
+497
+]
+],
+"mi": [
+[
+"2023JuneP4-4m.webp",
+980,
+2592
+]
+]
+},
+{
+"id": "October 2023|P4 (IAL)|6",
+"paper": "October 2023",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberP4-6q.webp",
+905,
+660
+]
+],
+"mi": [
+[
+"2023OctoberP4-6m.webp",
+980,
+2896
+]
+]
+},
+{
+"id": "January 2024|P4 (IAL)|6",
+"paper": "January 2024",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2024JanuaryP4-6q.webp",
+905,
+602
+]
+],
+"mi": [
+[
+"2024JanuaryP4-6m.webp",
+980,
+3346
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|2",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024JuneP4-2q.webp",
+905,
+680
+]
+],
+"mi": [
+[
+"2024JuneP4-2m.webp",
+980,
+1240
+]
+]
+},
+{
+"id": "June 2024|P4 (IAL)|6",
+"paper": "June 2024",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JuneP4-6q.webp",
+905,
+731
+]
+],
+"mi": [
+[
+"2024JuneP4-6m.webp",
+980,
+2599
+]
+]
+},
+{
+"id": "October 2024|P4 (IAL)|8",
+"paper": "October 2024",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024OctoberP4-8q.webp",
+905,
+749
+]
+],
+"mi": [
+[
+"2024OctoberP4-8m.webp",
+980,
+2401
+]
+]
+},
+{
+"id": "January 2025|P4 (IAL)|8",
+"paper": "January 2025",
+"unit": "P4 (IAL)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2025JanuaryP4-8q.webp",
+905,
+750
+]
+],
+"mi": [
+[
+"2025JanuaryP4-8m.webp",
+980,
+5973
+]
+]
+},
+{
+"id": "June 2025|P4 (IAL)|6",
+"paper": "June 2025",
+"unit": "P4 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JuneP4-6q.webp",
+905,
+458
+]
+],
+"mi": [
+[
+"2025JuneP4-6m.webp",
+980,
+2378
+]
+]
+}
+]
+}
+]
+}
+]
+}
