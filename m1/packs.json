@@ -1,0 +1,14458 @@
+{
+"sets": [
+{
+"key": "old",
+"label": "Old M1 (6677) papers (2001\u20132018)",
+"chapters": [
+{
+"n": 1,
+"title": "Mathematical models in mechanics",
+"sections": [
+[
+"1.1",
+"Constructing a model"
+],
+[
+"1.2",
+"Modelling assumptions"
+],
+[
+"1.3",
+"Quantities and units"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|3",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"SpecimenM1-3q.webp",
+905,
+681
+]
+],
+"mi": [
+[
+"SpecimenM1-3m.webp",
+1009,
+519
+]
+]
+},
+{
+"id": "Specimen paper|M1 (6677)|5",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"SpecimenM1-5q.webp",
+905,
+441
+]
+],
+"mi": [
+[
+"SpecimenM1-5m.webp",
+1009,
+506
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|3",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2001JanuaryM1-3q.webp",
+905,
+626
+]
+],
+"mi": [
+[
+"2001JanuaryM1-3m.webp",
+977,
+525
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|6",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 2 (Constant acceleration), so you can leave them until then. This question is also in the Chapter 2 pack.",
+"qi": [
+[
+"2001JanuaryM1-6q.webp",
+905,
+661
+]
+],
+"mi": [
+[
+"2001JanuaryM1-6m.webp",
+977,
+531
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|5",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2001JuneM1-5q.webp",
+905,
+878
+]
+],
+"mi": [
+[
+"2001JuneM1-5m.webp",
+977,
+1015
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|5",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2002JanuaryM1-5q.webp",
+905,
+699
+]
+],
+"mi": [
+[
+"2002JanuaryM1-5m.webp",
+977,
+412
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|4",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2002NovemberM1-4q.webp",
+905,
+739
+]
+],
+"mi": [
+[
+"2002NovemberM1-4m.webp",
+980,
+440
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|5",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2004JanuaryM1-5q.webp",
+905,
+835
+]
+],
+"mi": [
+[
+"2004JanuaryM1-5m.webp",
+980,
+508
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|7",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2004JuneM1-7q.webp",
+905,
+749
+]
+],
+"mi": [
+[
+"2004JuneM1-7m.webp",
+980,
+921
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|8",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2004NovemberM1-8q.webp",
+905,
+876
+]
+],
+"mi": [
+[
+"2004NovemberM1-8m.webp",
+980,
+561
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|8",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Vectors in mechanics), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2005JuneM1-8q.webp",
+842,
+668
+]
+],
+"mi": [
+[
+"2005JuneM1-8m.webp",
+979,
+867
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|3",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2006JanuaryM1-3q.webp",
+847,
+629
+]
+],
+"mi": [
+[
+"2006JanuaryM1-3m.webp",
+980,
+311
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|6",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2006JuneM1-6q.webp",
+847,
+534
+]
+],
+"mi": [
+[
+"2006JuneM1-6m.webp",
+979,
+1273
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|2",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2007JanuaryM1-2q.webp",
+847,
+688
+]
+],
+"mi": [
+[
+"2007JanuaryM1-2m.webp",
+979,
+365
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|6",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2007JuneM1-6q.webp",
+847,
+994
+]
+],
+"mi": [
+[
+"2007JuneM1-6m.webp",
+979,
+583
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|7",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2008JanuaryM1-7q.webp",
+842,
+807
+]
+],
+"mi": [
+[
+"2008JanuaryM1-7m.webp",
+979,
+493
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|6",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2010JanuaryM1-6q.webp",
+845,
+863
+]
+],
+"mi": [
+[
+"2010JanuaryM1-6m.webp",
+979,
+586
+]
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Constant acceleration",
+"sections": [
+[
+"2.1",
+"Displacement-time graphs"
+],
+[
+"2.2",
+"Velocity-time graphs"
+],
+[
+"2.3",
+"Acceleration-time graphs"
+],
+[
+"2.4",
+"Constant acceleration formulae 1"
+],
+[
+"2.5",
+"Constant acceleration formulae 2"
+],
+[
+"2.6",
+"Vertical motion under gravity"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|2",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenM1-2q.webp",
+905,
+203
+]
+],
+"mi": [
+[
+"SpecimenM1-2m.webp",
+1009,
+255
+]
+]
+},
+{
+"id": "Specimen paper|M1 (6677)|4",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenM1-4q.webp",
+905,
+720
+]
+],
+"mi": [
+[
+"SpecimenM1-4m.webp",
+1009,
+1219
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|6",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2001JanuaryM1-6q.webp",
+905,
+661
+]
+],
+"mi": [
+[
+"2001JanuaryM1-6m.webp",
+977,
+531
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|3",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2001JuneM1-3q.webp",
+905,
+722
+]
+],
+"mi": [
+[
+"2001JuneM1-3m.webp",
+977,
+447
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|3",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-3q.webp",
+905,
+346
+]
+],
+"mi": [
+[
+"2002JanuaryM1-3m.webp",
+977,
+264
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|4",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-4q.webp",
+905,
+484
+]
+],
+"mi": [
+[
+"2002JanuaryM1-4m.webp",
+977,
+662
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|1",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2002JuneM1-1q.webp",
+905,
+253
+]
+],
+"mi": [
+[
+"2002JuneM1-1m.webp",
+980,
+204
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|6",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2002JuneM1-6q.webp",
+905,
+657
+]
+],
+"mi": [
+[
+"2002JuneM1-6m.webp",
+980,
+799
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|3",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-3q.webp",
+905,
+329
+]
+],
+"mi": [
+[
+"2002NovemberM1-3m.webp",
+980,
+410
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|3",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2003JuneM1-3q.webp",
+905,
+324
+]
+],
+"mi": [
+[
+"2003JuneM1-3m.webp",
+980,
+291
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|7",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2003JuneM1-7q.webp",
+905,
+316
+]
+],
+"mi": [
+[
+"2003JuneM1-7m.webp",
+980,
+597
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|1",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2003NovemberM1-1q.webp",
+905,
+189
+]
+],
+"mi": [
+[
+"2003NovemberM1-1m.webp",
+979,
+181
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|4",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2003NovemberM1-4q.webp",
+905,
+529
+]
+],
+"mi": [
+[
+"2003NovemberM1-4m.webp",
+979,
+874
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|6",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2004JanuaryM1-6q.webp",
+905,
+466
+]
+],
+"mi": [
+[
+"2004JanuaryM1-6m.webp",
+980,
+724
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|1",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-1q.webp",
+905,
+262
+]
+],
+"mi": [
+[
+"2004NovemberM1-1m.webp",
+980,
+641
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|6",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-6q.webp",
+905,
+365
+]
+],
+"mi": [
+[
+"2004NovemberM1-6m.webp",
+980,
+492
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|3",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2005JanuaryM1-3q.webp",
+844,
+856
+]
+],
+"mi": [
+[
+"2005JanuaryM1-3m.webp",
+980,
+1312
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|1",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2005JuneM1-1q.webp",
+842,
+227
+]
+],
+"mi": [
+[
+"2005JuneM1-1m.webp",
+979,
+264
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|5",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2005JuneM1-5q.webp",
+842,
+425
+]
+],
+"mi": [
+[
+"2005JuneM1-5m.webp",
+979,
+724
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|1",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2006JanuaryM1-1q.webp",
+847,
+205
+]
+],
+"mi": [
+[
+"2006JanuaryM1-1m.webp",
+980,
+214
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|1",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2006JuneM1-1q.webp",
+847,
+636
+]
+],
+"mi": [
+[
+"2006JuneM1-1m.webp",
+979,
+1046
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|3",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2006JuneM1-3q.webp",
+847,
+359
+]
+],
+"mi": [
+[
+"2006JuneM1-3m.webp",
+979,
+1207
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|5",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2007JanuaryM1-5q.webp",
+847,
+338
+]
+],
+"mi": [
+[
+"2007JanuaryM1-5m.webp",
+979,
+371
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|4",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2007JuneM1-4q.webp",
+847,
+399
+]
+],
+"mi": [
+[
+"2007JuneM1-4m.webp",
+979,
+510
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|2",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2008JanuaryM1-2q.webp",
+842,
+373
+]
+],
+"mi": [
+[
+"2008JanuaryM1-2m.webp",
+979,
+273
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|3",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2008JanuaryM1-3q.webp",
+842,
+471
+]
+],
+"mi": [
+[
+"2008JanuaryM1-3m.webp",
+979,
+431
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|2",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2008JuneM1-2q.webp",
+842,
+228
+]
+],
+"mi": [
+[
+"2008JuneM1-2m.webp",
+979,
+628
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|4",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2008JuneM1-4q.webp",
+842,
+319
+]
+],
+"mi": [
+[
+"2008JuneM1-4m.webp",
+979,
+465
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|2",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2009JanuaryM1-2q.webp",
+842,
+253
+]
+],
+"mi": [
+[
+"2009JanuaryM1-2m.webp",
+979,
+330
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|1",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2009JuneM1-1q.webp",
+842,
+251
+]
+],
+"mi": [
+[
+"2009JuneM1-1m.webp",
+979,
+275
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|2",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2010JanuaryM1-2q.webp",
+845,
+251
+]
+],
+"mi": [
+[
+"2010JanuaryM1-2m.webp",
+979,
+458
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|5",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2010JuneM1-5q.webp",
+842,
+324
+]
+],
+"mi": [
+[
+"2010JuneM1-5m.webp",
+979,
+489
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|6",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneM1-6q.webp",
+842,
+303
+]
+],
+"mi": [
+[
+"2010JuneM1-6m.webp",
+979,
+380
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|2",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2011JanuaryM1-2q.webp",
+844,
+326
+]
+],
+"mi": [
+[
+"2011JanuaryM1-2m.webp",
+979,
+364
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|5",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2011JanuaryM1-5q.webp",
+844,
+375
+]
+],
+"mi": [
+[
+"2011JanuaryM1-5m.webp",
+979,
+727
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|1",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2011JuneM1-1q.webp",
+844,
+202
+]
+],
+"mi": [
+[
+"2011JuneM1-1m.webp",
+979,
+306
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|4",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2011JuneM1-4q.webp",
+844,
+423
+]
+],
+"mi": [
+[
+"2011JuneM1-4m.webp",
+979,
+601
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|5",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-5q.webp",
+844,
+365
+]
+],
+"mi": [
+[
+"2012JanuaryM1-5m.webp",
+979,
+1025
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|6",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-6q.webp",
+844,
+493
+]
+],
+"mi": [
+[
+"2012JanuaryM1-6m.webp",
+979,
+757
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|4",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2012JuneM1-4q.webp",
+844,
+398
+]
+],
+"mi": [
+[
+"2012JuneM1-4m.webp",
+979,
+2296
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|5",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2012JuneM1-5q.webp",
+844,
+451
+]
+],
+"mi": [
+[
+"2012JuneM1-5m.webp",
+979,
+1247
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|5",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2013JanuaryM1-5q.webp",
+844,
+939
+]
+],
+"mi": [
+[
+"2013JanuaryM1-5m.webp",
+979,
+647
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|4",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneM1-4q.webp",
+844,
+227
+]
+],
+"mi": [
+[
+"2013JuneM1-4m.webp",
+979,
+1073
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|5",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneM1-5q.webp",
+844,
+594
+]
+],
+"mi": [
+[
+"2013JuneM1-5m.webp",
+979,
+1260
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|4",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-4q.webp",
+844,
+277
+]
+],
+"mi": [
+[
+"2013JuneRM1-4m.webp",
+979,
+819
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|3",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2014JuneM1-3q.webp",
+845,
+569
+]
+],
+"mi": [
+[
+"2014JuneM1-3m.webp",
+1009,
+1416
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|3",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2014JuneRM1-3q.webp",
+845,
+557
+]
+],
+"mi": [
+[
+"2014JuneRM1-3m.webp",
+1009,
+1149
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|4",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JuneRM1-4q.webp",
+845,
+398
+]
+],
+"mi": [
+[
+"2014JuneRM1-4m.webp",
+1009,
+1008
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|2",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneM1-2q.webp",
+844,
+224
+]
+],
+"mi": [
+[
+"2015JuneM1-2m.webp",
+980,
+1028
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|7",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2015JuneM1-7q.webp",
+844,
+592
+]
+],
+"mi": [
+[
+"2015JuneM1-7m.webp",
+980,
+1398
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|4",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2016JuneM1-4q.webp",
+835,
+513
+]
+],
+"mi": [
+[
+"2016JuneM1-4m.webp",
+980,
+2211
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|6",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneM1-6q.webp",
+835,
+269
+]
+],
+"mi": [
+[
+"2017JuneM1-6m.webp",
+980,
+1472
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|4",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2018JuneM1-4q.webp",
+835,
+498
+]
+],
+"mi": [
+[
+"2018JuneM1-4m.webp",
+980,
+2396
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Vectors in mechanics",
+"sections": [
+[
+"3.1",
+"Working with vectors"
+],
+[
+"3.2",
+"Vectors in i and j notation"
+],
+[
+"3.3",
+"The velocity of a particle as a vector"
+],
+[
+"3.4",
+"Velocity and time using vectors"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|7",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"SpecimenM1-7q.webp",
+905,
+367
+]
+],
+"mi": [
+[
+"SpecimenM1-7m.webp",
+1009,
+1172
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|4",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2001JanuaryM1-4q.webp",
+905,
+343
+]
+],
+"mi": [
+[
+"2001JanuaryM1-4m.webp",
+977,
+543
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|2",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2001JuneM1-2q.webp",
+905,
+511
+]
+],
+"mi": [
+[
+"2001JuneM1-2m.webp",
+977,
+1050
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|7",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2001JuneM1-7q.webp",
+905,
+812
+]
+],
+"mi": [
+[
+"2001JuneM1-7m.webp",
+977,
+1022
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|6",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2002JanuaryM1-6q.webp",
+905,
+363
+]
+],
+"mi": [
+[
+"2002JanuaryM1-6m.webp",
+977,
+350
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|5",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2002JuneM1-5q.webp",
+905,
+417
+]
+],
+"mi": [
+[
+"2002JuneM1-5m.webp",
+980,
+595
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|2",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2002NovemberM1-2q.webp",
+905,
+234
+]
+],
+"mi": [
+[
+"2002NovemberM1-2m.webp",
+980,
+195
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|7",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-7q.webp",
+905,
+520
+]
+],
+"mi": [
+[
+"2002NovemberM1-7m.webp",
+980,
+413
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|3",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 6,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2003JanuaryM1-3q.webp",
+905,
+178
+]
+],
+"mi": [
+[
+"2003JanuaryM1-3m.webp",
+980,
+316
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|4",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-4q.webp",
+905,
+297
+]
+],
+"mi": [
+[
+"2003JanuaryM1-4m.webp",
+980,
+381
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|5",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2003JuneM1-5q.webp",
+905,
+299
+]
+],
+"mi": [
+[
+"2003JuneM1-5m.webp",
+980,
+326
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|5",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2003NovemberM1-5q.webp",
+905,
+402
+]
+],
+"mi": [
+[
+"2003NovemberM1-5m.webp",
+979,
+481
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|7",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2004JanuaryM1-7q.webp",
+905,
+682
+]
+],
+"mi": [
+[
+"2004JanuaryM1-7m.webp",
+980,
+665
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|6",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2004JuneM1-6q.webp",
+905,
+451
+]
+],
+"mi": [
+[
+"2004JuneM1-6m.webp",
+980,
+872
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|5",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-5q.webp",
+905,
+400
+]
+],
+"mi": [
+[
+"2004NovemberM1-5m.webp",
+980,
+616
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|7",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2005JanuaryM1-7q.webp",
+844,
+667
+]
+],
+"mi": [
+[
+"2005JanuaryM1-7m.webp",
+980,
+1186
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|8",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2005JuneM1-8q.webp",
+842,
+668
+]
+],
+"mi": [
+[
+"2005JuneM1-8m.webp",
+979,
+867
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|4",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2006JanuaryM1-4q.webp",
+847,
+206
+]
+],
+"mi": [
+[
+"2006JanuaryM1-4m.webp",
+980,
+634
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|6",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2006JanuaryM1-6q.webp",
+847,
+569
+]
+],
+"mi": [
+[
+"2006JanuaryM1-6m.webp",
+980,
+734
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|7",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2006JuneM1-7q.webp",
+847,
+786
+]
+],
+"mi": [
+[
+"2006JuneM1-7m.webp",
+979,
+1275
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|3",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2007JanuaryM1-3q.webp",
+847,
+286
+]
+],
+"mi": [
+[
+"2007JanuaryM1-3m.webp",
+979,
+342
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|7",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2007JuneM1-7q.webp",
+847,
+594
+]
+],
+"mi": [
+[
+"2007JuneM1-7m.webp",
+979,
+523
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|6",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2008JanuaryM1-6q.webp",
+842,
+520
+]
+],
+"mi": [
+[
+"2008JanuaryM1-6m.webp",
+979,
+442
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|3",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2008JuneM1-3q.webp",
+842,
+324
+]
+],
+"mi": [
+[
+"2008JuneM1-3m.webp",
+979,
+338
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|5",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2008JuneM1-5q.webp",
+842,
+570
+]
+],
+"mi": [
+[
+"2008JuneM1-5m.webp",
+979,
+1006
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|1",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2009JanuaryM1-1q.webp",
+842,
+132
+]
+],
+"mi": [
+[
+"2009JanuaryM1-1m.webp",
+979,
+123
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|6",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2009JanuaryM1-6q.webp",
+842,
+349
+]
+],
+"mi": [
+[
+"2009JanuaryM1-6m.webp",
+979,
+712
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|2",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2009JuneM1-2q.webp",
+842,
+324
+]
+],
+"mi": [
+[
+"2009JuneM1-2m.webp",
+979,
+220
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|8",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2009JuneM1-8q.webp",
+842,
+1044
+]
+],
+"mi": [
+[
+"2009JuneM1-8m.webp",
+979,
+473
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|7",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2010JanuaryM1-7q.webp",
+845,
+496
+]
+],
+"mi": [
+[
+"2010JanuaryM1-7m.webp",
+979,
+567
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|1",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2010JuneM1-1q.webp",
+842,
+107
+]
+],
+"mi": [
+[
+"2010JuneM1-1m.webp",
+979,
+138
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|4",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2011JanuaryM1-4q.webp",
+844,
+326
+]
+],
+"mi": [
+[
+"2011JanuaryM1-4m.webp",
+979,
+545
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|7",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2011JuneM1-7q.webp",
+844,
+742
+]
+],
+"mi": [
+[
+"2011JuneM1-7m.webp",
+979,
+390
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|7",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-7q.webp",
+844,
+644
+]
+],
+"mi": [
+[
+"2012JanuaryM1-7m.webp",
+979,
+426
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|6",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2012JuneM1-6q.webp",
+844,
+497
+]
+],
+"mi": [
+[
+"2012JuneM1-6m.webp",
+979,
+1219
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|6",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JanuaryM1-6q.webp",
+844,
+448
+]
+],
+"mi": [
+[
+"2013JanuaryM1-6m.webp",
+979,
+530
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|7",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneM1-7q.webp",
+844,
+473
+]
+],
+"mi": [
+[
+"2013JuneM1-7m.webp",
+979,
+851
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|6",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-6q.webp",
+844,
+424
+]
+],
+"mi": [
+[
+"2013JuneRM1-6m.webp",
+979,
+808
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|5",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2014JuneM1-5q.webp",
+845,
+422
+]
+],
+"mi": [
+[
+"2014JuneM1-5m.webp",
+1009,
+1063
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|6",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2014JuneM1-6q.webp",
+845,
+648
+]
+],
+"mi": [
+[
+"2014JuneM1-6m.webp",
+1009,
+1885
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|2",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2014JuneRM1-2q.webp",
+845,
+251
+]
+],
+"mi": [
+[
+"2014JuneRM1-2m.webp",
+1009,
+689
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|6",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JuneM1-6q.webp",
+844,
+381
+]
+],
+"mi": [
+[
+"2015JuneM1-6m.webp",
+980,
+1250
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|1",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneM1-1q.webp",
+835,
+569
+]
+],
+"mi": [
+[
+"2016JuneM1-1m.webp",
+980,
+929
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|7",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2016JuneM1-7q.webp",
+835,
+324
+]
+],
+"mi": [
+[
+"2016JuneM1-7m.webp",
+980,
+2472
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|7",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JuneM1-7q.webp",
+835,
+643
+]
+],
+"mi": [
+[
+"2017JuneM1-7m.webp",
+980,
+964
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|6",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2018JuneM1-6q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2018JuneM1-6m.webp",
+980,
+1395
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Dynamics of a particle moving in a straight line",
+"sections": [
+[
+"4.1",
+"Force diagrams"
+],
+[
+"4.2",
+"Forces as vectors"
+],
+[
+"4.3",
+"Forces and acceleration"
+],
+[
+"4.4",
+"Motion in two dimensions"
+],
+[
+"4.5",
+"Connected particles"
+],
+[
+"4.6",
+"Pulleys"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|6",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"SpecimenM1-6q.webp",
+905,
+571
+]
+],
+"mi": [
+[
+"SpecimenM1-6m.webp",
+1009,
+577
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|3",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2001JanuaryM1-3q.webp",
+905,
+626
+]
+],
+"mi": [
+[
+"2001JanuaryM1-3m.webp",
+977,
+525
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|3",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2001JuneM1-3q.webp",
+905,
+722
+]
+],
+"mi": [
+[
+"2001JuneM1-3m.webp",
+977,
+447
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|6",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2001JuneM1-6q.webp",
+905,
+449
+]
+],
+"mi": [
+[
+"2001JuneM1-6m.webp",
+977,
+1042
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|6",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-6q.webp",
+905,
+363
+]
+],
+"mi": [
+[
+"2002JanuaryM1-6m.webp",
+977,
+350
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|8",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2002JanuaryM1-8q.webp",
+905,
+817
+]
+],
+"mi": [
+[
+"2002JanuaryM1-8m.webp",
+977,
+622
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|5",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2002JuneM1-5q.webp",
+905,
+417
+]
+],
+"mi": [
+[
+"2002JuneM1-5m.webp",
+980,
+595
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|6",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2002JuneM1-6q.webp",
+905,
+657
+]
+],
+"mi": [
+[
+"2002JuneM1-6m.webp",
+980,
+799
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|7",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2002JuneM1-7q.webp",
+905,
+885
+]
+],
+"mi": [
+[
+"2002JuneM1-7m.webp",
+980,
+889
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|2",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-2q.webp",
+905,
+234
+]
+],
+"mi": [
+[
+"2002NovemberM1-2m.webp",
+980,
+195
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|3",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-3q.webp",
+905,
+178
+]
+],
+"mi": [
+[
+"2003JanuaryM1-3m.webp",
+980,
+316
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|7",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-7q.webp",
+905,
+575
+]
+],
+"mi": [
+[
+"2003JanuaryM1-7m.webp",
+980,
+646
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|8",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2003JanuaryM1-8q.webp",
+905,
+885
+]
+],
+"mi": [
+[
+"2003JanuaryM1-8m.webp",
+980,
+633
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|8",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2003JuneM1-8q.webp",
+905,
+525
+]
+],
+"mi": [
+[
+"2003JuneM1-8m.webp",
+980,
+545
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|5",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2003NovemberM1-5q.webp",
+905,
+402
+]
+],
+"mi": [
+[
+"2003NovemberM1-5m.webp",
+979,
+481
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|7",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2003NovemberM1-7q.webp",
+905,
+1108
+]
+],
+"mi": [
+[
+"2003NovemberM1-7m.webp",
+979,
+959
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|5",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2004JanuaryM1-5q.webp",
+905,
+835
+]
+],
+"mi": [
+[
+"2004JanuaryM1-5m.webp",
+980,
+508
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|2",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-2q.webp",
+905,
+602
+]
+],
+"mi": [
+[
+"2004NovemberM1-2m.webp",
+980,
+563
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|5",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2005JanuaryM1-5q.webp",
+844,
+865
+]
+],
+"mi": [
+[
+"2005JanuaryM1-5m.webp",
+980,
+1271
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|7",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2005JuneM1-7q.webp",
+842,
+703
+]
+],
+"mi": [
+[
+"2005JuneM1-7m.webp",
+979,
+478
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|7",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2006JanuaryM1-7q.webp",
+847,
+703
+]
+],
+"mi": [
+[
+"2006JanuaryM1-7m.webp",
+980,
+652
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|6",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2006JuneM1-6q.webp",
+847,
+534
+]
+],
+"mi": [
+[
+"2006JuneM1-6m.webp",
+979,
+1273
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|3",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2007JanuaryM1-3q.webp",
+847,
+286
+]
+],
+"mi": [
+[
+"2007JanuaryM1-3m.webp",
+979,
+342
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|7",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2007JanuaryM1-7q.webp",
+847,
+1059
+]
+],
+"mi": [
+[
+"2007JanuaryM1-7m.webp",
+979,
+688
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|6",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2007JuneM1-6q.webp",
+847,
+994
+]
+],
+"mi": [
+[
+"2007JuneM1-6m.webp",
+979,
+583
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|7",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2008JanuaryM1-7q.webp",
+842,
+807
+]
+],
+"mi": [
+[
+"2008JanuaryM1-7m.webp",
+979,
+493
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|3",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2008JuneM1-3q.webp",
+842,
+324
+]
+],
+"mi": [
+[
+"2008JuneM1-3m.webp",
+979,
+338
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|6",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2009JanuaryM1-6q.webp",
+842,
+349
+]
+],
+"mi": [
+[
+"2009JanuaryM1-6m.webp",
+979,
+712
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|7",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2009JanuaryM1-7q.webp",
+842,
+904
+]
+],
+"mi": [
+[
+"2009JanuaryM1-7m.webp",
+979,
+711
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|6",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2009JuneM1-6q.webp",
+842,
+447
+]
+],
+"mi": [
+[
+"2009JuneM1-6m.webp",
+979,
+567
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|6",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2010JanuaryM1-6q.webp",
+845,
+863
+]
+],
+"mi": [
+[
+"2010JanuaryM1-6m.webp",
+979,
+586
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|8",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2010JuneM1-8q.webp",
+842,
+724
+]
+],
+"mi": [
+[
+"2010JuneM1-8m.webp",
+979,
+695
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|4",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2011JanuaryM1-4q.webp",
+844,
+326
+]
+],
+"mi": [
+[
+"2011JanuaryM1-4m.webp",
+979,
+545
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|7",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2011JanuaryM1-7q.webp",
+844,
+926
+]
+],
+"mi": [
+[
+"2011JanuaryM1-7m.webp",
+979,
+1053
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|6",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2011JuneM1-6q.webp",
+844,
+842
+]
+],
+"mi": [
+[
+"2011JuneM1-6m.webp",
+979,
+425
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|2",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-2q.webp",
+844,
+349
+]
+],
+"mi": [
+[
+"2012JanuaryM1-2m.webp",
+979,
+607
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|3",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2012JanuaryM1-3q.webp",
+844,
+542
+]
+],
+"mi": [
+[
+"2012JanuaryM1-3m.webp",
+979,
+399
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|5",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2012JuneM1-5q.webp",
+844,
+451
+]
+],
+"mi": [
+[
+"2012JuneM1-5m.webp",
+979,
+1247
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|7",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2012JuneM1-7q.webp",
+844,
+805
+]
+],
+"mi": [
+[
+"2012JuneM1-7m.webp",
+979,
+1658
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|7",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2013JanuaryM1-7q.webp",
+844,
+922
+]
+],
+"mi": [
+[
+"2013JanuaryM1-7m.webp",
+979,
+637
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|2",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2013JuneM1-2q.webp",
+844,
+252
+]
+],
+"mi": [
+[
+"2013JuneM1-2m.webp",
+979,
+574
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|8",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneM1-8q.webp",
+844,
+716
+]
+],
+"mi": [
+[
+"2013JuneM1-8m.webp",
+979,
+1036
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|3",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2013JuneRM1-3q.webp",
+844,
+657
+]
+],
+"mi": [
+[
+"2013JuneRM1-3m.webp",
+979,
+957
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|5",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneM1-5q.webp",
+845,
+422
+]
+],
+"mi": [
+[
+"2014JuneM1-5m.webp",
+1009,
+1063
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|7",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2014JuneM1-7q.webp",
+845,
+886
+]
+],
+"mi": [
+[
+"2014JuneM1-7m.webp",
+1009,
+1772
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|2",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneRM1-2q.webp",
+845,
+251
+]
+],
+"mi": [
+[
+"2014JuneRM1-2m.webp",
+1009,
+689
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|5",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2014JuneRM1-5q.webp",
+845,
+810
+]
+],
+"mi": [
+[
+"2014JuneRM1-5m.webp",
+1009,
+1264
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|4",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneM1-4q.webp",
+844,
+538
+]
+],
+"mi": [
+[
+"2015JuneM1-4m.webp",
+980,
+668
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|8",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2015JuneM1-8q.webp",
+844,
+781
+]
+],
+"mi": [
+[
+"2015JuneM1-8m.webp",
+980,
+1731
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|2",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneM1-2q.webp",
+835,
+520
+]
+],
+"mi": [
+[
+"2016JuneM1-2m.webp",
+980,
+734
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|7",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016JuneM1-7q.webp",
+835,
+324
+]
+],
+"mi": [
+[
+"2016JuneM1-7m.webp",
+980,
+2472
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|8",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2016JuneM1-8q.webp",
+835,
+718
+]
+],
+"mi": [
+[
+"2016JuneM1-8m.webp",
+980,
+1137
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|5",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneM1-5q.webp",
+835,
+395
+]
+],
+"mi": [
+[
+"2017JuneM1-5m.webp",
+980,
+447
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|8",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2017JuneM1-8q.webp",
+835,
+1130
+]
+],
+"mi": [
+[
+"2017JuneM1-8m.webp",
+980,
+1380
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|5",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneM1-5q.webp",
+835,
+678
+]
+],
+"mi": [
+[
+"2018JuneM1-5m.webp",
+980,
+885
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|6",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JuneM1-6q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2018JuneM1-6m.webp",
+980,
+1395
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|7",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2018JuneM1-7q.webp",
+835,
+1070
+]
+],
+"mi": [
+[
+"2018JuneM1-7m.webp",
+980,
+1311
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "Forces and friction",
+"sections": [
+[
+"5.1",
+"Resolving forces"
+],
+[
+"5.2",
+"Inclined planes"
+],
+[
+"5.3",
+"Friction"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|6",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"SpecimenM1-6q.webp",
+905,
+571
+]
+],
+"mi": [
+[
+"SpecimenM1-6m.webp",
+1009,
+577
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|7",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2001JanuaryM1-7q.webp",
+905,
+399
+]
+],
+"mi": [
+[
+"2001JanuaryM1-7m.webp",
+977,
+1050
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|6",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2001JuneM1-6q.webp",
+905,
+449
+]
+],
+"mi": [
+[
+"2001JuneM1-6m.webp",
+977,
+1042
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|8",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-8q.webp",
+905,
+817
+]
+],
+"mi": [
+[
+"2002JanuaryM1-8m.webp",
+977,
+622
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|7",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2002JuneM1-7q.webp",
+905,
+885
+]
+],
+"mi": [
+[
+"2002JuneM1-7m.webp",
+980,
+889
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|5",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-5q.webp",
+905,
+782
+]
+],
+"mi": [
+[
+"2002NovemberM1-5m.webp",
+980,
+403
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|8",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2002NovemberM1-8q.webp",
+905,
+1016
+]
+],
+"mi": [
+[
+"2002NovemberM1-8m.webp",
+980,
+508
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|8",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-8q.webp",
+905,
+885
+]
+],
+"mi": [
+[
+"2003JanuaryM1-8m.webp",
+980,
+633
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|6",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2003JuneM1-6q.webp",
+905,
+217
+]
+],
+"mi": [
+[
+"2003JuneM1-6m.webp",
+980,
+300
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|3",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2003NovemberM1-3q.webp",
+905,
+500
+]
+],
+"mi": [
+[
+"2003NovemberM1-3m.webp",
+979,
+448
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|7",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2003NovemberM1-7q.webp",
+905,
+1108
+]
+],
+"mi": [
+[
+"2003NovemberM1-7m.webp",
+979,
+959
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|3",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2004JanuaryM1-3q.webp",
+905,
+349
+]
+],
+"mi": [
+[
+"2004JanuaryM1-3m.webp",
+980,
+538
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|5",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2004JanuaryM1-5q.webp",
+905,
+835
+]
+],
+"mi": [
+[
+"2004JanuaryM1-5m.webp",
+980,
+508
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|5",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2004JuneM1-5q.webp",
+905,
+663
+]
+],
+"mi": [
+[
+"2004JuneM1-5m.webp",
+980,
+836
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|7",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2004JuneM1-7q.webp",
+905,
+749
+]
+],
+"mi": [
+[
+"2004JuneM1-7m.webp",
+980,
+921
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|7",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-7q.webp",
+905,
+641
+]
+],
+"mi": [
+[
+"2004NovemberM1-7m.webp",
+980,
+642
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|4",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2005JanuaryM1-4q.webp",
+844,
+632
+]
+],
+"mi": [
+[
+"2005JanuaryM1-4m.webp",
+980,
+1220
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|5",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2005JanuaryM1-5q.webp",
+844,
+865
+]
+],
+"mi": [
+[
+"2005JanuaryM1-5m.webp",
+980,
+1271
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|4",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2005JuneM1-4q.webp",
+842,
+440
+]
+],
+"mi": [
+[
+"2005JuneM1-4m.webp",
+979,
+308
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|7",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2005JuneM1-7q.webp",
+842,
+703
+]
+],
+"mi": [
+[
+"2005JuneM1-7m.webp",
+979,
+478
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|5",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2006JanuaryM1-5q.webp",
+847,
+576
+]
+],
+"mi": [
+[
+"2006JanuaryM1-5m.webp",
+980,
+555
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|7",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2006JanuaryM1-7q.webp",
+847,
+703
+]
+],
+"mi": [
+[
+"2006JanuaryM1-7m.webp",
+980,
+652
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|4",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2006JuneM1-4q.webp",
+847,
+527
+]
+],
+"mi": [
+[
+"2006JuneM1-4m.webp",
+979,
+1274
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|6",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2007JanuaryM1-6q.webp",
+847,
+489
+]
+],
+"mi": [
+[
+"2007JanuaryM1-6m.webp",
+979,
+634
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|7",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2007JanuaryM1-7q.webp",
+847,
+1059
+]
+],
+"mi": [
+[
+"2007JanuaryM1-7m.webp",
+979,
+688
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|4",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2008JanuaryM1-4q.webp",
+842,
+678
+]
+],
+"mi": [
+[
+"2008JanuaryM1-4m.webp",
+979,
+307
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|7",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2008JanuaryM1-7q.webp",
+842,
+807
+]
+],
+"mi": [
+[
+"2008JanuaryM1-7m.webp",
+979,
+493
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|8",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2008JuneM1-8q.webp",
+842,
+810
+]
+],
+"mi": [
+[
+"2008JuneM1-8m.webp",
+979,
+936
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|7",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2009JanuaryM1-7q.webp",
+842,
+904
+]
+],
+"mi": [
+[
+"2009JanuaryM1-7m.webp",
+979,
+711
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|4",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2009JuneM1-4q.webp",
+842,
+172
+]
+],
+"mi": [
+[
+"2009JuneM1-4m.webp",
+979,
+282
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|5",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2010JanuaryM1-5q.webp",
+845,
+599
+]
+],
+"mi": [
+[
+"2010JanuaryM1-5m.webp",
+979,
+997
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|6",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2010JanuaryM1-6q.webp",
+845,
+863
+]
+],
+"mi": [
+[
+"2010JanuaryM1-6m.webp",
+979,
+586
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|3",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2010JuneM1-3q.webp",
+842,
+387
+]
+],
+"mi": [
+[
+"2010JuneM1-3m.webp",
+979,
+199
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|7",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2011JanuaryM1-7q.webp",
+844,
+926
+]
+],
+"mi": [
+[
+"2011JanuaryM1-7m.webp",
+979,
+1053
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|6",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2011JuneM1-6q.webp",
+844,
+842
+]
+],
+"mi": [
+[
+"2011JuneM1-6m.webp",
+979,
+425
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|8",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-8q.webp",
+844,
+670
+]
+],
+"mi": [
+[
+"2012JanuaryM1-8m.webp",
+979,
+781
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|4",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JanuaryM1-4q.webp",
+844,
+154
+]
+],
+"mi": [
+[
+"2013JanuaryM1-4m.webp",
+979,
+287
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|7",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2013JanuaryM1-7q.webp",
+844,
+922
+]
+],
+"mi": [
+[
+"2013JanuaryM1-7m.webp",
+979,
+637
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|3",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-3q.webp",
+844,
+657
+]
+],
+"mi": [
+[
+"2013JuneRM1-3m.webp",
+979,
+957
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|5",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-5q.webp",
+844,
+607
+]
+],
+"mi": [
+[
+"2013JuneRM1-5m.webp",
+979,
+715
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|7",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-7q.webp",
+844,
+650
+]
+],
+"mi": [
+[
+"2013JuneRM1-7m.webp",
+979,
+1029
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|2",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneM1-2q.webp",
+845,
+587
+]
+],
+"mi": [
+[
+"2014JuneM1-2m.webp",
+1009,
+581
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|8",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2015JuneM1-8q.webp",
+844,
+781
+]
+],
+"mi": [
+[
+"2015JuneM1-8m.webp",
+980,
+1731
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|3",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2016JuneM1-3q.webp",
+835,
+226
+]
+],
+"mi": [
+[
+"2016JuneM1-3m.webp",
+980,
+815
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|8",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2016JuneM1-8q.webp",
+835,
+718
+]
+],
+"mi": [
+[
+"2016JuneM1-8m.webp",
+980,
+1137
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|8",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2017JuneM1-8q.webp",
+835,
+1130
+]
+],
+"mi": [
+[
+"2017JuneM1-8m.webp",
+980,
+1380
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|7",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2018JuneM1-7q.webp",
+835,
+1070
+]
+],
+"mi": [
+[
+"2018JuneM1-7m.webp",
+980,
+1311
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Momentum and impulse",
+"sections": [
+[
+"6.1",
+"Momentum in one dimension"
+],
+[
+"6.2",
+"Conservation of momentum"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|5",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenM1-5q.webp",
+905,
+441
+]
+],
+"mi": [
+[
+"SpecimenM1-5m.webp",
+1009,
+506
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|5",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2001JanuaryM1-5q.webp",
+905,
+409
+]
+],
+"mi": [
+[
+"2001JanuaryM1-5m.webp",
+977,
+517
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|1",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2001JuneM1-1q.webp",
+905,
+325
+]
+],
+"mi": [
+[
+"2001JuneM1-1m.webp",
+977,
+1047
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|1",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 3,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-1q.webp",
+905,
+111
+]
+],
+"mi": [
+[
+"2002JanuaryM1-1m.webp",
+977,
+149
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|2",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-2q.webp",
+905,
+284
+]
+],
+"mi": [
+[
+"2002JanuaryM1-2m.webp",
+977,
+281
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|2",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2002JuneM1-2q.webp",
+905,
+345
+]
+],
+"mi": [
+[
+"2002JuneM1-2m.webp",
+980,
+364
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|6",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-6q.webp",
+905,
+473
+]
+],
+"mi": [
+[
+"2002NovemberM1-6m.webp",
+980,
+340
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|8",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-8q.webp",
+905,
+1016
+]
+],
+"mi": [
+[
+"2002NovemberM1-8m.webp",
+980,
+508
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|1",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-1q.webp",
+905,
+219
+]
+],
+"mi": [
+[
+"2003JanuaryM1-1m.webp",
+980,
+192
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|2",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2003JuneM1-2q.webp",
+905,
+429
+]
+],
+"mi": [
+[
+"2003JuneM1-2m.webp",
+980,
+226
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|2",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2003NovemberM1-2q.webp",
+905,
+383
+]
+],
+"mi": [
+[
+"2003NovemberM1-2m.webp",
+979,
+513
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|1",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2004JanuaryM1-1q.webp",
+905,
+268
+]
+],
+"mi": [
+[
+"2004JanuaryM1-1m.webp",
+980,
+383
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|2",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2004JuneM1-2q.webp",
+905,
+370
+]
+],
+"mi": [
+[
+"2004JuneM1-2m.webp",
+980,
+655
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|3",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2004JuneM1-3q.webp",
+905,
+358
+]
+],
+"mi": [
+[
+"2004JuneM1-3m.webp",
+980,
+891
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|4",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-4q.webp",
+905,
+414
+]
+],
+"mi": [
+[
+"2004NovemberM1-4m.webp",
+980,
+669
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|1",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JanuaryM1-1q.webp",
+844,
+351
+]
+],
+"mi": [
+[
+"2005JanuaryM1-1m.webp",
+980,
+1123
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|6",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2005JanuaryM1-6q.webp",
+844,
+520
+]
+],
+"mi": [
+[
+"2005JanuaryM1-6m.webp",
+980,
+1269
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|2",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2005JuneM1-2q.webp",
+842,
+276
+]
+],
+"mi": [
+[
+"2005JuneM1-2m.webp",
+979,
+288
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|2",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2006JanuaryM1-2q.webp",
+847,
+475
+]
+],
+"mi": [
+[
+"2006JanuaryM1-2m.webp",
+980,
+358
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|2",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2006JuneM1-2q.webp",
+847,
+331
+]
+],
+"mi": [
+[
+"2006JuneM1-2m.webp",
+979,
+1239
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|4",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2007JanuaryM1-4q.webp",
+847,
+436
+]
+],
+"mi": [
+[
+"2007JanuaryM1-4m.webp",
+979,
+234
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|2",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2007JuneM1-2q.webp",
+847,
+275
+]
+],
+"mi": [
+[
+"2007JuneM1-2m.webp",
+979,
+520
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|1",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2008JanuaryM1-1q.webp",
+842,
+324
+]
+],
+"mi": [
+[
+"2008JanuaryM1-1m.webp",
+979,
+442
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|1",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2008JuneM1-1q.webp",
+842,
+275
+]
+],
+"mi": [
+[
+"2008JuneM1-1m.webp",
+979,
+393
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|3",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2009JanuaryM1-3q.webp",
+842,
+447
+]
+],
+"mi": [
+[
+"2009JanuaryM1-3m.webp",
+979,
+367
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|3",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2009JuneM1-3q.webp",
+842,
+349
+]
+],
+"mi": [
+[
+"2009JuneM1-3m.webp",
+979,
+449
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|1",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2010JanuaryM1-1q.webp",
+845,
+277
+]
+],
+"mi": [
+[
+"2010JanuaryM1-1m.webp",
+979,
+233
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|2",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2010JuneM1-2q.webp",
+842,
+276
+]
+],
+"mi": [
+[
+"2010JuneM1-2m.webp",
+979,
+423
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|1",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2011JanuaryM1-1q.webp",
+844,
+350
+]
+],
+"mi": [
+[
+"2011JanuaryM1-1m.webp",
+979,
+270
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|2",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2011JuneM1-2q.webp",
+844,
+276
+]
+],
+"mi": [
+[
+"2011JuneM1-2m.webp",
+979,
+310
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|1",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-1q.webp",
+844,
+300
+]
+],
+"mi": [
+[
+"2012JanuaryM1-1m.webp",
+979,
+529
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|1",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2012JuneM1-1q.webp",
+844,
+325
+]
+],
+"mi": [
+[
+"2012JuneM1-1m.webp",
+979,
+995
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|1",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JanuaryM1-1q.webp",
+844,
+260
+]
+],
+"mi": [
+[
+"2013JanuaryM1-1m.webp",
+979,
+237
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|1",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2013JuneM1-1q.webp",
+844,
+276
+]
+],
+"mi": [
+[
+"2013JuneM1-1m.webp",
+979,
+851
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|1",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-1q.webp",
+844,
+251
+]
+],
+"mi": [
+[
+"2013JuneRM1-1m.webp",
+979,
+935
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|3",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2014JuneM1-3q.webp",
+845,
+569
+]
+],
+"mi": [
+[
+"2014JuneM1-3m.webp",
+1009,
+1416
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|5",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneRM1-5q.webp",
+845,
+810
+]
+],
+"mi": [
+[
+"2014JuneRM1-5m.webp",
+1009,
+1264
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|1",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2015JuneM1-1q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2015JuneM1-1m.webp",
+980,
+680
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|3",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JuneM1-3q.webp",
+835,
+226
+]
+],
+"mi": [
+[
+"2016JuneM1-3m.webp",
+980,
+815
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|2",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneM1-2q.webp",
+835,
+325
+]
+],
+"mi": [
+[
+"2017JuneM1-2m.webp",
+980,
+1032
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|1",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JuneM1-1q.webp",
+835,
+301
+]
+],
+"mi": [
+[
+"2018JuneM1-1m.webp",
+980,
+1094
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|4",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JuneM1-4q.webp",
+835,
+498
+]
+],
+"mi": [
+[
+"2018JuneM1-4m.webp",
+980,
+2396
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Statics of a particle",
+"sections": [
+[
+"7.1",
+"Static particles"
+],
+[
+"7.2",
+"Modelling with statics"
+],
+[
+"7.3",
+"Friction and static particles"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|1",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenM1-1q.webp",
+905,
+549
+]
+],
+"mi": [
+[
+"SpecimenM1-1m.webp",
+1009,
+240
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|2",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2001JanuaryM1-2q.webp",
+905,
+502
+]
+],
+"mi": [
+[
+"2001JanuaryM1-2m.webp",
+977,
+596
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|4",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2001JuneM1-4q.webp",
+905,
+585
+]
+],
+"mi": [
+[
+"2001JuneM1-4m.webp",
+977,
+599
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|7",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-7q.webp",
+905,
+996
+]
+],
+"mi": [
+[
+"2002JanuaryM1-7m.webp",
+977,
+429
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|4",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2002JuneM1-4q.webp",
+905,
+664
+]
+],
+"mi": [
+[
+"2002JuneM1-4m.webp",
+980,
+575
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|1",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-1q.webp",
+905,
+676
+]
+],
+"mi": [
+[
+"2002NovemberM1-1m.webp",
+980,
+199
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|2",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-2q.webp",
+905,
+865
+]
+],
+"mi": [
+[
+"2003JanuaryM1-2m.webp",
+980,
+344
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|5",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-5q.webp",
+905,
+565
+]
+],
+"mi": [
+[
+"2003JanuaryM1-5m.webp",
+980,
+240
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|4",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2003JuneM1-4q.webp",
+905,
+406
+]
+],
+"mi": [
+[
+"2003JuneM1-4m.webp",
+980,
+384
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|4",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2004JanuaryM1-4q.webp",
+905,
+573
+]
+],
+"mi": [
+[
+"2004JanuaryM1-4m.webp",
+980,
+622
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|1",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2004JuneM1-1q.webp",
+905,
+555
+]
+],
+"mi": [
+[
+"2004JuneM1-1m.webp",
+980,
+830
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|5",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2004JuneM1-5q.webp",
+905,
+663
+]
+],
+"mi": [
+[
+"2004JuneM1-5m.webp",
+980,
+836
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|8",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-8q.webp",
+905,
+876
+]
+],
+"mi": [
+[
+"2004NovemberM1-8m.webp",
+980,
+561
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|4",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2005JanuaryM1-4q.webp",
+844,
+632
+]
+],
+"mi": [
+[
+"2005JanuaryM1-4m.webp",
+980,
+1220
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|3",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JuneM1-3q.webp",
+842,
+451
+]
+],
+"mi": [
+[
+"2005JuneM1-3m.webp",
+979,
+309
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|5",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2006JanuaryM1-5q.webp",
+847,
+576
+]
+],
+"mi": [
+[
+"2006JanuaryM1-5m.webp",
+980,
+555
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|4",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2006JuneM1-4q.webp",
+847,
+527
+]
+],
+"mi": [
+[
+"2006JuneM1-4m.webp",
+979,
+1274
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|1",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2007JanuaryM1-1q.webp",
+847,
+475
+]
+],
+"mi": [
+[
+"2007JanuaryM1-1m.webp",
+979,
+153
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|1",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2007JuneM1-1q.webp",
+847,
+657
+]
+],
+"mi": [
+[
+"2007JuneM1-1m.webp",
+979,
+292
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|5",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2007JuneM1-5q.webp",
+847,
+450
+]
+],
+"mi": [
+[
+"2007JuneM1-5m.webp",
+979,
+491
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|4",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2008JanuaryM1-4q.webp",
+842,
+678
+]
+],
+"mi": [
+[
+"2008JanuaryM1-4m.webp",
+979,
+307
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|7",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2008JuneM1-7q.webp",
+842,
+565
+]
+],
+"mi": [
+[
+"2008JuneM1-7m.webp",
+979,
+444
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|5",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2009JanuaryM1-5q.webp",
+842,
+759
+]
+],
+"mi": [
+[
+"2009JanuaryM1-5m.webp",
+979,
+647
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|5",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2009JuneM1-5q.webp",
+842,
+447
+]
+],
+"mi": [
+[
+"2009JuneM1-5m.webp",
+979,
+236
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|3",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2010JanuaryM1-3q.webp",
+845,
+496
+]
+],
+"mi": [
+[
+"2010JanuaryM1-3m.webp",
+979,
+453
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|5",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2010JanuaryM1-5q.webp",
+845,
+599
+]
+],
+"mi": [
+[
+"2010JanuaryM1-5m.webp",
+979,
+997
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|7",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneM1-7q.webp",
+842,
+594
+]
+],
+"mi": [
+[
+"2010JuneM1-7m.webp",
+979,
+233
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|6",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2011JanuaryM1-6q.webp",
+844,
+1162
+]
+],
+"mi": [
+[
+"2011JanuaryM1-6m.webp",
+979,
+1022
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|3",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2011JuneM1-3q.webp",
+844,
+608
+]
+],
+"mi": [
+[
+"2011JuneM1-3m.webp",
+979,
+383
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|3",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-3q.webp",
+844,
+542
+]
+],
+"mi": [
+[
+"2012JanuaryM1-3m.webp",
+979,
+399
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|3",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JuneM1-3q.webp",
+844,
+610
+]
+],
+"mi": [
+[
+"2012JuneM1-3m.webp",
+979,
+1027
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|3",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JanuaryM1-3q.webp",
+844,
+595
+]
+],
+"mi": [
+[
+"2013JanuaryM1-3m.webp",
+979,
+308
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|3",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JuneM1-3q.webp",
+844,
+523
+]
+],
+"mi": [
+[
+"2013JuneM1-3m.webp",
+979,
+736
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|2",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-2q.webp",
+844,
+509
+]
+],
+"mi": [
+[
+"2013JuneRM1-2m.webp",
+979,
+1474
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|1",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JuneM1-1q.webp",
+845,
+562
+]
+],
+"mi": [
+[
+"2014JuneM1-1m.webp",
+1009,
+863
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|1",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JuneRM1-1q.webp",
+845,
+704
+]
+],
+"mi": [
+[
+"2014JuneRM1-1m.webp",
+1009,
+740
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|7",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2014JuneRM1-7q.webp",
+845,
+728
+]
+],
+"mi": [
+[
+"2014JuneRM1-7m.webp",
+1009,
+1043
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|3",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneM1-3q.webp",
+844,
+570
+]
+],
+"mi": [
+[
+"2015JuneM1-3m.webp",
+980,
+1421
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|5",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneM1-5q.webp",
+835,
+478
+]
+],
+"mi": [
+[
+"2016JuneM1-5m.webp",
+980,
+851
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|1",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneM1-1q.webp",
+835,
+105
+]
+],
+"mi": [
+[
+"2017JuneM1-1m.webp",
+980,
+506
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|4",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneM1-4q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2017JuneM1-4m.webp",
+980,
+453
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|2",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneM1-2q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2018JuneM1-2m.webp",
+980,
+922
+]
+]
+}
+]
+},
+{
+"n": 8,
+"title": "Moments",
+"sections": [
+[
+"8.1",
+"Moments"
+],
+[
+"8.2",
+"Resultant moments"
+],
+[
+"8.3",
+"Equilibrium"
+],
+[
+"8.4",
+"Centres of mass"
+],
+[
+"8.5",
+"Tilting"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (6677)|3",
+"paper": "Specimen paper",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"SpecimenM1-3q.webp",
+905,
+681
+]
+],
+"mi": [
+[
+"SpecimenM1-3m.webp",
+1009,
+519
+]
+]
+},
+{
+"id": "January 2001|M1 (6677)|1",
+"paper": "January 2001",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2001JanuaryM1-1q.webp",
+905,
+418
+]
+],
+"mi": [
+[
+"2001JanuaryM1-1m.webp",
+977,
+473
+]
+]
+},
+{
+"id": "June 2001|M1 (6677)|5",
+"paper": "June 2001",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2001JuneM1-5q.webp",
+905,
+878
+]
+],
+"mi": [
+[
+"2001JuneM1-5m.webp",
+977,
+1015
+]
+]
+},
+{
+"id": "January 2002|M1 (6677)|5",
+"paper": "January 2002",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2002JanuaryM1-5q.webp",
+905,
+699
+]
+],
+"mi": [
+[
+"2002JanuaryM1-5m.webp",
+977,
+412
+]
+]
+},
+{
+"id": "June 2002|M1 (6677)|3",
+"paper": "June 2002",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2002JuneM1-3q.webp",
+905,
+776
+]
+],
+"mi": [
+[
+"2002JuneM1-3m.webp",
+980,
+696
+]
+]
+},
+{
+"id": "November 2002|M1 (6677)|4",
+"paper": "November 2002",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2002NovemberM1-4q.webp",
+905,
+739
+]
+],
+"mi": [
+[
+"2002NovemberM1-4m.webp",
+980,
+440
+]
+]
+},
+{
+"id": "January 2003|M1 (6677)|6",
+"paper": "January 2003",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2003JanuaryM1-6q.webp",
+905,
+520
+]
+],
+"mi": [
+[
+"2003JanuaryM1-6m.webp",
+980,
+495
+]
+]
+},
+{
+"id": "June 2003|M1 (6677)|1",
+"paper": "June 2003",
+"unit": "M1 (6677)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2003JuneM1-1q.webp",
+905,
+515
+]
+],
+"mi": [
+[
+"2003JuneM1-1m.webp",
+980,
+369
+]
+]
+},
+{
+"id": "November 2003|M1 (6677)|6",
+"paper": "November 2003",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2003NovemberM1-6q.webp",
+905,
+703
+]
+],
+"mi": [
+[
+"2003NovemberM1-6m.webp",
+979,
+378
+]
+]
+},
+{
+"id": "January 2004|M1 (6677)|2",
+"paper": "January 2004",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2004JanuaryM1-2q.webp",
+905,
+579
+]
+],
+"mi": [
+[
+"2004JanuaryM1-2m.webp",
+980,
+532
+]
+]
+},
+{
+"id": "June 2004|M1 (6677)|4",
+"paper": "June 2004",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2004JuneM1-4q.webp",
+905,
+687
+]
+],
+"mi": [
+[
+"2004JuneM1-4m.webp",
+980,
+936
+]
+]
+},
+{
+"id": "November 2004|M1 (6677)|3",
+"paper": "November 2004",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2004NovemberM1-3q.webp",
+905,
+611
+]
+],
+"mi": [
+[
+"2004NovemberM1-3m.webp",
+980,
+706
+]
+]
+},
+{
+"id": "January 2005|M1 (6677)|2",
+"paper": "January 2005",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JanuaryM1-2q.webp",
+844,
+607
+]
+],
+"mi": [
+[
+"2005JanuaryM1-2m.webp",
+980,
+1246
+]
+]
+},
+{
+"id": "June 2005|M1 (6677)|6",
+"paper": "June 2005",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2005JuneM1-6q.webp",
+842,
+489
+]
+],
+"mi": [
+[
+"2005JuneM1-6m.webp",
+979,
+357
+]
+]
+},
+{
+"id": "January 2006|M1 (6677)|3",
+"paper": "January 2006",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2006JanuaryM1-3q.webp",
+847,
+629
+]
+],
+"mi": [
+[
+"2006JanuaryM1-3m.webp",
+980,
+311
+]
+]
+},
+{
+"id": "June 2006|M1 (6677)|5",
+"paper": "June 2006",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2006JuneM1-5q.webp",
+847,
+667
+]
+],
+"mi": [
+[
+"2006JuneM1-5m.webp",
+979,
+1273
+]
+]
+},
+{
+"id": "January 2007|M1 (6677)|2",
+"paper": "January 2007",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2007JanuaryM1-2q.webp",
+847,
+688
+]
+],
+"mi": [
+[
+"2007JanuaryM1-2m.webp",
+979,
+365
+]
+]
+},
+{
+"id": "June 2007|M1 (6677)|3",
+"paper": "June 2007",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2007JuneM1-3q.webp",
+847,
+534
+]
+],
+"mi": [
+[
+"2007JuneM1-3m.webp",
+979,
+331
+]
+]
+},
+{
+"id": "January 2008|M1 (6677)|5",
+"paper": "January 2008",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2008JanuaryM1-5q.webp",
+842,
+863
+]
+],
+"mi": [
+[
+"2008JanuaryM1-5m.webp",
+979,
+575
+]
+]
+},
+{
+"id": "June 2008|M1 (6677)|6",
+"paper": "June 2008",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2008JuneM1-6q.webp",
+842,
+697
+]
+],
+"mi": [
+[
+"2008JuneM1-6m.webp",
+979,
+851
+]
+]
+},
+{
+"id": "January 2009|M1 (6677)|4",
+"paper": "January 2009",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2009JanuaryM1-4q.webp",
+842,
+771
+]
+],
+"mi": [
+[
+"2009JanuaryM1-4m.webp",
+979,
+704
+]
+]
+},
+{
+"id": "June 2009|M1 (6677)|7",
+"paper": "June 2009",
+"unit": "M1 (6677)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2009JuneM1-7q.webp",
+842,
+790
+]
+],
+"mi": [
+[
+"2009JuneM1-7m.webp",
+979,
+467
+]
+]
+},
+{
+"id": "January 2010|M1 (6677)|4",
+"paper": "January 2010",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JanuaryM1-4q.webp",
+845,
+746
+]
+],
+"mi": [
+[
+"2010JanuaryM1-4m.webp",
+979,
+675
+]
+]
+},
+{
+"id": "June 2010|M1 (6677)|4",
+"paper": "June 2010",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2010JuneM1-4q.webp",
+842,
+203
+]
+],
+"mi": [
+[
+"2010JuneM1-4m.webp",
+979,
+317
+]
+]
+},
+{
+"id": "January 2011|M1 (6677)|3",
+"paper": "January 2011",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2011JanuaryM1-3q.webp",
+844,
+545
+]
+],
+"mi": [
+[
+"2011JanuaryM1-3m.webp",
+979,
+828
+]
+]
+},
+{
+"id": "June 2011|M1 (6677)|5",
+"paper": "June 2011",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2011JuneM1-5q.webp",
+844,
+447
+]
+],
+"mi": [
+[
+"2011JuneM1-5m.webp",
+979,
+588
+]
+]
+},
+{
+"id": "January 2012|M1 (6677)|4",
+"paper": "January 2012",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JanuaryM1-4q.webp",
+844,
+517
+]
+],
+"mi": [
+[
+"2012JanuaryM1-4m.webp",
+979,
+624
+]
+]
+},
+{
+"id": "June 2012|M1 (6677)|2",
+"paper": "June 2012",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2012JuneM1-2q.webp",
+844,
+462
+]
+],
+"mi": [
+[
+"2012JuneM1-2m.webp",
+979,
+1016
+]
+]
+},
+{
+"id": "January 2013|M1 (6677)|2",
+"paper": "January 2013",
+"unit": "M1 (6677)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JanuaryM1-2q.webp",
+844,
+986
+]
+],
+"mi": [
+[
+"2013JanuaryM1-2m.webp",
+979,
+375
+]
+]
+},
+{
+"id": "June 2013|M1 (6677)|6",
+"paper": "June 2013",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2013JuneM1-6q.webp",
+844,
+424
+]
+],
+"mi": [
+[
+"2013JuneM1-6m.webp",
+979,
+1477
+]
+]
+},
+{
+"id": "June 2013 (R)|M1 (6677)|8",
+"paper": "June 2013 (R)",
+"unit": "M1 (6677)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2013JuneRM1-8q.webp",
+844,
+582
+]
+],
+"mi": [
+[
+"2013JuneRM1-8m.webp",
+979,
+1415
+]
+]
+},
+{
+"id": "June 2014|M1 (6677)|4",
+"paper": "June 2014",
+"unit": "M1 (6677)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneM1-4q.webp",
+845,
+756
+]
+],
+"mi": [
+[
+"2014JuneM1-4m.webp",
+1009,
+1107
+]
+]
+},
+{
+"id": "June 2014 (R)|M1 (6677)|6",
+"paper": "June 2014 (R)",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JuneRM1-6q.webp",
+845,
+826
+]
+],
+"mi": [
+[
+"2014JuneRM1-6m.webp",
+1009,
+1339
+]
+]
+},
+{
+"id": "June 2015|M1 (6677)|5",
+"paper": "June 2015",
+"unit": "M1 (6677)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2015JuneM1-5q.webp",
+844,
+955
+]
+],
+"mi": [
+[
+"2015JuneM1-5m.webp",
+980,
+1684
+]
+]
+},
+{
+"id": "June 2016|M1 (6677)|6",
+"paper": "June 2016",
+"unit": "M1 (6677)",
+"q": "6",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JuneM1-6q.webp",
+835,
+422
+]
+],
+"mi": [
+[
+"2016JuneM1-6m.webp",
+980,
+2070
+]
+]
+},
+{
+"id": "June 2017|M1 (6677)|3",
+"paper": "June 2017",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneM1-3q.webp",
+835,
+350
+]
+],
+"mi": [
+[
+"2017JuneM1-3m.webp",
+980,
+1137
+]
+]
+},
+{
+"id": "June 2018|M1 (6677)|3",
+"paper": "June 2018",
+"unit": "M1 (6677)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JuneM1-3q.webp",
+835,
+722
+]
+],
+"mi": [
+[
+"2018JuneM1-3m.webp",
+980,
+950
+]
+]
+}
+]
+}
+]
+},
+{
+"key": "new",
+"label": "IAL M1 papers (2013\u20132025)",
+"chapters": [
+{
+"n": 1,
+"title": "Mathematical models in mechanics",
+"sections": [
+[
+"1.1",
+"Constructing a model"
+],
+[
+"1.2",
+"Modelling assumptions"
+],
+[
+"1.3",
+"Quantities and units"
+]
+],
+"qs": [
+{
+"id": "January 2016|M1 (IAL)|1",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2016JanuaryIALM1-1q.webp",
+835,
+373
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-1m.webp",
+1009,
+662
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|4",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2016JuneIALM1-4q.webp",
+835,
+783
+]
+],
+"mi": [
+[
+"2016JuneIALM1-4m.webp",
+980,
+1074
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|4",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2017JanuaryIALM1-4q.webp",
+835,
+775
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-4m.webp",
+980,
+1958
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|7",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2017OctoberIALM1-7q.webp",
+835,
+948
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-7m.webp",
+980,
+1285
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|4",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2018SpecimenIALM1-4q.webp",
+858,
+780
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-4m.webp",
+980,
+1320
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|2",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2018OctoberIALM1-2q.webp",
+835,
+673
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-2m.webp",
+980,
+1053
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|4",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2019JanuaryIALM1-4q.webp",
+835,
+864
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-4m.webp",
+980,
+984
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|2",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2020JanuaryIALM1-2q.webp",
+835,
+710
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-2m.webp",
+980,
+1062
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|7",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 18,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2020JanuaryIALM1-7q.webp",
+835,
+1253
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-7m.webp",
+980,
+1616
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|7",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2021OctoberIALM1-7q.webp",
+835,
+1002
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-7m.webp",
+980,
+1123
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|3",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2022JanuaryIALM1-3q.webp",
+835,
+787
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-3m.webp",
+980,
+1108
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|3",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2022JuneIALM1-3q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2022JuneIALM1-3m.webp",
+980,
+749
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|4",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 8 (Moments), so you can leave them until then. This question is also in the Chapter 8 pack.",
+"qi": [
+[
+"2023JuneIALM1-4q.webp",
+905,
+982
+]
+],
+"mi": [
+[
+"2023JuneIALM1-4m.webp",
+980,
+2241
+]
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Constant acceleration",
+"sections": [
+[
+"2.1",
+"Displacement-time graphs"
+],
+[
+"2.2",
+"Velocity-time graphs"
+],
+[
+"2.3",
+"Acceleration-time graphs"
+],
+[
+"2.4",
+"Constant acceleration formulae 1"
+],
+[
+"2.5",
+"Constant acceleration formulae 2"
+],
+[
+"2.6",
+"Vertical motion under gravity"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (IAL)|5",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-5q.webp",
+858,
+290
+]
+],
+"mi": [
+[
+"SpecimenIALM1-5m.webp",
+980,
+535
+]
+]
+},
+{
+"id": "Specimen paper|M1 (IAL)|6",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-6q.webp",
+858,
+290
+]
+],
+"mi": [
+[
+"SpecimenIALM1-6m.webp",
+980,
+421
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|5",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-5q.webp",
+835,
+202
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-5m.webp",
+980,
+831
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|8",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-8q.webp",
+835,
+520
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-8m.webp",
+980,
+1693
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|2",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JuneIALM1-2q.webp",
+835,
+392
+]
+],
+"mi": [
+[
+"2014JuneIALM1-2m.webp",
+1324,
+816
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|6",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2014JuneIALM1-6q.webp",
+835,
+491
+]
+],
+"mi": [
+[
+"2014JuneIALM1-6m.webp",
+1324,
+821
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|4",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-4q.webp",
+835,
+128
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-4m.webp",
+980,
+964
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|7",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-7q.webp",
+835,
+422
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-7m.webp",
+980,
+1149
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|4",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-4q.webp",
+835,
+203
+]
+],
+"mi": [
+[
+"2015JuneIALM1-4m.webp",
+1411,
+254
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|5",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-5q.webp",
+835,
+301
+]
+],
+"mi": [
+[
+"2015JuneIALM1-5m.webp",
+1411,
+649
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|4",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALM1-4q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-4m.webp",
+1009,
+1765
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|1",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JuneIALM1-1q.webp",
+835,
+251
+]
+],
+"mi": [
+[
+"2016JuneIALM1-1m.webp",
+980,
+1209
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|6",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2016JuneIALM1-6q.webp",
+835,
+888
+]
+],
+"mi": [
+[
+"2016JuneIALM1-6m.webp",
+980,
+2054
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|6",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-6q.webp",
+835,
+128
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-6m.webp",
+980,
+617
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|7",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-7q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-7m.webp",
+980,
+1290
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|1",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALM1-1q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-1m.webp",
+980,
+947
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|7",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2017JanuaryIALM1-7q.webp",
+835,
+1059
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-7m.webp",
+980,
+1705
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|5",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-5q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2017JuneIALM1-5m.webp",
+980,
+1082
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|5",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017OctoberIALM1-5q.webp",
+835,
+351
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-5m.webp",
+980,
+1039
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|6",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017OctoberIALM1-6q.webp",
+835,
+413
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-6m.webp",
+980,
+1332
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|1",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018SpecimenIALM1-1q.webp",
+858,
+255
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-1m.webp",
+980,
+1217
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|6",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2018SpecimenIALM1-6q.webp",
+858,
+875
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-6m.webp",
+980,
+2381
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|5",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-5q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-5m.webp",
+980,
+2047
+]
+]
+},
+{
+"id": "June 2018|M1 (IAL)|3",
+"paper": "June 2018",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneIALM1-3q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2018JuneIALM1-3m.webp",
+1411,
+957
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|3",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-3q.webp",
+835,
+302
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-3m.webp",
+980,
+938
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|5",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-5q.webp",
+835,
+705
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-5m.webp",
+980,
+1707
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|6",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALM1-6q.webp",
+835,
+571
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-6m.webp",
+980,
+1423
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|3",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2020JanuaryIALM1-3q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-3m.webp",
+980,
+1575
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|5",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2020JanuaryIALM1-5q.webp",
+835,
+498
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-5m.webp",
+980,
+1024
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|2",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-2q.webp",
+835,
+523
+]
+],
+"mi": [
+[
+"2020JuneIALM1-2m.webp",
+980,
+1715
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|8",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-8q.webp",
+835,
+686
+]
+],
+"mi": [
+[
+"2020JuneIALM1-8m.webp",
+980,
+710
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|1",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-1q.webp",
+835,
+299
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-1m.webp",
+980,
+1016
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|7",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-7q.webp",
+835,
+541
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-7m.webp",
+980,
+1105
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|2",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-2q.webp",
+835,
+376
+]
+],
+"mi": [
+[
+"2021JuneIALM1-2m.webp",
+980,
+654
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|8",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-8q.webp",
+835,
+644
+]
+],
+"mi": [
+[
+"2021JuneIALM1-8m.webp",
+980,
+1137
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|3",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-3q.webp",
+835,
+624
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-3m.webp",
+980,
+1082
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|6",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-6q.webp",
+835,
+577
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-6m.webp",
+980,
+804
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|4",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-4q.webp",
+835,
+298
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-4m.webp",
+980,
+1038
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|2",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-2q.webp",
+835,
+291
+]
+],
+"mi": [
+[
+"2022JuneIALM1-2m.webp",
+980,
+1382
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|7",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-7q.webp",
+835,
+539
+]
+],
+"mi": [
+[
+"2022JuneIALM1-7m.webp",
+980,
+1337
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|5",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-5q.webp",
+835,
+375
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-5m.webp",
+980,
+1133
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|1",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-1q.webp",
+905,
+1292
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-1m.webp",
+980,
+1777
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|5",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-5q.webp",
+905,
+867
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-5m.webp",
+980,
+1139
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|3",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2023JuneIALM1-3q.webp",
+905,
+340
+]
+],
+"mi": [
+[
+"2023JuneIALM1-3m.webp",
+980,
+751
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|5",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-5q.webp",
+905,
+1547
+]
+],
+"mi": [
+[
+"2023JuneIALM1-5m.webp",
+980,
+2182
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|2",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberIALM1-2q.webp",
+905,
+825
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-2m.webp",
+980,
+1213
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|6",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-6q.webp",
+905,
+536
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-6m.webp",
+980,
+2125
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|5",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2024JuneIALM1-5q.webp",
+905,
+1021
+]
+],
+"mi": [
+[
+"2024JuneIALM1-5m.webp",
+980,
+1560
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|4",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2024OctoberIALM1-4q.webp",
+905,
+1668
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-4m.webp",
+980,
+1291
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|7",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2024OctoberIALM1-7q.webp",
+905,
+609
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-7m.webp",
+980,
+1821
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|2",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2025JanuaryIALM1-2q.webp",
+905,
+701
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-2m.webp",
+980,
+1911
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|3",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-3q.webp",
+905,
+427
+]
+],
+"mi": [
+[
+"2025JuneIALM1-3m.webp",
+980,
+1081
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Vectors in mechanics",
+"sections": [
+[
+"3.1",
+"Working with vectors"
+],
+[
+"3.2",
+"Vectors in i and j notation"
+],
+[
+"3.3",
+"The velocity of a particle as a vector"
+],
+[
+"3.4",
+"Velocity and time using vectors"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (IAL)|1",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-1q.webp",
+858,
+115
+]
+],
+"mi": [
+[
+"SpecimenIALM1-1m.webp",
+980,
+176
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|2",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-2q.webp",
+835,
+253
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-2m.webp",
+980,
+592
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|7",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-7q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-7m.webp",
+980,
+975
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|5",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JuneIALM1-5q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2014JuneIALM1-5m.webp",
+1324,
+667
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|3",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-3q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-3m.webp",
+980,
+736
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|7",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-7q.webp",
+835,
+155
+]
+],
+"mi": [
+[
+"2015JuneIALM1-7m.webp",
+1411,
+395
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|6",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALM1-6q.webp",
+835,
+569
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-6m.webp",
+1009,
+862
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|2",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2016OctoberIALM1-2q.webp",
+835,
+317
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-2m.webp",
+980,
+630
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|4",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-4q.webp",
+835,
+506
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-4m.webp",
+980,
+723
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|3",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALM1-3q.webp",
+835,
+643
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-3m.webp",
+980,
+1373
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|6",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-6q.webp",
+835,
+275
+]
+],
+"mi": [
+[
+"2017JuneIALM1-6m.webp",
+980,
+603
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|7",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-7q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2017JuneIALM1-7m.webp",
+980,
+1173
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|4",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017OctoberIALM1-4q.webp",
+835,
+276
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-4m.webp",
+980,
+1244
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|6",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2018JanuaryIALM1-6q.webp",
+835,
+422
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-6m.webp",
+980,
+749
+]
+]
+},
+{
+"id": "June 2018|M1 (IAL)|5",
+"paper": "June 2018",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2018JuneIALM1-5q.webp",
+835,
+520
+]
+],
+"mi": [
+[
+"2018JuneIALM1-5m.webp",
+1411,
+869
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|6",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-6q.webp",
+835,
+620
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-6m.webp",
+980,
+1057
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|2",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALM1-2q.webp",
+835,
+337
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-2m.webp",
+980,
+1047
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|6",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2020JanuaryIALM1-6q.webp",
+835,
+350
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-6m.webp",
+980,
+1158
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|5",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-5q.webp",
+835,
+474
+]
+],
+"mi": [
+[
+"2020JuneIALM1-5m.webp",
+980,
+1261
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|5",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-5q.webp",
+835,
+226
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-5m.webp",
+980,
+907
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|6",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-6q.webp",
+835,
+644
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-6m.webp",
+980,
+1790
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|3",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2021JuneIALM1-3q.webp",
+835,
+596
+]
+],
+"mi": [
+[
+"2021JuneIALM1-3m.webp",
+980,
+834
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|5",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-5q.webp",
+835,
+498
+]
+],
+"mi": [
+[
+"2021JuneIALM1-5m.webp",
+980,
+697
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|4",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-4q.webp",
+835,
+247
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-4m.webp",
+980,
+617
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|8",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-8q.webp",
+835,
+507
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-8m.webp",
+980,
+893
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|6",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2022JanuaryIALM1-6q.webp",
+835,
+423
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-6m.webp",
+980,
+909
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|8",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-8q.webp",
+835,
+636
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-8m.webp",
+980,
+1175
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|6",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-6q.webp",
+835,
+182
+]
+],
+"mi": [
+[
+"2022JuneIALM1-6m.webp",
+980,
+895
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|8",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-8q.webp",
+835,
+648
+]
+],
+"mi": [
+[
+"2022JuneIALM1-8m.webp",
+980,
+1285
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|6",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Dynamics of a particle moving in a straight line), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2022OctoberIALM1-6q.webp",
+835,
+357
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-6m.webp",
+980,
+839
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|8",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-8q.webp",
+835,
+537
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-8m.webp",
+980,
+1324
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|3",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-3q.webp",
+905,
+342
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-3m.webp",
+980,
+1429
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|1",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2023JuneIALM1-1q.webp",
+905,
+494
+]
+],
+"mi": [
+[
+"2023JuneIALM1-1m.webp",
+980,
+1001
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|8",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-8q.webp",
+905,
+1228
+]
+],
+"mi": [
+[
+"2023JuneIALM1-8m.webp",
+980,
+1119
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|4",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberIALM1-4q.webp",
+905,
+488
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-4m.webp",
+980,
+1111
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|6",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2023OctoberIALM1-6q.webp",
+905,
+861
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-6m.webp",
+980,
+2162
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|4",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-4q.webp",
+905,
+636
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-4m.webp",
+980,
+2641
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|7",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-7q.webp",
+905,
+532
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-7m.webp",
+980,
+1998
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|2",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-2q.webp",
+905,
+552
+]
+],
+"mi": [
+[
+"2024JuneIALM1-2m.webp",
+980,
+786
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|7",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-7q.webp",
+905,
+1210
+]
+],
+"mi": [
+[
+"2024JuneIALM1-7m.webp",
+980,
+1462
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|3",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2024OctoberIALM1-3q.webp",
+905,
+591
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-3m.webp",
+980,
+2011
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|5",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALM1-5q.webp",
+905,
+364
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-5m.webp",
+980,
+935
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|2",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-2q.webp",
+905,
+572
+]
+],
+"mi": [
+[
+"2025JuneIALM1-2m.webp",
+980,
+778
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|7",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-7q.webp",
+905,
+673
+]
+],
+"mi": [
+[
+"2025JuneIALM1-7m.webp",
+980,
+1583
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Dynamics of a particle moving in a straight line",
+"sections": [
+[
+"4.1",
+"Force diagrams"
+],
+[
+"4.2",
+"Forces as vectors"
+],
+[
+"4.3",
+"Forces and acceleration"
+],
+[
+"4.4",
+"Motion in two dimensions"
+],
+[
+"4.5",
+"Connected particles"
+],
+[
+"4.6",
+"Pulleys"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (IAL)|8",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-8q.webp",
+858,
+927
+]
+],
+"mi": [
+[
+"SpecimenIALM1-8m.webp",
+980,
+735
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|6",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2014JanuaryIALM1-6q.webp",
+835,
+693
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-6m.webp",
+980,
+884
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|7",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2014JuneIALM1-7q.webp",
+835,
+999
+]
+],
+"mi": [
+[
+"2014JuneIALM1-7m.webp",
+1324,
+1199
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|8",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2015JanuaryIALM1-8q.webp",
+835,
+848
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-8m.webp",
+980,
+1348
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|8",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2015JuneIALM1-8q.webp",
+835,
+965
+]
+],
+"mi": [
+[
+"2015JuneIALM1-8m.webp",
+1411,
+867
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|1",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALM1-1q.webp",
+835,
+373
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-1m.webp",
+1009,
+662
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|7",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2016JanuaryIALM1-7q.webp",
+835,
+1131
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-7m.webp",
+1009,
+1024
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|3",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2016JuneIALM1-3q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2016JuneIALM1-3m.webp",
+980,
+1194
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|5",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneIALM1-5q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2016JuneIALM1-5m.webp",
+980,
+898
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|2",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-2q.webp",
+835,
+317
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-2m.webp",
+980,
+630
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|8",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2016OctoberIALM1-8q.webp",
+835,
+634
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-8m.webp",
+980,
+756
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|2",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALM1-2q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-2m.webp",
+980,
+956
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|7",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALM1-7q.webp",
+835,
+1059
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-7m.webp",
+980,
+1705
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|8",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2017JuneIALM1-8q.webp",
+835,
+853
+]
+],
+"mi": [
+[
+"2017JuneIALM1-8m.webp",
+980,
+1121
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|7",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2017OctoberIALM1-7q.webp",
+835,
+948
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-7m.webp",
+980,
+1285
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|3",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2018SpecimenIALM1-3q.webp",
+858,
+343
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-3m.webp",
+980,
+1272
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|5",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018SpecimenIALM1-5q.webp",
+858,
+350
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-5m.webp",
+980,
+1065
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|6",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-6q.webp",
+835,
+422
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-6m.webp",
+980,
+749
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|8",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2018JanuaryIALM1-8q.webp",
+835,
+751
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-8m.webp",
+980,
+1113
+]
+]
+},
+{
+"id": "June 2018|M1 (IAL)|6",
+"paper": "June 2018",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneIALM1-6q.webp",
+835,
+497
+]
+],
+"mi": [
+[
+"2018JuneIALM1-6m.webp",
+1411,
+710
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|7",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2018OctoberIALM1-7q.webp",
+835,
+565
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-7m.webp",
+980,
+935
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|3",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALM1-3q.webp",
+835,
+751
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-3m.webp",
+980,
+632
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|7",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2019JanuaryIALM1-7q.webp",
+835,
+843
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-7m.webp",
+980,
+1271
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|7",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 18,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2020JanuaryIALM1-7q.webp",
+835,
+1253
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-7m.webp",
+980,
+1616
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|6",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2020JuneIALM1-6q.webp",
+835,
+680
+]
+],
+"mi": [
+[
+"2020JuneIALM1-6m.webp",
+980,
+636
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|7",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-7q.webp",
+835,
+636
+]
+],
+"mi": [
+[
+"2020JuneIALM1-7m.webp",
+980,
+657
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|8",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2021JanuaryIALM1-8q.webp",
+835,
+946
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-8m.webp",
+980,
+1422
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|3",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-3q.webp",
+835,
+596
+]
+],
+"mi": [
+[
+"2021JuneIALM1-3m.webp",
+980,
+834
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|4",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-4q.webp",
+835,
+962
+]
+],
+"mi": [
+[
+"2021JuneIALM1-4m.webp",
+980,
+368
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|7",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2021OctoberIALM1-7q.webp",
+835,
+1002
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-7m.webp",
+980,
+1123
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|6",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-6q.webp",
+835,
+423
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-6m.webp",
+980,
+909
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|7",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2022JanuaryIALM1-7q.webp",
+835,
+1010
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-7m.webp",
+980,
+1123
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|4",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-4q.webp",
+835,
+802
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-4m.webp",
+980,
+383
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|6",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-6q.webp",
+835,
+357
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-6m.webp",
+980,
+839
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|7",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2022OctoberIALM1-7q.webp",
+835,
+888
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-7m.webp",
+980,
+1311
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|7",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-7q.webp",
+905,
+789
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-7m.webp",
+980,
+1252
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|2",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2023JuneIALM1-2q.webp",
+905,
+632
+]
+],
+"mi": [
+[
+"2023JuneIALM1-2m.webp",
+980,
+1545
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|3",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-3q.webp",
+905,
+340
+]
+],
+"mi": [
+[
+"2023JuneIALM1-3m.webp",
+980,
+751
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|7",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2023JuneIALM1-7q.webp",
+905,
+1032
+]
+],
+"mi": [
+[
+"2023JuneIALM1-7m.webp",
+980,
+1274
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|7",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2023OctoberIALM1-7q.webp",
+905,
+893
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-7m.webp",
+980,
+1869
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|3",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-3q.webp",
+905,
+448
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-3m.webp",
+980,
+1694
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|3",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-3q.webp",
+905,
+704
+]
+],
+"mi": [
+[
+"2024JuneIALM1-3m.webp",
+980,
+580
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|5",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-5q.webp",
+905,
+1021
+]
+],
+"mi": [
+[
+"2024JuneIALM1-5m.webp",
+980,
+1560
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|8",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 5 (Forces and friction), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2024JuneIALM1-8q.webp",
+905,
+1401
+]
+],
+"mi": [
+[
+"2024JuneIALM1-8m.webp",
+980,
+1937
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|5",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2024OctoberIALM1-5q.webp",
+905,
+1013
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-5m.webp",
+980,
+1269
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|1",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALM1-1q.webp",
+905,
+417
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-1m.webp",
+980,
+1090
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|7",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALM1-7q.webp",
+905,
+968
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-7m.webp",
+980,
+2073
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|8",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 4 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2025JuneIALM1-8q.webp",
+905,
+1216
+]
+],
+"mi": [
+[
+"2025JuneIALM1-8m.webp",
+980,
+2138
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "Forces and friction",
+"sections": [
+[
+"5.1",
+"Resolving forces"
+],
+[
+"5.2",
+"Inclined planes"
+],
+[
+"5.3",
+"Friction"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (IAL)|3",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-3q.webp",
+858,
+383
+]
+],
+"mi": [
+[
+"SpecimenIALM1-3m.webp",
+980,
+210
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|6",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-6q.webp",
+835,
+693
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-6m.webp",
+980,
+884
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|7",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2014JuneIALM1-7q.webp",
+835,
+999
+]
+],
+"mi": [
+[
+"2014JuneIALM1-7m.webp",
+1324,
+1199
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|5",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-5q.webp",
+835,
+442
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-5m.webp",
+980,
+613
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|8",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-8q.webp",
+835,
+848
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-8m.webp",
+980,
+1348
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|3",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-3q.webp",
+835,
+591
+]
+],
+"mi": [
+[
+"2015JuneIALM1-3m.webp",
+1411,
+614
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|8",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-8q.webp",
+835,
+965
+]
+],
+"mi": [
+[
+"2015JuneIALM1-8m.webp",
+1411,
+867
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|3",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALM1-3q.webp",
+835,
+334
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-3m.webp",
+1009,
+497
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|7",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALM1-7q.webp",
+835,
+1131
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-7m.webp",
+1009,
+1024
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|8",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-8q.webp",
+835,
+634
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-8m.webp",
+980,
+756
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|6",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2017JanuaryIALM1-6q.webp",
+835,
+1054
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-6m.webp",
+980,
+1513
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|8",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-8q.webp",
+835,
+853
+]
+],
+"mi": [
+[
+"2017JuneIALM1-8m.webp",
+980,
+1121
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|1",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017OctoberIALM1-1q.webp",
+835,
+182
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-1m.webp",
+980,
+506
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|7",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2017OctoberIALM1-7q.webp",
+835,
+948
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-7m.webp",
+980,
+1285
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|4",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-4q.webp",
+835,
+313
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-4m.webp",
+980,
+790
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|8",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-8q.webp",
+835,
+751
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-8m.webp",
+980,
+1113
+]
+]
+},
+{
+"id": "June 2018|M1 (IAL)|4",
+"paper": "June 2018",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JuneIALM1-4q.webp",
+835,
+432
+]
+],
+"mi": [
+[
+"2018JuneIALM1-4m.webp",
+1411,
+802
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|7",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-7q.webp",
+835,
+565
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-7m.webp",
+980,
+935
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|8",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2018OctoberIALM1-8q.webp",
+835,
+627
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-8m.webp",
+980,
+2297
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|7",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALM1-7q.webp",
+835,
+843
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-7m.webp",
+980,
+1271
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|7",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 18,
+"note": "",
+"qi": [
+[
+"2020JanuaryIALM1-7q.webp",
+835,
+1253
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-7m.webp",
+980,
+1616
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|6",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-6q.webp",
+835,
+680
+]
+],
+"mi": [
+[
+"2020JuneIALM1-6m.webp",
+980,
+636
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|8",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-8q.webp",
+835,
+946
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-8m.webp",
+980,
+1422
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|6",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-6q.webp",
+835,
+537
+]
+],
+"mi": [
+[
+"2021JuneIALM1-6m.webp",
+980,
+800
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|2",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 6 (Momentum and impulse), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2021OctoberIALM1-2q.webp",
+835,
+379
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-2m.webp",
+980,
+968
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|7",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-7q.webp",
+835,
+1002
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-7m.webp",
+980,
+1123
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|7",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-7q.webp",
+835,
+1010
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-7m.webp",
+980,
+1123
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|3",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-3q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2022JuneIALM1-3m.webp",
+980,
+749
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|7",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-7q.webp",
+835,
+888
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-7m.webp",
+980,
+1311
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|8",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-8q.webp",
+905,
+1023
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-8m.webp",
+980,
+1501
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|6",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-6q.webp",
+905,
+593
+]
+],
+"mi": [
+[
+"2023JuneIALM1-6m.webp",
+980,
+955
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|7",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-7q.webp",
+905,
+1032
+]
+],
+"mi": [
+[
+"2023JuneIALM1-7m.webp",
+980,
+1274
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|7",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2023OctoberIALM1-7q.webp",
+905,
+893
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-7m.webp",
+980,
+1869
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|8",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2024JanuaryIALM1-8q.webp",
+905,
+883
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-8m.webp",
+980,
+1058
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|6",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-6q.webp",
+905,
+1057
+]
+],
+"mi": [
+[
+"2024JuneIALM1-6m.webp",
+980,
+1081
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|8",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-8q.webp",
+905,
+1401
+]
+],
+"mi": [
+[
+"2024JuneIALM1-8m.webp",
+980,
+1937
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|6",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2024OctoberIALM1-6q.webp",
+905,
+748
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-6m.webp",
+980,
+1568
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|2",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALM1-2q.webp",
+905,
+701
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-2m.webp",
+980,
+1911
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|4",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-4q.webp",
+905,
+728
+]
+],
+"mi": [
+[
+"2025JuneIALM1-4m.webp",
+980,
+1075
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|6",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 5 content. The other parts need Chapter 7 (Statics of a particle), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2025JuneIALM1-6q.webp",
+905,
+895
+]
+],
+"mi": [
+[
+"2025JuneIALM1-6m.webp",
+980,
+1584
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Momentum and impulse",
+"sections": [
+[
+"6.1",
+"Momentum in one dimension"
+],
+[
+"6.2",
+"Conservation of momentum"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (IAL)|2",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-2q.webp",
+858,
+279
+]
+],
+"mi": [
+[
+"SpecimenIALM1-2m.webp",
+980,
+429
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|1",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-1q.webp",
+835,
+251
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-1m.webp",
+980,
+595
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|1",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneIALM1-1q.webp",
+835,
+322
+]
+],
+"mi": [
+[
+"2014JuneIALM1-1m.webp",
+1324,
+521
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|1",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-1q.webp",
+835,
+324
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-1m.webp",
+980,
+902
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|2",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-2q.webp",
+835,
+300
+]
+],
+"mi": [
+[
+"2015JuneIALM1-2m.webp",
+1411,
+447
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|2",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALM1-2q.webp",
+835,
+287
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-2m.webp",
+1009,
+851
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|2",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneIALM1-2q.webp",
+835,
+300
+]
+],
+"mi": [
+[
+"2016JuneIALM1-2m.webp",
+980,
+718
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|3",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneIALM1-3q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2016JuneIALM1-3m.webp",
+980,
+1194
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|1",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-1q.webp",
+835,
+324
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-1m.webp",
+980,
+1058
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|5",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALM1-5q.webp",
+835,
+300
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-5m.webp",
+980,
+1536
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|3",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-3q.webp",
+835,
+325
+]
+],
+"mi": [
+[
+"2017JuneIALM1-3m.webp",
+980,
+892
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|4",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-4q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2017JuneIALM1-4m.webp",
+980,
+921
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|3",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017OctoberIALM1-3q.webp",
+835,
+178
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-3m.webp",
+980,
+610
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|2",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018SpecimenIALM1-2q.webp",
+858,
+264
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-2m.webp",
+980,
+857
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|3",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018SpecimenIALM1-3q.webp",
+858,
+343
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-3m.webp",
+980,
+1272
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|3",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-3q.webp",
+835,
+315
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-3m.webp",
+980,
+1373
+]
+]
+},
+{
+"id": "June 2018|M1 (IAL)|1",
+"paper": "June 2018",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JuneIALM1-1q.webp",
+835,
+226
+]
+],
+"mi": [
+[
+"2018JuneIALM1-1m.webp",
+1411,
+781
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|1",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-1q.webp",
+835,
+291
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-1m.webp",
+980,
+810
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|1",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALM1-1q.webp",
+835,
+252
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-1m.webp",
+980,
+715
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|1",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020JanuaryIALM1-1q.webp",
+835,
+463
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-1m.webp",
+980,
+1007
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|1",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-1q.webp",
+835,
+350
+]
+],
+"mi": [
+[
+"2020JuneIALM1-1m.webp",
+980,
+776
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|2",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-2q.webp",
+835,
+368
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-2m.webp",
+980,
+911
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|1",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-1q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2021JuneIALM1-1m.webp",
+980,
+720
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|2",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-2q.webp",
+835,
+379
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-2m.webp",
+980,
+968
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|2",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-2q.webp",
+835,
+298
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-2m.webp",
+980,
+876
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|1",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-1q.webp",
+835,
+280
+]
+],
+"mi": [
+[
+"2022JuneIALM1-1m.webp",
+980,
+601
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|1",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-1q.webp",
+835,
+287
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-1m.webp",
+980,
+622
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|2",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-2q.webp",
+905,
+381
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-2m.webp",
+980,
+1152
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|1",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-1q.webp",
+905,
+494
+]
+],
+"mi": [
+[
+"2023JuneIALM1-1m.webp",
+980,
+1001
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|3",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberIALM1-3q.webp",
+905,
+565
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-3m.webp",
+980,
+1750
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|2",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-2q.webp",
+905,
+565
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-2m.webp",
+980,
+966
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|1",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-1q.webp",
+905,
+347
+]
+],
+"mi": [
+[
+"2024JuneIALM1-1m.webp",
+980,
+827
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|1",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024OctoberIALM1-1q.webp",
+905,
+381
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-1m.webp",
+980,
+909
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|7",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2024OctoberIALM1-7q.webp",
+905,
+609
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-7m.webp",
+980,
+1821
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|3",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALM1-3q.webp",
+905,
+604
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-3m.webp",
+980,
+1400
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|1",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-1q.webp",
+905,
+665
+]
+],
+"mi": [
+[
+"2025JuneIALM1-1m.webp",
+980,
+892
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|8",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-8q.webp",
+905,
+1216
+]
+],
+"mi": [
+[
+"2025JuneIALM1-8m.webp",
+980,
+2138
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Statics of a particle",
+"sections": [
+[
+"7.1",
+"Static particles"
+],
+[
+"7.2",
+"Modelling with statics"
+],
+[
+"7.3",
+"Friction and static particles"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (IAL)|7",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-7q.webp",
+858,
+583
+]
+],
+"mi": [
+[
+"SpecimenIALM1-7m.webp",
+980,
+281
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|4",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-4q.webp",
+835,
+496
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-4m.webp",
+980,
+620
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|3",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneIALM1-3q.webp",
+835,
+620
+]
+],
+"mi": [
+[
+"2014JuneIALM1-3m.webp",
+1324,
+1699
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|2",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-2q.webp",
+835,
+599
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-2m.webp",
+980,
+771
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|1",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-1q.webp",
+835,
+203
+]
+],
+"mi": [
+[
+"2015JuneIALM1-1m.webp",
+1411,
+341
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|7",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2016JuneIALM1-7q.webp",
+835,
+993
+]
+],
+"mi": [
+[
+"2016JuneIALM1-7m.webp",
+980,
+1161
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|5",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-5q.webp",
+835,
+415
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-5m.webp",
+980,
+542
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|6",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALM1-6q.webp",
+835,
+1054
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-6m.webp",
+980,
+1513
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|1",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-1q.webp",
+835,
+572
+]
+],
+"mi": [
+[
+"2017JuneIALM1-1m.webp",
+980,
+1209
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|7",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2018SpecimenIALM1-7q.webp",
+858,
+981
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-7m.webp",
+980,
+1447
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|1",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-1q.webp",
+835,
+496
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-1m.webp",
+980,
+1747
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|2",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-2q.webp",
+835,
+425
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-2m.webp",
+980,
+585
+]
+]
+},
+{
+"id": "June 2018|M1 (IAL)|7",
+"paper": "June 2018",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JuneIALM1-7q.webp",
+835,
+666
+]
+],
+"mi": [
+[
+"2018JuneIALM1-7m.webp",
+1411,
+766
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|4",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-4q.webp",
+835,
+693
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-4m.webp",
+980,
+727
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|8",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-8q.webp",
+835,
+627
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-8m.webp",
+980,
+2297
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|5",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALM1-5q.webp",
+835,
+569
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-5m.webp",
+980,
+1083
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|4",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2020JanuaryIALM1-4q.webp",
+835,
+921
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-4m.webp",
+980,
+1042
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|3",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-3q.webp",
+835,
+626
+]
+],
+"mi": [
+[
+"2020JuneIALM1-3m.webp",
+980,
+654
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|3",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-3q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-3m.webp",
+980,
+508
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|5",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-5q.webp",
+835,
+791
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-5m.webp",
+980,
+609
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|1",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-1q.webp",
+835,
+631
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-1m.webp",
+980,
+1061
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|5",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-5q.webp",
+835,
+553
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-5m.webp",
+980,
+1098
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|4",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-4q.webp",
+835,
+639
+]
+],
+"mi": [
+[
+"2022JuneIALM1-4m.webp",
+980,
+1027
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|3",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-3q.webp",
+835,
+574
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-3m.webp",
+980,
+1701
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|6",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-6q.webp",
+905,
+871
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-6m.webp",
+980,
+1616
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|2",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-2q.webp",
+905,
+632
+]
+],
+"mi": [
+[
+"2023JuneIALM1-2m.webp",
+980,
+1545
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|5",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023OctoberIALM1-5q.webp",
+905,
+1035
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-5m.webp",
+980,
+1251
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|1",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-1q.webp",
+905,
+785
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-1m.webp",
+980,
+881
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|8",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-8q.webp",
+905,
+883
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-8m.webp",
+980,
+1058
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|6",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024OctoberIALM1-6q.webp",
+905,
+748
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-6m.webp",
+980,
+1568
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|6",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALM1-6q.webp",
+905,
+893
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-6m.webp",
+980,
+2327
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|6",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-6q.webp",
+905,
+895
+]
+],
+"mi": [
+[
+"2025JuneIALM1-6m.webp",
+980,
+1584
+]
+]
+}
+]
+},
+{
+"n": 8,
+"title": "Moments",
+"sections": [
+[
+"8.1",
+"Moments"
+],
+[
+"8.2",
+"Resultant moments"
+],
+[
+"8.3",
+"Equilibrium"
+],
+[
+"8.4",
+"Centres of mass"
+],
+[
+"8.5",
+"Tilting"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|M1 (IAL)|4",
+"paper": "Specimen paper",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenIALM1-4q.webp",
+858,
+193
+]
+],
+"mi": [
+[
+"SpecimenIALM1-4m.webp",
+980,
+351
+]
+]
+},
+{
+"id": "January 2014|M1 (IAL)|3",
+"paper": "January 2014",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALM1-3q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2014JanuaryIALM1-3m.webp",
+980,
+433
+]
+]
+},
+{
+"id": "June 2014|M1 (IAL)|4",
+"paper": "June 2014",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneIALM1-4q.webp",
+835,
+654
+]
+],
+"mi": [
+[
+"2014JuneIALM1-4m.webp",
+1324,
+737
+]
+]
+},
+{
+"id": "January 2015|M1 (IAL)|6",
+"paper": "January 2015",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALM1-6q.webp",
+835,
+291
+]
+],
+"mi": [
+[
+"2015JanuaryIALM1-6m.webp",
+980,
+1145
+]
+]
+},
+{
+"id": "June 2015|M1 (IAL)|6",
+"paper": "June 2015",
+"unit": "M1 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2015JuneIALM1-6q.webp",
+835,
+662
+]
+],
+"mi": [
+[
+"2015JuneIALM1-6m.webp",
+1411,
+1012
+]
+]
+},
+{
+"id": "January 2016|M1 (IAL)|5",
+"paper": "January 2016",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALM1-5q.webp",
+835,
+702
+]
+],
+"mi": [
+[
+"2016JanuaryIALM1-5m.webp",
+1009,
+896
+]
+]
+},
+{
+"id": "June 2016|M1 (IAL)|4",
+"paper": "June 2016",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneIALM1-4q.webp",
+835,
+783
+]
+],
+"mi": [
+[
+"2016JuneIALM1-4m.webp",
+980,
+1074
+]
+]
+},
+{
+"id": "October 2016|M1 (IAL)|3",
+"paper": "October 2016",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016OctoberIALM1-3q.webp",
+835,
+458
+]
+],
+"mi": [
+[
+"2016OctoberIALM1-3m.webp",
+980,
+895
+]
+]
+},
+{
+"id": "January 2017|M1 (IAL)|4",
+"paper": "January 2017",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALM1-4q.webp",
+835,
+775
+]
+],
+"mi": [
+[
+"2017JanuaryIALM1-4m.webp",
+980,
+1958
+]
+]
+},
+{
+"id": "June 2017|M1 (IAL)|2",
+"paper": "June 2017",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneIALM1-2q.webp",
+835,
+680
+]
+],
+"mi": [
+[
+"2017JuneIALM1-2m.webp",
+980,
+928
+]
+]
+},
+{
+"id": "October 2017|M1 (IAL)|2",
+"paper": "October 2017",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017OctoberIALM1-2q.webp",
+835,
+701
+]
+],
+"mi": [
+[
+"2017OctoberIALM1-2m.webp",
+980,
+1091
+]
+]
+},
+{
+"id": "Specimen (2018)|M1 (IAL)|4",
+"paper": "Specimen (2018)",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018SpecimenIALM1-4q.webp",
+858,
+780
+]
+],
+"mi": [
+[
+"2018SpecimenIALM1-4m.webp",
+980,
+1320
+]
+]
+},
+{
+"id": "January 2018|M1 (IAL)|7",
+"paper": "January 2018",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALM1-7q.webp",
+835,
+530
+]
+],
+"mi": [
+[
+"2018JanuaryIALM1-7m.webp",
+980,
+2105
+]
+]
+},
+{
+"id": "June 2018|M1 (IAL)|2",
+"paper": "June 2018",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneIALM1-2q.webp",
+835,
+766
+]
+],
+"mi": [
+[
+"2018JuneIALM1-2m.webp",
+1411,
+865
+]
+]
+},
+{
+"id": "October 2018|M1 (IAL)|2",
+"paper": "October 2018",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018OctoberIALM1-2q.webp",
+835,
+673
+]
+],
+"mi": [
+[
+"2018OctoberIALM1-2m.webp",
+980,
+1053
+]
+]
+},
+{
+"id": "January 2019|M1 (IAL)|4",
+"paper": "January 2019",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALM1-4q.webp",
+835,
+864
+]
+],
+"mi": [
+[
+"2019JanuaryIALM1-4m.webp",
+980,
+984
+]
+]
+},
+{
+"id": "January 2020|M1 (IAL)|2",
+"paper": "January 2020",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2020JanuaryIALM1-2q.webp",
+835,
+710
+]
+],
+"mi": [
+[
+"2020JanuaryIALM1-2m.webp",
+980,
+1062
+]
+]
+},
+{
+"id": "June 2020|M1 (IAL)|4",
+"paper": "June 2020",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020JuneIALM1-4q.webp",
+835,
+855
+]
+],
+"mi": [
+[
+"2020JuneIALM1-4m.webp",
+980,
+1542
+]
+]
+},
+{
+"id": "January 2021|M1 (IAL)|4",
+"paper": "January 2021",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALM1-4q.webp",
+835,
+580
+]
+],
+"mi": [
+[
+"2021JanuaryIALM1-4m.webp",
+980,
+1070
+]
+]
+},
+{
+"id": "June 2021|M1 (IAL)|7",
+"paper": "June 2021",
+"unit": "M1 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JuneIALM1-7q.webp",
+835,
+785
+]
+],
+"mi": [
+[
+"2021JuneIALM1-7m.webp",
+980,
+1220
+]
+]
+},
+{
+"id": "October 2021|M1 (IAL)|1",
+"paper": "October 2021",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021OctoberIALM1-1q.webp",
+835,
+520
+]
+],
+"mi": [
+[
+"2021OctoberIALM1-1m.webp",
+980,
+937
+]
+]
+},
+{
+"id": "January 2022|M1 (IAL)|3",
+"paper": "January 2022",
+"unit": "M1 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALM1-3q.webp",
+835,
+787
+]
+],
+"mi": [
+[
+"2022JanuaryIALM1-3m.webp",
+980,
+1108
+]
+]
+},
+{
+"id": "June 2022|M1 (IAL)|5",
+"paper": "June 2022",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022JuneIALM1-5q.webp",
+835,
+570
+]
+],
+"mi": [
+[
+"2022JuneIALM1-5m.webp",
+980,
+1387
+]
+]
+},
+{
+"id": "October 2022|M1 (IAL)|2",
+"paper": "October 2022",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022OctoberIALM1-2q.webp",
+835,
+751
+]
+],
+"mi": [
+[
+"2022OctoberIALM1-2m.webp",
+980,
+1288
+]
+]
+},
+{
+"id": "January 2023|M1 (IAL)|4",
+"paper": "January 2023",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALM1-4q.webp",
+905,
+781
+]
+],
+"mi": [
+[
+"2023JanuaryIALM1-4m.webp",
+980,
+2354
+]
+]
+},
+{
+"id": "June 2023|M1 (IAL)|4",
+"paper": "June 2023",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023JuneIALM1-4q.webp",
+905,
+982
+]
+],
+"mi": [
+[
+"2023JuneIALM1-4m.webp",
+980,
+2241
+]
+]
+},
+{
+"id": "October 2023|M1 (IAL)|1",
+"paper": "October 2023",
+"unit": "M1 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2023OctoberIALM1-1q.webp",
+905,
+708
+]
+],
+"mi": [
+[
+"2023OctoberIALM1-1m.webp",
+980,
+1059
+]
+]
+},
+{
+"id": "January 2024|M1 (IAL)|5",
+"paper": "January 2024",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALM1-5q.webp",
+905,
+1027
+]
+],
+"mi": [
+[
+"2024JanuaryIALM1-5m.webp",
+980,
+1852
+]
+]
+},
+{
+"id": "June 2024|M1 (IAL)|4",
+"paper": "June 2024",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024JuneIALM1-4q.webp",
+905,
+1170
+]
+],
+"mi": [
+[
+"2024JuneIALM1-4m.webp",
+980,
+811
+]
+]
+},
+{
+"id": "October 2024|M1 (IAL)|2",
+"paper": "October 2024",
+"unit": "M1 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024OctoberIALM1-2q.webp",
+905,
+937
+]
+],
+"mi": [
+[
+"2024OctoberIALM1-2m.webp",
+980,
+2027
+]
+]
+},
+{
+"id": "January 2025|M1 (IAL)|4",
+"paper": "January 2025",
+"unit": "M1 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALM1-4q.webp",
+905,
+976
+]
+],
+"mi": [
+[
+"2025JanuaryIALM1-4m.webp",
+980,
+1837
+]
+]
+},
+{
+"id": "June 2025|M1 (IAL)|5",
+"paper": "June 2025",
+"unit": "M1 (IAL)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JuneIALM1-5q.webp",
+905,
+759
+]
+],
+"mi": [
+[
+"2025JuneIALM1-5m.webp",
+980,
+1187
+]
+]
+}
+]
+}
+]
+}
+]
+}
