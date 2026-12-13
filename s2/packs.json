@@ -1,0 +1,11996 @@
+{
+"sets": [
+{
+"key": "old",
+"label": "Old S2 (6684) papers (2001\u20132018)",
+"chapters": [
+{
+"n": 1,
+"title": "Binomial distributions",
+"sections": [
+[
+"1.1",
+"The binomial distribution"
+],
+[
+"1.2",
+"Cumulative probabilities"
+],
+[
+"1.3",
+"Mean and variance of the binomial distribution"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|S2 (6684)|3",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenS2-3q.webp",
+905,
+369
+]
+],
+"mi": [
+[
+"SpecimenS2-3m.webp",
+979,
+451
+]
+]
+},
+{
+"id": "Specimen paper|S2 (6684)|5",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"SpecimenS2-5q.webp",
+905,
+429
+]
+],
+"mi": [
+[
+"SpecimenS2-5m.webp",
+979,
+835
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|4",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2001JuneS2-4q.webp",
+905,
+468
+]
+],
+"mi": [
+[
+"2001JuneS2-4m.webp",
+977,
+511
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|3",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2002JanuaryS2-3q.webp",
+905,
+347
+]
+],
+"mi": [
+[
+"2002JanuaryS2-3m.webp",
+977,
+307
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|4",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2002JuneS2-4q.webp",
+905,
+456
+]
+],
+"mi": [
+[
+"2002JuneS2-4m.webp",
+980,
+599
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|6",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 20,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2003JanuaryS2-6q.webp",
+905,
+878
+]
+],
+"mi": [
+[
+"2003JanuaryS2-6m.webp",
+980,
+705
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|3",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2003JuneS2-3q.webp",
+905,
+334
+]
+],
+"mi": [
+[
+"2003JuneS2-3m.webp",
+1009,
+1134
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|4",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2003JuneS2-4q.webp",
+905,
+397
+]
+],
+"mi": [
+[
+"2003JuneS2-4m.webp",
+1009,
+397
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|2",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 2 (Poisson distributions), so you can leave them until then. This question is also in the Chapter 2 pack.",
+"qi": [
+[
+"2004JanuaryS2-2q.webp",
+905,
+351
+]
+],
+"mi": [
+[
+"2004JanuaryS2-2m.webp",
+980,
+216
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|3",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2004JanuaryS2-3q.webp",
+905,
+251
+]
+],
+"mi": [
+[
+"2004JanuaryS2-3m.webp",
+980,
+659
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|6",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2004JanuaryS2-6q.webp",
+905,
+431
+]
+],
+"mi": [
+[
+"2004JanuaryS2-6m.webp",
+980,
+700
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|4",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2004JuneS2-4q.webp",
+905,
+625
+]
+],
+"mi": [
+[
+"2004JuneS2-4m.webp",
+980,
+532
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|1",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JuneS2-1q.webp",
+847,
+276
+]
+],
+"mi": [
+[
+"2005JuneS2-1m.webp",
+979,
+354
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|5",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2005JuneS2-5q.webp",
+847,
+228
+]
+],
+"mi": [
+[
+"2005JuneS2-5m.webp",
+979,
+322
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|1",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2006JanuaryS2-1q.webp",
+905,
+274
+]
+],
+"mi": [
+[
+"2006JanuaryS2-1m.webp",
+980,
+765
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|7",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 19,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2006JanuaryS2-7q.webp",
+905,
+528
+]
+],
+"mi": [
+[
+"2006JanuaryS2-7m.webp",
+980,
+2380
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|5",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2006JuneS2-5q.webp",
+842,
+536
+]
+],
+"mi": [
+[
+"2006JuneS2-5m.webp",
+979,
+1183
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|7",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2006JuneS2-7q.webp",
+842,
+459
+]
+],
+"mi": [
+[
+"2006JuneS2-7m.webp",
+979,
+1207
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|6",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2007JanuaryS2-6q.webp",
+847,
+522
+]
+],
+"mi": [
+[
+"2007JanuaryS2-6m.webp",
+979,
+778
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|2",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-2q.webp",
+842,
+325
+]
+],
+"mi": [
+[
+"2008JanuaryS2-2m.webp",
+979,
+1039
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|1",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2010JanuaryS2-1q.webp",
+842,
+423
+]
+],
+"mi": [
+[
+"2010JanuaryS2-1m.webp",
+979,
+862
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|2",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2010JuneS2-2q.webp",
+842,
+546
+]
+],
+"mi": [
+[
+"2010JuneS2-2m.webp",
+979,
+1171
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|1",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2011JanuaryS2-1q.webp",
+844,
+522
+]
+],
+"mi": [
+[
+"2011JanuaryS2-1m.webp",
+979,
+1080
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|1",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 3,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2011JuneS2-1q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2011JuneS2-1m.webp",
+979,
+430
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|6",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2011JuneS2-6q.webp",
+844,
+448
+]
+],
+"mi": [
+[
+"2011JuneS2-6m.webp",
+979,
+1379
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|3",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JanuaryS2-3q.webp",
+844,
+473
+]
+],
+"mi": [
+[
+"2012JanuaryS2-3m.webp",
+979,
+845
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|5",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2012JanuaryS2-5q.webp",
+844,
+277
+]
+],
+"mi": [
+[
+"2012JanuaryS2-5m.webp",
+979,
+571
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|3",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2012JuneS2-3q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2012JuneS2-3m.webp",
+979,
+1209
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|8",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "8",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2012JuneS2-8q.webp",
+844,
+497
+]
+],
+"mi": [
+[
+"2012JuneS2-8m.webp",
+979,
+1107
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|3",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JanuaryS2-3q.webp",
+844,
+350
+]
+],
+"mi": [
+[
+"2013JanuaryS2-3m.webp",
+979,
+1238
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|6",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2013JuneS2-6q.webp",
+844,
+405
+]
+],
+"mi": [
+[
+"2013JuneS2-6m.webp",
+979,
+902
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|7",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2013JuneRS2-7q.webp",
+844,
+767
+]
+],
+"mi": [
+[
+"2013JuneRS2-7m.webp",
+979,
+1177
+]
+]
+},
+{
+"id": "June 2014|S2 (6684)|4",
+"paper": "June 2014",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2014JuneS2-4q.webp",
+845,
+569
+]
+],
+"mi": [
+[
+"2014JuneS2-4m.webp",
+1009,
+1112
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|2",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2014JuneRS2-2q.webp",
+845,
+667
+]
+],
+"mi": [
+[
+"2014JuneRS2-2m.webp",
+980,
+656
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|2",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2015JuneS2-2q.webp",
+844,
+374
+]
+],
+"mi": [
+[
+"2015JuneS2-2m.webp",
+980,
+991
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|2",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2016JuneS2-2q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2016JuneS2-2m.webp",
+980,
+1283
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|1",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2017JuneS2-1q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2017JuneS2-1m.webp",
+980,
+1078
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|5",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2017JuneS2-5q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2017JuneS2-5m.webp",
+980,
+1203
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|2",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneS2-2q.webp",
+835,
+497
+]
+],
+"mi": [
+[
+"2018JuneS2-2m.webp",
+980,
+1031
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|5",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2018JuneS2-5q.webp",
+835,
+914
+]
+],
+"mi": [
+[
+"2018JuneS2-5m.webp",
+980,
+1224
+]
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Poisson distributions",
+"sections": [
+[
+"2.1",
+"The Poisson distribution"
+],
+[
+"2.2",
+"Modelling with the Poisson distribution"
+],
+[
+"2.3",
+"Adding Poisson distributions"
+],
+[
+"2.4",
+"Mean and variance of a Poisson distribution"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|S2 (6684)|4",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"SpecimenS2-4q.webp",
+905,
+563
+]
+],
+"mi": [
+[
+"SpecimenS2-4m.webp",
+979,
+396
+]
+]
+},
+{
+"id": "Specimen paper|S2 (6684)|6",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"SpecimenS2-6q.webp",
+905,
+622
+]
+],
+"mi": [
+[
+"SpecimenS2-6m.webp",
+979,
+527
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|2",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2001JuneS2-2q.webp",
+905,
+262
+]
+],
+"mi": [
+[
+"2001JuneS2-2m.webp",
+977,
+620
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|5",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2001JuneS2-5q.webp",
+905,
+552
+]
+],
+"mi": [
+[
+"2001JuneS2-5m.webp",
+977,
+480
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|5",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2002JanuaryS2-5q.webp",
+905,
+522
+]
+],
+"mi": [
+[
+"2002JanuaryS2-5m.webp",
+977,
+396
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|6",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2002JuneS2-6q.webp",
+905,
+419
+]
+],
+"mi": [
+[
+"2002JuneS2-6m.webp",
+980,
+553
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|3",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2003JanuaryS2-3q.webp",
+905,
+358
+]
+],
+"mi": [
+[
+"2003JanuaryS2-3m.webp",
+980,
+564
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|6",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2003JuneS2-6q.webp",
+905,
+672
+]
+],
+"mi": [
+[
+"2003JuneS2-6m.webp",
+1009,
+724
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|2",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2004JanuaryS2-2q.webp",
+905,
+351
+]
+],
+"mi": [
+[
+"2004JanuaryS2-2m.webp",
+980,
+216
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|5",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2004JanuaryS2-5q.webp",
+905,
+547
+]
+],
+"mi": [
+[
+"2004JanuaryS2-5m.webp",
+980,
+775
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|6",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2004JuneS2-6q.webp",
+905,
+458
+]
+],
+"mi": [
+[
+"2004JuneS2-6m.webp",
+980,
+562
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|1",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2005JanuaryS2-1q.webp",
+905,
+324
+]
+],
+"mi": [
+[
+"2005JanuaryS2-1m.webp",
+977,
+314
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|6",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2005JanuaryS2-6q.webp",
+905,
+552
+]
+],
+"mi": [
+[
+"2005JanuaryS2-6m.webp",
+977,
+973
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|3",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2005JuneS2-3q.webp",
+847,
+472
+]
+],
+"mi": [
+[
+"2005JuneS2-3m.webp",
+979,
+594
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|2",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2006JanuaryS2-2q.webp",
+905,
+359
+]
+],
+"mi": [
+[
+"2006JanuaryS2-2m.webp",
+980,
+971
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|3",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2006JuneS2-3q.webp",
+842,
+336
+]
+],
+"mi": [
+[
+"2006JuneS2-3m.webp",
+979,
+1205
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|4",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2006JuneS2-4q.webp",
+842,
+308
+]
+],
+"mi": [
+[
+"2006JuneS2-4m.webp",
+979,
+1183
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|2",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2007JanuaryS2-2q.webp",
+847,
+227
+]
+],
+"mi": [
+[
+"2007JanuaryS2-2m.webp",
+979,
+380
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|3",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-3q.webp",
+842,
+497
+]
+],
+"mi": [
+[
+"2008JanuaryS2-3m.webp",
+979,
+1533
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|1",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2009JanuaryS2-1q.webp",
+842,
+693
+]
+],
+"mi": [
+[
+"2009JanuaryS2-1m.webp",
+979,
+617
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|6",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2009JanuaryS2-6q.webp",
+842,
+448
+]
+],
+"mi": [
+[
+"2009JanuaryS2-6m.webp",
+979,
+773
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|3",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JanuaryS2-3q.webp",
+842,
+472
+]
+],
+"mi": [
+[
+"2010JanuaryS2-3m.webp",
+979,
+1207
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|5",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2010JanuaryS2-5q.webp",
+842,
+350
+]
+],
+"mi": [
+[
+"2010JanuaryS2-5m.webp",
+979,
+1088
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|5",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2010JuneS2-5q.webp",
+842,
+521
+]
+],
+"mi": [
+[
+"2010JuneS2-5m.webp",
+979,
+1228
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|6",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2011JanuaryS2-6q.webp",
+844,
+595
+]
+],
+"mi": [
+[
+"2011JanuaryS2-6m.webp",
+979,
+1313
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|2",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2011JuneS2-2q.webp",
+844,
+448
+]
+],
+"mi": [
+[
+"2011JuneS2-2m.webp",
+979,
+1337
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|5",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2011JuneS2-5q.webp",
+844,
+350
+]
+],
+"mi": [
+[
+"2011JuneS2-5m.webp",
+979,
+1082
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|4",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2012JanuaryS2-4q.webp",
+844,
+547
+]
+],
+"mi": [
+[
+"2012JanuaryS2-4m.webp",
+979,
+1180
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|3",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2012JuneS2-3q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2012JuneS2-3m.webp",
+979,
+1209
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|4",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2012JuneS2-4q.webp",
+844,
+521
+]
+],
+"mi": [
+[
+"2012JuneS2-4m.webp",
+979,
+1251
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|2",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2013JanuaryS2-2q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2013JanuaryS2-2m.webp",
+979,
+1178
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|2",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2013JuneS2-2q.webp",
+844,
+424
+]
+],
+"mi": [
+[
+"2013JuneS2-2m.webp",
+979,
+688
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|3",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2013JuneS2-3q.webp",
+844,
+497
+]
+],
+"mi": [
+[
+"2013JuneS2-3m.webp",
+979,
+1172
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|5",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 5 (Continuous uniform distribution), so you can leave them until then. This question is also in the Chapter 5 pack.",
+"qi": [
+[
+"2013JuneRS2-5q.webp",
+844,
+742
+]
+],
+"mi": [
+[
+"2013JuneRS2-5m.webp",
+979,
+989
+]
+]
+},
+{
+"id": "June 2014|S2 (6684)|1",
+"paper": "June 2014",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JuneS2-1q.webp",
+845,
+373
+]
+],
+"mi": [
+[
+"2014JuneS2-1m.webp",
+1009,
+835
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|3",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneRS2-3q.webp",
+845,
+422
+]
+],
+"mi": [
+[
+"2014JuneRS2-3m.webp",
+980,
+877
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|5",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2014JuneRS2-5q.webp",
+845,
+496
+]
+],
+"mi": [
+[
+"2014JuneRS2-5m.webp",
+980,
+1003
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|1",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2015JuneS2-1q.webp",
+844,
+326
+]
+],
+"mi": [
+[
+"2015JuneS2-1m.webp",
+980,
+853
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|1",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2016JuneS2-1q.webp",
+835,
+869
+]
+],
+"mi": [
+[
+"2016JuneS2-1m.webp",
+980,
+1067
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|2",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2017JuneS2-2q.webp",
+835,
+472
+]
+],
+"mi": [
+[
+"2017JuneS2-2m.webp",
+980,
+1222
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|1",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2018JuneS2-1q.webp",
+835,
+510
+]
+],
+"mi": [
+[
+"2018JuneS2-1m.webp",
+980,
+1187
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Approximations",
+"sections": [
+[
+"3.1",
+"Using the Poisson distribution to approximate the binomial distribution"
+],
+[
+"3.2",
+"Approximating a binomial distribution by a normal distribution"
+],
+[
+"3.3",
+"Approximating a Poisson distribution by a normal distribution"
+],
+[
+"3.4",
+"Choosing the appropriate approximation"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|S2 (6684)|6",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"SpecimenS2-6q.webp",
+905,
+622
+]
+],
+"mi": [
+[
+"SpecimenS2-6m.webp",
+979,
+527
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|4",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2001JuneS2-4q.webp",
+905,
+468
+]
+],
+"mi": [
+[
+"2001JuneS2-4m.webp",
+977,
+511
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|3",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2002JanuaryS2-3q.webp",
+905,
+347
+]
+],
+"mi": [
+[
+"2002JanuaryS2-3m.webp",
+977,
+307
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|5",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2002JanuaryS2-5q.webp",
+905,
+522
+]
+],
+"mi": [
+[
+"2002JanuaryS2-5m.webp",
+977,
+396
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|5",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2002JuneS2-5q.webp",
+905,
+441
+]
+],
+"mi": [
+[
+"2002JuneS2-5m.webp",
+980,
+567
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|6",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2002JuneS2-6q.webp",
+905,
+419
+]
+],
+"mi": [
+[
+"2002JuneS2-6m.webp",
+980,
+553
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|3",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2003JanuaryS2-3q.webp",
+905,
+358
+]
+],
+"mi": [
+[
+"2003JanuaryS2-3m.webp",
+980,
+564
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|5",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2003JanuaryS2-5q.webp",
+905,
+659
+]
+],
+"mi": [
+[
+"2003JanuaryS2-5m.webp",
+980,
+612
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|2",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2003JuneS2-2q.webp",
+905,
+202
+]
+],
+"mi": [
+[
+"2003JuneS2-2m.webp",
+1009,
+419
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|3",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2004JanuaryS2-3q.webp",
+905,
+251
+]
+],
+"mi": [
+[
+"2004JanuaryS2-3m.webp",
+980,
+659
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|4",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2004JanuaryS2-4q.webp",
+905,
+335
+]
+],
+"mi": [
+[
+"2004JanuaryS2-4m.webp",
+980,
+323
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|4",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2004JuneS2-4q.webp",
+905,
+625
+]
+],
+"mi": [
+[
+"2004JuneS2-4m.webp",
+980,
+532
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|6",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2004JuneS2-6q.webp",
+905,
+458
+]
+],
+"mi": [
+[
+"2004JuneS2-6m.webp",
+980,
+562
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|5",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2005JanuaryS2-5q.webp",
+905,
+462
+]
+],
+"mi": [
+[
+"2005JanuaryS2-5m.webp",
+977,
+947
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|3",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2005JuneS2-3q.webp",
+847,
+472
+]
+],
+"mi": [
+[
+"2005JuneS2-3m.webp",
+979,
+594
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|5",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JuneS2-5q.webp",
+847,
+228
+]
+],
+"mi": [
+[
+"2005JuneS2-5m.webp",
+979,
+322
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|4",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2006JanuaryS2-4q.webp",
+905,
+104
+]
+],
+"mi": [
+[
+"2006JanuaryS2-4m.webp",
+980,
+467
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|3",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2006JuneS2-3q.webp",
+842,
+336
+]
+],
+"mi": [
+[
+"2006JuneS2-3m.webp",
+979,
+1205
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|5",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2006JuneS2-5q.webp",
+842,
+536
+]
+],
+"mi": [
+[
+"2006JuneS2-5m.webp",
+979,
+1183
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|3",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2007JanuaryS2-3q.webp",
+847,
+570
+]
+],
+"mi": [
+[
+"2007JanuaryS2-3m.webp",
+979,
+1017
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|4",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2007JanuaryS2-4q.webp",
+847,
+669
+]
+],
+"mi": [
+[
+"2007JanuaryS2-4m.webp",
+979,
+855
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|6",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-6q.webp",
+842,
+374
+]
+],
+"mi": [
+[
+"2008JanuaryS2-6m.webp",
+979,
+1513
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|5",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2009JanuaryS2-5q.webp",
+842,
+301
+]
+],
+"mi": [
+[
+"2009JanuaryS2-5m.webp",
+979,
+777
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|5",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2010JanuaryS2-5q.webp",
+842,
+350
+]
+],
+"mi": [
+[
+"2010JanuaryS2-5m.webp",
+979,
+1088
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|2",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneS2-2q.webp",
+842,
+546
+]
+],
+"mi": [
+[
+"2010JuneS2-2m.webp",
+979,
+1171
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|1",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2011JanuaryS2-1q.webp",
+844,
+522
+]
+],
+"mi": [
+[
+"2011JanuaryS2-1m.webp",
+979,
+1080
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|6",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2011JanuaryS2-6q.webp",
+844,
+595
+]
+],
+"mi": [
+[
+"2011JanuaryS2-6m.webp",
+979,
+1313
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|5",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2011JuneS2-5q.webp",
+844,
+350
+]
+],
+"mi": [
+[
+"2011JuneS2-5m.webp",
+979,
+1082
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|4",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2012JanuaryS2-4q.webp",
+844,
+547
+]
+],
+"mi": [
+[
+"2012JanuaryS2-4m.webp",
+979,
+1180
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|5",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2012JanuaryS2-5q.webp",
+844,
+277
+]
+],
+"mi": [
+[
+"2012JanuaryS2-5m.webp",
+979,
+571
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|3",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2012JuneS2-3q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2012JuneS2-3m.webp",
+979,
+1209
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|4",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2012JuneS2-4q.webp",
+844,
+521
+]
+],
+"mi": [
+[
+"2012JuneS2-4m.webp",
+979,
+1251
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|1",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2013JanuaryS2-1q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2013JanuaryS2-1m.webp",
+979,
+975
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|2",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JanuaryS2-2q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2013JanuaryS2-2m.webp",
+979,
+1178
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|2",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneS2-2q.webp",
+844,
+424
+]
+],
+"mi": [
+[
+"2013JuneS2-2m.webp",
+979,
+688
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|7",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneS2-7q.webp",
+844,
+546
+]
+],
+"mi": [
+[
+"2013JuneS2-7m.webp",
+979,
+896
+]
+]
+},
+{
+"id": "June 2014|S2 (6684)|4",
+"paper": "June 2014",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneS2-4q.webp",
+845,
+569
+]
+],
+"mi": [
+[
+"2014JuneS2-4m.webp",
+1009,
+1112
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|1",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JuneS2-1q.webp",
+844,
+326
+]
+],
+"mi": [
+[
+"2015JuneS2-1m.webp",
+980,
+853
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|5",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2016JuneS2-5q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2016JuneS2-5m.webp",
+980,
+1175
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|5",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JuneS2-5q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2017JuneS2-5m.webp",
+980,
+1203
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|1",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JuneS2-1q.webp",
+835,
+510
+]
+],
+"mi": [
+[
+"2018JuneS2-1m.webp",
+980,
+1187
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Continuous random variables",
+"sections": [
+[
+"4.1",
+"Continuous random variables"
+],
+[
+"4.2",
+"The cumulative distribution function"
+],
+[
+"4.3",
+"Mean and variance of a continuous distribution"
+],
+[
+"4.4",
+"Mode, median, quartiles and percentiles"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|S2 (6684)|7",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 20,
+"note": "",
+"qi": [
+[
+"SpecimenS2-7q.webp",
+905,
+705
+]
+],
+"mi": [
+[
+"SpecimenS2-7m.webp",
+979,
+1248
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|6",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2001JuneS2-6q.webp",
+905,
+496
+]
+],
+"mi": [
+[
+"2001JuneS2-6m.webp",
+977,
+500
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|7",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2002JanuaryS2-7q.webp",
+905,
+549
+]
+],
+"mi": [
+[
+"2002JanuaryS2-7m.webp",
+977,
+879
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|7",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2002JuneS2-7q.webp",
+905,
+672
+]
+],
+"mi": [
+[
+"2002JuneS2-7m.webp",
+980,
+849
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|4",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2003JanuaryS2-4q.webp",
+905,
+507
+]
+],
+"mi": [
+[
+"2003JanuaryS2-4m.webp",
+980,
+882
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|7",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2003JuneS2-7q.webp",
+905,
+487
+]
+],
+"mi": [
+[
+"2003JuneS2-7m.webp",
+1009,
+911
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|7",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 18,
+"note": "",
+"qi": [
+[
+"2004JanuaryS2-7q.webp",
+905,
+607
+]
+],
+"mi": [
+[
+"2004JanuaryS2-7m.webp",
+980,
+863
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|7",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2004JuneS2-7q.webp",
+905,
+482
+]
+],
+"mi": [
+[
+"2004JuneS2-7m.webp",
+980,
+932
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|7",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2005JanuaryS2-7q.webp",
+905,
+625
+]
+],
+"mi": [
+[
+"2005JanuaryS2-7m.webp",
+977,
+947
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|6",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 18,
+"note": "",
+"qi": [
+[
+"2005JuneS2-6q.webp",
+847,
+668
+]
+],
+"mi": [
+[
+"2005JuneS2-6m.webp",
+979,
+1220
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|5",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2006JanuaryS2-5q.webp",
+905,
+512
+]
+],
+"mi": [
+[
+"2006JanuaryS2-5m.webp",
+980,
+1499
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|6",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2006JuneS2-6q.webp",
+842,
+644
+]
+],
+"mi": [
+[
+"2006JuneS2-6m.webp",
+979,
+2458
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|7",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2007JanuaryS2-7q.webp",
+847,
+549
+]
+],
+"mi": [
+[
+"2007JanuaryS2-7m.webp",
+979,
+1104
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|4",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-4q.webp",
+842,
+399
+]
+],
+"mi": [
+[
+"2008JanuaryS2-4m.webp",
+979,
+778
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|8",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-8q.webp",
+842,
+530
+]
+],
+"mi": [
+[
+"2008JanuaryS2-8m.webp",
+979,
+1821
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|4",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2009JanuaryS2-4q.webp",
+842,
+570
+]
+],
+"mi": [
+[
+"2009JanuaryS2-4m.webp",
+979,
+917
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|7",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2009JanuaryS2-7q.webp",
+842,
+472
+]
+],
+"mi": [
+[
+"2009JanuaryS2-7m.webp",
+979,
+931
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|2",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JanuaryS2-2q.webp",
+842,
+535
+]
+],
+"mi": [
+[
+"2010JanuaryS2-2m.webp",
+979,
+1182
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|4",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2010JanuaryS2-4q.webp",
+842,
+501
+]
+],
+"mi": [
+[
+"2010JanuaryS2-4m.webp",
+979,
+2312
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|4",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneS2-4q.webp",
+842,
+570
+]
+],
+"mi": [
+[
+"2010JuneS2-4m.webp",
+979,
+1124
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|7",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2010JuneS2-7q.webp",
+842,
+644
+]
+],
+"mi": [
+[
+"2010JuneS2-7m.webp",
+979,
+1858
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|5",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2011JanuaryS2-5q.webp",
+844,
+791
+]
+],
+"mi": [
+[
+"2011JanuaryS2-5m.webp",
+979,
+1340
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|7",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2011JanuaryS2-7q.webp",
+844,
+576
+]
+],
+"mi": [
+[
+"2011JanuaryS2-7m.webp",
+979,
+1289
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|3",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2011JuneS2-3q.webp",
+844,
+952
+]
+],
+"mi": [
+[
+"2011JuneS2-3m.webp",
+979,
+1176
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|7",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2011JuneS2-7q.webp",
+844,
+1034
+]
+],
+"mi": [
+[
+"2011JuneS2-7m.webp",
+979,
+1419
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|6",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 18,
+"note": "",
+"qi": [
+[
+"2012JanuaryS2-6q.webp",
+844,
+723
+]
+],
+"mi": [
+[
+"2012JanuaryS2-6m.webp",
+979,
+2298
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|5",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2012JuneS2-5q.webp",
+844,
+475
+]
+],
+"mi": [
+[
+"2012JuneS2-5m.webp",
+979,
+1249
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|7",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2012JuneS2-7q.webp",
+844,
+599
+]
+],
+"mi": [
+[
+"2012JuneS2-7m.webp",
+979,
+2185
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|5",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JanuaryS2-5q.webp",
+844,
+718
+]
+],
+"mi": [
+[
+"2013JanuaryS2-5m.webp",
+979,
+1607
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|7",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2013JanuaryS2-7q.webp",
+844,
+571
+]
+],
+"mi": [
+[
+"2013JanuaryS2-7m.webp",
+979,
+1677
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|5",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JuneS2-5q.webp",
+844,
+553
+]
+],
+"mi": [
+[
+"2013JuneS2-5m.webp",
+979,
+1291
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|2",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JuneRS2-2q.webp",
+844,
+452
+]
+],
+"mi": [
+[
+"2013JuneRS2-2m.webp",
+979,
+781
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|4",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneRS2-4q.webp",
+844,
+511
+]
+],
+"mi": [
+[
+"2013JuneRS2-4m.webp",
+979,
+1166
+]
+]
+},
+{
+"id": "June 2014|S2 (6684)|2",
+"paper": "June 2014",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneS2-2q.webp",
+845,
+875
+]
+],
+"mi": [
+[
+"2014JuneS2-2m.webp",
+1009,
+1791
+]
+]
+},
+{
+"id": "June 2014|S2 (6684)|6",
+"paper": "June 2014",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2014JuneS2-6q.webp",
+845,
+581
+]
+],
+"mi": [
+[
+"2014JuneS2-6m.webp",
+1009,
+1728
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|4",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneRS2-4q.webp",
+845,
+742
+]
+],
+"mi": [
+[
+"2014JuneRS2-4m.webp",
+980,
+1227
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|6",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneRS2-6q.webp",
+845,
+594
+]
+],
+"mi": [
+[
+"2014JuneRS2-6m.webp",
+980,
+1115
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|3",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2015JuneS2-3q.webp",
+844,
+521
+]
+],
+"mi": [
+[
+"2015JuneS2-3m.webp",
+980,
+1823
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|6",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JuneS2-6q.webp",
+844,
+521
+]
+],
+"mi": [
+[
+"2015JuneS2-6m.webp",
+980,
+971
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|4",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneS2-4q.webp",
+835,
+391
+]
+],
+"mi": [
+[
+"2016JuneS2-4m.webp",
+980,
+1225
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|7",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2016JuneS2-7q.webp",
+835,
+749
+]
+],
+"mi": [
+[
+"2016JuneS2-7m.webp",
+980,
+1181
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|3",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2017JuneS2-3q.webp",
+835,
+619
+]
+],
+"mi": [
+[
+"2017JuneS2-3m.webp",
+980,
+1159
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|6",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2017JuneS2-6q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2017JuneS2-6m.webp",
+980,
+2241
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|3",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 18,
+"note": "",
+"qi": [
+[
+"2018JuneS2-3q.webp",
+835,
+796
+]
+],
+"mi": [
+[
+"2018JuneS2-3m.webp",
+980,
+2216
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|6",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneS2-6q.webp",
+835,
+501
+]
+],
+"mi": [
+[
+"2018JuneS2-6m.webp",
+980,
+2094
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "Continuous uniform distribution",
+"sections": [
+[
+"5.1",
+"The continuous uniform distribution"
+],
+[
+"5.2",
+"Modelling with the continuous uniform distribution"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|S2 (6684)|2",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenS2-2q.webp",
+905,
+248
+]
+],
+"mi": [
+[
+"SpecimenS2-2m.webp",
+979,
+293
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|7",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2001JuneS2-7q.webp",
+905,
+988
+]
+],
+"mi": [
+[
+"2001JuneS2-7m.webp",
+977,
+926
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|4",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2002JanuaryS2-4q.webp",
+905,
+371
+]
+],
+"mi": [
+[
+"2002JanuaryS2-4m.webp",
+977,
+867
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|3",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2002JuneS2-3q.webp",
+905,
+186
+]
+],
+"mi": [
+[
+"2002JuneS2-3m.webp",
+980,
+268
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|1",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2003JanuaryS2-1q.webp",
+905,
+359
+]
+],
+"mi": [
+[
+"2003JanuaryS2-1m.webp",
+980,
+160
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|5",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2003JuneS2-5q.webp",
+905,
+493
+]
+],
+"mi": [
+[
+"2003JuneS2-5m.webp",
+1009,
+739
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|2",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2004JuneS2-2q.webp",
+905,
+274
+]
+],
+"mi": [
+[
+"2004JuneS2-2m.webp",
+980,
+240
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|3",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2005JanuaryS2-3q.webp",
+905,
+479
+]
+],
+"mi": [
+[
+"2005JanuaryS2-3m.webp",
+977,
+314
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|2",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2005JuneS2-2q.webp",
+847,
+448
+]
+],
+"mi": [
+[
+"2005JuneS2-2m.webp",
+979,
+790
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|3",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2006JanuaryS2-3q.webp",
+905,
+346
+]
+],
+"mi": [
+[
+"2006JanuaryS2-3m.webp",
+980,
+769
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|2",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2006JuneS2-2q.webp",
+842,
+434
+]
+],
+"mi": [
+[
+"2006JuneS2-2m.webp",
+979,
+678
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|5",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2007JanuaryS2-5q.webp",
+847,
+522
+]
+],
+"mi": [
+[
+"2007JanuaryS2-5m.webp",
+979,
+1075
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|2",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2009JanuaryS2-2q.webp",
+842,
+374
+]
+],
+"mi": [
+[
+"2009JanuaryS2-2m.webp",
+979,
+891
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|3",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2010JuneS2-3q.webp",
+842,
+154
+]
+],
+"mi": [
+[
+"2010JuneS2-3m.webp",
+979,
+825
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|3",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2011JanuaryS2-3q.webp",
+844,
+473
+]
+],
+"mi": [
+[
+"2011JanuaryS2-3m.webp",
+979,
+937
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|4",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2011JuneS2-4q.webp",
+844,
+497
+]
+],
+"mi": [
+[
+"2011JuneS2-4m.webp",
+979,
+761
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|1",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2012JanuaryS2-1q.webp",
+844,
+448
+]
+],
+"mi": [
+[
+"2012JanuaryS2-1m.webp",
+979,
+909
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|1",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2012JuneS2-1q.webp",
+844,
+375
+]
+],
+"mi": [
+[
+"2012JuneS2-1m.webp",
+979,
+861
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|4",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2013JanuaryS2-4q.webp",
+844,
+523
+]
+],
+"mi": [
+[
+"2013JanuaryS2-4m.webp",
+979,
+1455
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|4",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneS2-4q.webp",
+844,
+473
+]
+],
+"mi": [
+[
+"2013JuneS2-4m.webp",
+979,
+1198
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|3",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JuneRS2-3q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2013JuneRS2-3m.webp",
+979,
+912
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|5",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2013JuneRS2-5q.webp",
+844,
+742
+]
+],
+"mi": [
+[
+"2013JuneRS2-5m.webp",
+979,
+989
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|7",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneRS2-7q.webp",
+845,
+545
+]
+],
+"mi": [
+[
+"2014JuneRS2-7m.webp",
+980,
+1859
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|4",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2015JuneS2-4q.webp",
+844,
+889
+]
+],
+"mi": [
+[
+"2015JuneS2-4m.webp",
+980,
+1209
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|3",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneS2-3q.webp",
+835,
+300
+]
+],
+"mi": [
+[
+"2016JuneS2-3m.webp",
+980,
+804
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|4",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017JuneS2-4q.webp",
+835,
+534
+]
+],
+"mi": [
+[
+"2017JuneS2-4m.webp",
+980,
+1041
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|4",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneS2-4q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2018JuneS2-4m.webp",
+980,
+1086
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Sampling and sampling distributions",
+"sections": [
+[
+"6.1",
+"Populations and samples"
+],
+[
+"6.2",
+"The concept of a statistic"
+],
+[
+"6.3",
+"The sampling distribution of a statistic"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|S2 (6684)|1",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"SpecimenS2-1q.webp",
+905,
+297
+]
+],
+"mi": [
+[
+"SpecimenS2-1m.webp",
+979,
+187
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|1",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2001JuneS2-1q.webp",
+905,
+407
+]
+],
+"mi": [
+[
+"2001JuneS2-1m.webp",
+977,
+333
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|1",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2002JanuaryS2-1q.webp",
+905,
+346
+]
+],
+"mi": [
+[
+"2002JanuaryS2-1m.webp",
+977,
+298
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|1",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2002JuneS2-1q.webp",
+905,
+274
+]
+],
+"mi": [
+[
+"2002JuneS2-1m.webp",
+980,
+189
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|2",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2002JuneS2-2q.webp",
+905,
+226
+]
+],
+"mi": [
+[
+"2002JuneS2-2m.webp",
+980,
+259
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|6",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 20,
+"note": "Only some parts of this question use Chapter 6 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2003JanuaryS2-6q.webp",
+905,
+878
+]
+],
+"mi": [
+[
+"2003JanuaryS2-6m.webp",
+980,
+705
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|1",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2003JuneS2-1q.webp",
+905,
+165
+]
+],
+"mi": [
+[
+"2003JuneS2-1m.webp",
+1009,
+134
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|1",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2004JanuaryS2-1q.webp",
+905,
+286
+]
+],
+"mi": [
+[
+"2004JanuaryS2-1m.webp",
+980,
+324
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|1",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 3,
+"note": "",
+"qi": [
+[
+"2004JuneS2-1q.webp",
+905,
+165
+]
+],
+"mi": [
+[
+"2004JuneS2-1m.webp",
+980,
+130
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|2",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2005JanuaryS2-2q.webp",
+905,
+334
+]
+],
+"mi": [
+[
+"2005JanuaryS2-2m.webp",
+977,
+503
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|4",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2005JuneS2-4q.webp",
+847,
+252
+]
+],
+"mi": [
+[
+"2005JuneS2-4m.webp",
+979,
+660
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|6",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2006JanuaryS2-6q.webp",
+905,
+353
+]
+],
+"mi": [
+[
+"2006JanuaryS2-6m.webp",
+980,
+1293
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|1",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 3,
+"note": "",
+"qi": [
+[
+"2006JuneS2-1q.webp",
+842,
+312
+]
+],
+"mi": [
+[
+"2006JuneS2-1m.webp",
+979,
+283
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|1",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2007JanuaryS2-1q.webp",
+847,
+304
+]
+],
+"mi": [
+[
+"2007JanuaryS2-1m.webp",
+979,
+308
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|1",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-1q.webp",
+842,
+423
+]
+],
+"mi": [
+[
+"2008JanuaryS2-1m.webp",
+979,
+605
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|7",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2010JanuaryS2-7q.webp",
+842,
+301
+]
+],
+"mi": [
+[
+"2010JanuaryS2-7m.webp",
+979,
+1045
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|1",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2010JuneS2-1q.webp",
+842,
+422
+]
+],
+"mi": [
+[
+"2010JuneS2-1m.webp",
+979,
+967
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|1",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 3,
+"note": "",
+"qi": [
+[
+"2011JuneS2-1q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2011JuneS2-1m.webp",
+979,
+430
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|6",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2012JuneS2-6q.webp",
+844,
+252
+]
+],
+"mi": [
+[
+"2012JuneS2-6m.webp",
+979,
+740
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|1",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneS2-1q.webp",
+844,
+399
+]
+],
+"mi": [
+[
+"2013JuneS2-1m.webp",
+979,
+1200
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|1",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2013JuneRS2-1q.webp",
+844,
+252
+]
+],
+"mi": [
+[
+"2013JuneRS2-1m.webp",
+979,
+596
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|2",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneRS2-2q.webp",
+845,
+667
+]
+],
+"mi": [
+[
+"2014JuneRS2-2m.webp",
+980,
+656
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|7",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneS2-7q.webp",
+844,
+154
+]
+],
+"mi": [
+[
+"2015JuneS2-7m.webp",
+980,
+1170
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|6",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneS2-6q.webp",
+835,
+497
+]
+],
+"mi": [
+[
+"2016JuneS2-6m.webp",
+980,
+1269
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Hypothesis testing",
+"sections": [
+[
+"7.1",
+"Hypothesis testing"
+],
+[
+"7.2",
+"Finding critical values"
+],
+[
+"7.3",
+"One-tailed tests"
+],
+[
+"7.4",
+"Two-tailed tests"
+],
+[
+"7.5",
+"Testing the mean \u03bb of a Poisson distribution"
+],
+[
+"7.6",
+"Using approximations"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|S2 (6684)|4",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"SpecimenS2-4q.webp",
+905,
+563
+]
+],
+"mi": [
+[
+"SpecimenS2-4m.webp",
+979,
+396
+]
+]
+},
+{
+"id": "Specimen paper|S2 (6684)|5",
+"paper": "Specimen paper",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenS2-5q.webp",
+905,
+429
+]
+],
+"mi": [
+[
+"SpecimenS2-5m.webp",
+979,
+835
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|3",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2001JuneS2-3q.webp",
+905,
+233
+]
+],
+"mi": [
+[
+"2001JuneS2-3m.webp",
+977,
+441
+]
+]
+},
+{
+"id": "June 2001|S2 (6684)|5",
+"paper": "June 2001",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2001JuneS2-5q.webp",
+905,
+552
+]
+],
+"mi": [
+[
+"2001JuneS2-5m.webp",
+977,
+480
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|2",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2002JanuaryS2-2q.webp",
+905,
+202
+]
+],
+"mi": [
+[
+"2002JanuaryS2-2m.webp",
+977,
+263
+]
+]
+},
+{
+"id": "January 2002|S2 (6684)|6",
+"paper": "January 2002",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2002JanuaryS2-6q.webp",
+905,
+455
+]
+],
+"mi": [
+[
+"2002JanuaryS2-6m.webp",
+977,
+472
+]
+]
+},
+{
+"id": "June 2002|S2 (6684)|4",
+"paper": "June 2002",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2002JuneS2-4q.webp",
+905,
+456
+]
+],
+"mi": [
+[
+"2002JuneS2-4m.webp",
+980,
+599
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|2",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2003JanuaryS2-2q.webp",
+905,
+336
+]
+],
+"mi": [
+[
+"2003JanuaryS2-2m.webp",
+980,
+273
+]
+]
+},
+{
+"id": "January 2003|S2 (6684)|6",
+"paper": "January 2003",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 20,
+"note": "",
+"qi": [
+[
+"2003JanuaryS2-6q.webp",
+905,
+878
+]
+],
+"mi": [
+[
+"2003JanuaryS2-6m.webp",
+980,
+705
+]
+]
+},
+{
+"id": "June 2003|S2 (6684)|6",
+"paper": "June 2003",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2003JuneS2-6q.webp",
+905,
+672
+]
+],
+"mi": [
+[
+"2003JuneS2-6m.webp",
+1009,
+724
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|5",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2004JanuaryS2-5q.webp",
+905,
+547
+]
+],
+"mi": [
+[
+"2004JanuaryS2-5m.webp",
+980,
+775
+]
+]
+},
+{
+"id": "January 2004|S2 (6684)|6",
+"paper": "January 2004",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2004JanuaryS2-6q.webp",
+905,
+431
+]
+],
+"mi": [
+[
+"2004JanuaryS2-6m.webp",
+980,
+700
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|3",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2004JuneS2-3q.webp",
+905,
+129
+]
+],
+"mi": [
+[
+"2004JuneS2-3m.webp",
+980,
+164
+]
+]
+},
+{
+"id": "June 2004|S2 (6684)|5",
+"paper": "June 2004",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2004JuneS2-5q.webp",
+905,
+529
+]
+],
+"mi": [
+[
+"2004JuneS2-5m.webp",
+980,
+523
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|4",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2005JanuaryS2-4q.webp",
+905,
+360
+]
+],
+"mi": [
+[
+"2005JanuaryS2-4m.webp",
+977,
+730
+]
+]
+},
+{
+"id": "January 2005|S2 (6684)|6",
+"paper": "January 2005",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2005JanuaryS2-6q.webp",
+905,
+552
+]
+],
+"mi": [
+[
+"2005JanuaryS2-6m.webp",
+977,
+973
+]
+]
+},
+{
+"id": "June 2005|S2 (6684)|7",
+"paper": "June 2005",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2005JuneS2-7q.webp",
+847,
+620
+]
+],
+"mi": [
+[
+"2005JuneS2-7m.webp",
+979,
+969
+]
+]
+},
+{
+"id": "January 2006|S2 (6684)|7",
+"paper": "January 2006",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 19,
+"note": "",
+"qi": [
+[
+"2006JanuaryS2-7q.webp",
+905,
+528
+]
+],
+"mi": [
+[
+"2006JanuaryS2-7m.webp",
+980,
+2380
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|4",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2006JuneS2-4q.webp",
+842,
+308
+]
+],
+"mi": [
+[
+"2006JuneS2-4m.webp",
+979,
+1183
+]
+]
+},
+{
+"id": "June 2006|S2 (6684)|7",
+"paper": "June 2006",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2006JuneS2-7q.webp",
+842,
+459
+]
+],
+"mi": [
+[
+"2006JuneS2-7m.webp",
+979,
+1207
+]
+]
+},
+{
+"id": "January 2007|S2 (6684)|6",
+"paper": "January 2007",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2007JanuaryS2-6q.webp",
+847,
+522
+]
+],
+"mi": [
+[
+"2007JanuaryS2-6m.webp",
+979,
+778
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|5",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-5q.webp",
+842,
+203
+]
+],
+"mi": [
+[
+"2008JanuaryS2-5m.webp",
+979,
+1028
+]
+]
+},
+{
+"id": "January 2008|S2 (6684)|7",
+"paper": "January 2008",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2008JanuaryS2-7q.webp",
+842,
+570
+]
+],
+"mi": [
+[
+"2008JanuaryS2-7m.webp",
+979,
+1894
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|3",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2009JanuaryS2-3q.webp",
+842,
+399
+]
+],
+"mi": [
+[
+"2009JanuaryS2-3m.webp",
+979,
+412
+]
+]
+},
+{
+"id": "January 2009|S2 (6684)|6",
+"paper": "January 2009",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2009JanuaryS2-6q.webp",
+842,
+448
+]
+],
+"mi": [
+[
+"2009JanuaryS2-6m.webp",
+979,
+773
+]
+]
+},
+{
+"id": "January 2010|S2 (6684)|6",
+"paper": "January 2010",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JanuaryS2-6q.webp",
+842,
+423
+]
+],
+"mi": [
+[
+"2010JanuaryS2-6m.webp",
+979,
+1024
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|5",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2010JuneS2-5q.webp",
+842,
+521
+]
+],
+"mi": [
+[
+"2010JuneS2-5m.webp",
+979,
+1228
+]
+]
+},
+{
+"id": "June 2010|S2 (6684)|6",
+"paper": "June 2010",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2010JuneS2-6q.webp",
+842,
+644
+]
+],
+"mi": [
+[
+"2010JuneS2-6m.webp",
+979,
+1205
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|2",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2011JanuaryS2-2q.webp",
+844,
+154
+]
+],
+"mi": [
+[
+"2011JanuaryS2-2m.webp",
+979,
+769
+]
+]
+},
+{
+"id": "January 2011|S2 (6684)|4",
+"paper": "January 2011",
+"unit": "S2 (6684)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2011JanuaryS2-4q.webp",
+844,
+179
+]
+],
+"mi": [
+[
+"2011JanuaryS2-4m.webp",
+979,
+676
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|2",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2011JuneS2-2q.webp",
+844,
+448
+]
+],
+"mi": [
+[
+"2011JuneS2-2m.webp",
+979,
+1337
+]
+]
+},
+{
+"id": "June 2011|S2 (6684)|6",
+"paper": "June 2011",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2011JuneS2-6q.webp",
+844,
+448
+]
+],
+"mi": [
+[
+"2011JuneS2-6m.webp",
+979,
+1379
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|2",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2012JanuaryS2-2q.webp",
+844,
+228
+]
+],
+"mi": [
+[
+"2012JanuaryS2-2m.webp",
+979,
+1136
+]
+]
+},
+{
+"id": "January 2012|S2 (6684)|7",
+"paper": "January 2012",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2012JanuaryS2-7q.webp",
+844,
+546
+]
+],
+"mi": [
+[
+"2012JanuaryS2-7m.webp",
+979,
+1205
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|2",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2012JuneS2-2q.webp",
+844,
+316
+]
+],
+"mi": [
+[
+"2012JuneS2-2m.webp",
+979,
+878
+]
+]
+},
+{
+"id": "June 2012|S2 (6684)|3",
+"paper": "June 2012",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JuneS2-3q.webp",
+844,
+301
+]
+],
+"mi": [
+[
+"2012JuneS2-3m.webp",
+979,
+1209
+]
+]
+},
+{
+"id": "January 2013|S2 (6684)|6",
+"paper": "January 2013",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JanuaryS2-6q.webp",
+844,
+497
+]
+],
+"mi": [
+[
+"2013JanuaryS2-6m.webp",
+979,
+1244
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|3",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2013JuneS2-3q.webp",
+844,
+497
+]
+],
+"mi": [
+[
+"2013JuneS2-3m.webp",
+979,
+1172
+]
+]
+},
+{
+"id": "June 2013|S2 (6684)|6",
+"paper": "June 2013",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneS2-6q.webp",
+844,
+405
+]
+],
+"mi": [
+[
+"2013JuneS2-6m.webp",
+979,
+902
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|6",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2013JuneRS2-6q.webp",
+844,
+522
+]
+],
+"mi": [
+[
+"2013JuneRS2-6m.webp",
+979,
+1143
+]
+]
+},
+{
+"id": "June 2013 (R)|S2 (6684)|7",
+"paper": "June 2013 (R)",
+"unit": "S2 (6684)",
+"q": "7",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2013JuneRS2-7q.webp",
+844,
+767
+]
+],
+"mi": [
+[
+"2013JuneRS2-7m.webp",
+979,
+1177
+]
+]
+},
+{
+"id": "June 2014|S2 (6684)|3",
+"paper": "June 2014",
+"unit": "S2 (6684)",
+"q": "3",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2014JuneS2-3q.webp",
+845,
+709
+]
+],
+"mi": [
+[
+"2014JuneS2-3m.webp",
+1009,
+1041
+]
+]
+},
+{
+"id": "June 2014|S2 (6684)|5",
+"paper": "June 2014",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JuneS2-5q.webp",
+845,
+496
+]
+],
+"mi": [
+[
+"2014JuneS2-5m.webp",
+1009,
+1077
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|1",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneRS2-1q.webp",
+845,
+226
+]
+],
+"mi": [
+[
+"2014JuneRS2-1m.webp",
+980,
+423
+]
+]
+},
+{
+"id": "June 2014 (R)|S2 (6684)|5",
+"paper": "June 2014 (R)",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2014JuneRS2-5q.webp",
+845,
+496
+]
+],
+"mi": [
+[
+"2014JuneRS2-5m.webp",
+980,
+1003
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|2",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JuneS2-2q.webp",
+844,
+374
+]
+],
+"mi": [
+[
+"2015JuneS2-2m.webp",
+980,
+991
+]
+]
+},
+{
+"id": "June 2015|S2 (6684)|5",
+"paper": "June 2015",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2015JuneS2-5q.webp",
+844,
+742
+]
+],
+"mi": [
+[
+"2015JuneS2-5m.webp",
+980,
+1303
+]
+]
+},
+{
+"id": "June 2016|S2 (6684)|2",
+"paper": "June 2016",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2016JuneS2-2q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2016JuneS2-2m.webp",
+980,
+1283
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|1",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneS2-1q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2017JuneS2-1m.webp",
+980,
+1078
+]
+]
+},
+{
+"id": "June 2017|S2 (6684)|2",
+"paper": "June 2017",
+"unit": "S2 (6684)",
+"q": "2",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017JuneS2-2q.webp",
+835,
+472
+]
+],
+"mi": [
+[
+"2017JuneS2-2m.webp",
+980,
+1222
+]
+]
+},
+{
+"id": "June 2018|S2 (6684)|5",
+"paper": "June 2018",
+"unit": "S2 (6684)",
+"q": "5",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2018JuneS2-5q.webp",
+835,
+914
+]
+],
+"mi": [
+[
+"2018JuneS2-5m.webp",
+980,
+1224
+]
+]
+}
+]
+}
+]
+},
+{
+"key": "new",
+"label": "IAL S2 papers (2014\u20132025)",
+"chapters": [
+{
+"n": 1,
+"title": "Binomial distributions",
+"sections": [
+[
+"1.1",
+"The binomial distribution"
+],
+[
+"1.2",
+"Cumulative probabilities"
+],
+[
+"1.3",
+"Mean and variance of the binomial distribution"
+]
+],
+"qs": [
+{
+"id": "January 2014|S2 (IAL)|1",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2014JanuaryIALS2-1q.webp",
+835,
+350
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-1m.webp",
+980,
+1016
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|4",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2014JuneIALS2-4q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2014JuneIALS2-4m.webp",
+980,
+1205
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|6",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2015JuneIALS2-6q.webp",
+835,
+718
+]
+],
+"mi": [
+[
+"2015JuneIALS2-6m.webp",
+980,
+2098
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|3",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2016JanuaryIALS2-3q.webp",
+835,
+447
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-3m.webp",
+980,
+1114
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|2",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2016JuneIALS2-2q.webp",
+835,
+422
+]
+],
+"mi": [
+[
+"2016JuneIALS2-2m.webp",
+980,
+990
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|7",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2016JuneIALS2-7q.webp",
+835,
+716
+]
+],
+"mi": [
+[
+"2016JuneIALS2-7m.webp",
+980,
+1224
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|3",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016OctoberIALS2-3q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-3m.webp",
+980,
+958
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|1",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALS2-1q.webp",
+835,
+301
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-1m.webp",
+980,
+691
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|2",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2017JuneIALS2-2q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2017JuneIALS2-2m.webp",
+980,
+1193
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|4",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2017JuneIALS2-4q.webp",
+835,
+888
+]
+],
+"mi": [
+[
+"2017JuneIALS2-4m.webp",
+980,
+1108
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|6",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2017JuneIALS2-6q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2017JuneIALS2-6m.webp",
+980,
+906
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|4",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2018JanuaryIALS2-4q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-4m.webp",
+980,
+1102
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|6",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2018JanuaryIALS2-6q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-6m.webp",
+980,
+918
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|4",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2018OctoberIALS2-4q.webp",
+835,
+644
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-4m.webp",
+980,
+905
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|1",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALS2-1q.webp",
+835,
+620
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-1m.webp",
+980,
+1061
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|4",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2019JanuaryIALS2-4q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-4m.webp",
+980,
+1241
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|6",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2019JanuaryIALS2-6q.webp",
+835,
+833
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-6m.webp",
+980,
+980
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|3",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2020OctoberIALS2-3q.webp",
+835,
+768
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-3m.webp",
+980,
+1109
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|1",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2021JanuaryIALS2-1q.webp",
+835,
+856
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-1m.webp",
+980,
+1199
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|1",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2021OctoberIALS2-1q.webp",
+835,
+742
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-1m.webp",
+980,
+1012
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|5",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2021OctoberIALS2-5q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-5m.webp",
+980,
+1034
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|5",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2022JanuaryIALS2-5q.webp",
+835,
+644
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-5m.webp",
+980,
+1871
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|3",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2023JanuaryIALS2-3q.webp",
+905,
+605
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-3m.webp",
+980,
+1114
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|1",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2023JuneIALS2-1q.webp",
+905,
+581
+]
+],
+"mi": [
+[
+"2023JuneIALS2-1m.webp",
+980,
+1040
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|4",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2023JuneIALS2-4q.webp",
+905,
+829
+]
+],
+"mi": [
+[
+"2023JuneIALS2-4m.webp",
+980,
+1150
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|1",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberIALS2-1q.webp",
+905,
+591
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-1m.webp",
+980,
+959
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|4",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2023OctoberIALS2-4q.webp",
+905,
+399
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-4m.webp",
+980,
+805
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|2",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2024JanuaryIALS2-2q.webp",
+905,
+463
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-2m.webp",
+980,
+776
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|1",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2024OctoberIALS2-1q.webp",
+905,
+420
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-1m.webp",
+980,
+833
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|2",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024OctoberIALS2-2q.webp",
+905,
+773
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-2m.webp",
+980,
+1176
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|1",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2025JanuaryIALS2-1q.webp",
+905,
+554
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-1m.webp",
+980,
+1376
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|6",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2025JanuaryIALS2-6q.webp",
+905,
+357
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-6m.webp",
+980,
+986
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|3",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2025JuneIALS2-3q.webp",
+905,
+707
+]
+],
+"mi": [
+[
+"2025JuneIALS2-3m.webp",
+980,
+691
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|7",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 1 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2025JuneIALS2-7q.webp",
+905,
+928
+]
+],
+"mi": [
+[
+"2025JuneIALS2-7m.webp",
+980,
+1207
+]
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Poisson distributions",
+"sections": [
+[
+"2.1",
+"The Poisson distribution"
+],
+[
+"2.2",
+"Modelling with the Poisson distribution"
+],
+[
+"2.3",
+"Adding Poisson distributions"
+],
+[
+"2.4",
+"Mean and variance of a Poisson distribution"
+]
+],
+"qs": [
+{
+"id": "January 2014|S2 (IAL)|5",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALS2-5q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-5m.webp",
+980,
+1245
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|7",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2014JuneIALS2-7q.webp",
+835,
+447
+]
+],
+"mi": [
+[
+"2014JuneIALS2-7m.webp",
+980,
+1248
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|1",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2015JanuaryIALS2-1q.webp",
+835,
+594
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-1m.webp",
+980,
+1137
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|4",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2015JanuaryIALS2-4q.webp",
+835,
+321
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-4m.webp",
+980,
+735
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|2",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2015JuneIALS2-2q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2015JuneIALS2-2m.webp",
+980,
+2042
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|5",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2016JanuaryIALS2-5q.webp",
+835,
+667
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-5m.webp",
+980,
+1134
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|7",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2016JanuaryIALS2-7q.webp",
+835,
+398
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-7m.webp",
+980,
+1096
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|1",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2016JuneIALS2-1q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2016JuneIALS2-1m.webp",
+980,
+1083
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|6",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2016OctoberIALS2-6q.webp",
+835,
+473
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-6m.webp",
+980,
+1162
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|5",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2017JanuaryIALS2-5q.webp",
+835,
+668
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-5m.webp",
+980,
+1157
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|1",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2017JuneIALS2-1q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2017JuneIALS2-1m.webp",
+980,
+1043
+]
+]
+},
+{
+"id": "October 2017|S2 (IAL)|3",
+"paper": "October 2017",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2017OctoberIALS2-3q.webp",
+835,
+815
+]
+],
+"mi": [
+[
+"2017OctoberIALS2-3m.webp",
+980,
+1158
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|5",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2018JanuaryIALS2-5q.webp",
+835,
+667
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-5m.webp",
+980,
+1213
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|1",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneIALS2-1q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2018JuneIALS2-1m.webp",
+980,
+949
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|2",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2018JuneIALS2-2q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2018JuneIALS2-2m.webp",
+980,
+1206
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|5",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2018JuneIALS2-5q.webp",
+835,
+374
+]
+],
+"mi": [
+[
+"2018JuneIALS2-5m.webp",
+980,
+1070
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|1",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2018OctoberIALS2-1q.webp",
+835,
+397
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-1m.webp",
+980,
+762
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|7",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018OctoberIALS2-7q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-7m.webp",
+980,
+1039
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|2",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALS2-2q.webp",
+835,
+644
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-2m.webp",
+980,
+1124
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|6",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2019JanuaryIALS2-6q.webp",
+835,
+833
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-6m.webp",
+980,
+980
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|4",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2020OctoberIALS2-4q.webp",
+835,
+939
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-4m.webp",
+980,
+1245
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|3",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 17,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2021JanuaryIALS2-3q.webp",
+835,
+714
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-3m.webp",
+980,
+1229
+]
+]
+},
+{
+"id": "June 2021|S2 (IAL)|2",
+"paper": "June 2021",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2021JuneIALS2-2q.webp",
+905,
+789
+]
+],
+"mi": [
+[
+"2021JuneIALS2-2m.webp",
+980,
+1274
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|4",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2021OctoberIALS2-4q.webp",
+835,
+889
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-4m.webp",
+980,
+1265
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|1",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2022JanuaryIALS2-1q.webp",
+835,
+413
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-1m.webp",
+980,
+863
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|3",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2022JanuaryIALS2-3q.webp",
+835,
+579
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-3m.webp",
+980,
+908
+]
+]
+},
+{
+"id": "June 2022|S2 (IAL)|1",
+"paper": "June 2022",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JuneIALS2-1q.webp",
+905,
+421
+]
+],
+"mi": [
+[
+"2022JuneIALS2-1m.webp",
+980,
+1074
+]
+]
+},
+{
+"id": "June 2022|S2 (IAL)|5",
+"paper": "June 2022",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JuneIALS2-5q.webp",
+905,
+399
+]
+],
+"mi": [
+[
+"2022JuneIALS2-5m.webp",
+980,
+996
+]
+]
+},
+{
+"id": "October 2022|S2 (IAL)|1",
+"paper": "October 2022",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022OctoberIALS2-1q.webp",
+905,
+588
+]
+],
+"mi": [
+[
+"2022OctoberIALS2-1m.webp",
+980,
+790
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|1",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2023JanuaryIALS2-1q.webp",
+905,
+637
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-1m.webp",
+980,
+991
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|5",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2023JanuaryIALS2-5q.webp",
+905,
+514
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-5m.webp",
+980,
+1269
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|4",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2023JuneIALS2-4q.webp",
+905,
+829
+]
+],
+"mi": [
+[
+"2023JuneIALS2-4m.webp",
+980,
+1150
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|7",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023JuneIALS2-7q.webp",
+905,
+389
+]
+],
+"mi": [
+[
+"2023JuneIALS2-7m.webp",
+980,
+1126
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|5",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2023OctoberIALS2-5q.webp",
+905,
+613
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-5m.webp",
+980,
+1253
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|1",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 16,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2024JanuaryIALS2-1q.webp",
+905,
+1015
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-1m.webp",
+980,
+1233
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|1",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2024JuneIALS2-1q.webp",
+905,
+661
+]
+],
+"mi": [
+[
+"2024JuneIALS2-1m.webp",
+980,
+1119
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|1",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 3 (Approximations), so you can leave them until then. This question is also in the Chapter 3 pack.",
+"qi": [
+[
+"2024OctoberIALS2-1q.webp",
+905,
+420
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-1m.webp",
+980,
+833
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|3",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2024OctoberIALS2-3q.webp",
+905,
+777
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-3m.webp",
+980,
+1166
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|5",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2025JanuaryIALS2-5q.webp",
+905,
+696
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-5m.webp",
+980,
+1143
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|2",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 2 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2025JuneIALS2-2q.webp",
+905,
+770
+]
+],
+"mi": [
+[
+"2025JuneIALS2-2m.webp",
+980,
+999
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Approximations",
+"sections": [
+[
+"3.1",
+"Using the Poisson distribution to approximate the binomial distribution"
+],
+[
+"3.2",
+"Approximating a binomial distribution by a normal distribution"
+],
+[
+"3.3",
+"Approximating a Poisson distribution by a normal distribution"
+],
+[
+"3.4",
+"Choosing the appropriate approximation"
+]
+],
+"qs": [
+{
+"id": "January 2014|S2 (IAL)|1",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALS2-1q.webp",
+835,
+350
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-1m.webp",
+980,
+1016
+]
+]
+},
+{
+"id": "January 2014|S2 (IAL)|7",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALS2-7q.webp",
+835,
+179
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-7m.webp",
+980,
+1206
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|4",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneIALS2-4q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2014JuneIALS2-4m.webp",
+980,
+1205
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|7",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2014JuneIALS2-7q.webp",
+835,
+447
+]
+],
+"mi": [
+[
+"2014JuneIALS2-7m.webp",
+980,
+1248
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|1",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALS2-1q.webp",
+835,
+594
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-1m.webp",
+980,
+1137
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|7",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALS2-7q.webp",
+835,
+251
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-7m.webp",
+980,
+935
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|3",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALS2-3q.webp",
+835,
+447
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-3m.webp",
+980,
+1114
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|1",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016JuneIALS2-1q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2016JuneIALS2-1m.webp",
+980,
+1083
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|2",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneIALS2-2q.webp",
+835,
+422
+]
+],
+"mi": [
+[
+"2016JuneIALS2-2m.webp",
+980,
+990
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|6",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2016OctoberIALS2-6q.webp",
+835,
+473
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-6m.webp",
+980,
+1162
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|3",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALS2-3q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-3m.webp",
+980,
+1263
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|2",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2017JuneIALS2-2q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2017JuneIALS2-2m.webp",
+980,
+1193
+]
+]
+},
+{
+"id": "October 2017|S2 (IAL)|1",
+"paper": "October 2017",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017OctoberIALS2-1q.webp",
+835,
+472
+]
+],
+"mi": [
+[
+"2017OctoberIALS2-1m.webp",
+980,
+689
+]
+]
+},
+{
+"id": "October 2017|S2 (IAL)|6",
+"paper": "October 2017",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2017OctoberIALS2-6q.webp",
+835,
+129
+]
+],
+"mi": [
+[
+"2017OctoberIALS2-6m.webp",
+980,
+1163
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|5",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALS2-5q.webp",
+835,
+667
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-5m.webp",
+980,
+1213
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|5",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JuneIALS2-5q.webp",
+835,
+374
+]
+],
+"mi": [
+[
+"2018JuneIALS2-5m.webp",
+980,
+1070
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|2",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018OctoberIALS2-2q.webp",
+835,
+717
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-2m.webp",
+980,
+1035
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|6",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 6 (Sampling and sampling distributions), so you can leave them until then. This question is also in the Chapter 6 pack.",
+"qi": [
+[
+"2019JanuaryIALS2-6q.webp",
+835,
+833
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-6m.webp",
+980,
+980
+]
+]
+},
+{
+"id": "June 2021|S2 (IAL)|6",
+"paper": "June 2021",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JuneIALS2-6q.webp",
+905,
+205
+]
+],
+"mi": [
+[
+"2021JuneIALS2-6m.webp",
+980,
+1120
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|1",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALS2-1q.webp",
+835,
+413
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-1m.webp",
+980,
+863
+]
+]
+},
+{
+"id": "October 2022|S2 (IAL)|4",
+"paper": "October 2022",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022OctoberIALS2-4q.webp",
+905,
+371
+]
+],
+"mi": [
+[
+"2022OctoberIALS2-4m.webp",
+980,
+686
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|5",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALS2-5q.webp",
+905,
+514
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-5m.webp",
+980,
+1269
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|1",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JuneIALS2-1q.webp",
+905,
+581
+]
+],
+"mi": [
+[
+"2023JuneIALS2-1m.webp",
+980,
+1040
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|4",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2023JuneIALS2-4q.webp",
+905,
+829
+]
+],
+"mi": [
+[
+"2023JuneIALS2-4m.webp",
+980,
+1150
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|7",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberIALS2-7q.webp",
+905,
+440
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-7m.webp",
+980,
+617
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|1",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALS2-1q.webp",
+905,
+1015
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-1m.webp",
+980,
+1233
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|2",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALS2-2q.webp",
+905,
+463
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-2m.webp",
+980,
+776
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|1",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024OctoberIALS2-1q.webp",
+905,
+420
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-1m.webp",
+980,
+833
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|1",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALS2-1q.webp",
+905,
+554
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-1m.webp",
+980,
+1376
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|6",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALS2-6q.webp",
+905,
+357
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-6m.webp",
+980,
+986
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|3",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JuneIALS2-3q.webp",
+905,
+707
+]
+],
+"mi": [
+[
+"2025JuneIALS2-3m.webp",
+980,
+691
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Continuous random variables",
+"sections": [
+[
+"4.1",
+"Continuous random variables"
+],
+[
+"4.2",
+"The cumulative distribution function"
+],
+[
+"4.3",
+"Mean and variance of a continuous distribution"
+],
+[
+"4.4",
+"Mode, median, quartiles and percentiles"
+]
+],
+"qs": [
+{
+"id": "January 2014|S2 (IAL)|3",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALS2-3q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-3m.webp",
+980,
+1208
+]
+]
+},
+{
+"id": "January 2014|S2 (IAL)|6",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALS2-6q.webp",
+835,
+485
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-6m.webp",
+980,
+2318
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|2",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2014JuneIALS2-2q.webp",
+835,
+496
+]
+],
+"mi": [
+[
+"2014JuneIALS2-2m.webp",
+980,
+1260
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|6",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneIALS2-6q.webp",
+835,
+496
+]
+],
+"mi": [
+[
+"2014JuneIALS2-6m.webp",
+980,
+1069
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|2",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALS2-2q.webp",
+835,
+620
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-2m.webp",
+980,
+1263
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|5",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALS2-5q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-5m.webp",
+980,
+1208
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|1",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneIALS2-1q.webp",
+835,
+460
+]
+],
+"mi": [
+[
+"2015JuneIALS2-1m.webp",
+980,
+2226
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|7",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneIALS2-7q.webp",
+835,
+492
+]
+],
+"mi": [
+[
+"2015JuneIALS2-7m.webp",
+980,
+3494
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|4",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALS2-4q.webp",
+835,
+594
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-4m.webp",
+980,
+1076
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|6",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALS2-6q.webp",
+835,
+580
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-6m.webp",
+980,
+1262
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|4",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2016JuneIALS2-4q.webp",
+835,
+741
+]
+],
+"mi": [
+[
+"2016JuneIALS2-4m.webp",
+980,
+1214
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|6",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016JuneIALS2-6q.webp",
+835,
+476
+]
+],
+"mi": [
+[
+"2016JuneIALS2-6m.webp",
+980,
+1244
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|2",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2016OctoberIALS2-2q.webp",
+835,
+718
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-2m.webp",
+980,
+1158
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|4",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016OctoberIALS2-4q.webp",
+835,
+791
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-4m.webp",
+980,
+1151
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|4",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALS2-4q.webp",
+835,
+936
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-4m.webp",
+980,
+1080
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|7",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALS2-7q.webp",
+835,
+717
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-7m.webp",
+980,
+1288
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|3",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2017JuneIALS2-3q.webp",
+835,
+819
+]
+],
+"mi": [
+[
+"2017JuneIALS2-3m.webp",
+980,
+1205
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|5",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017JuneIALS2-5q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2017JuneIALS2-5m.webp",
+980,
+1201
+]
+]
+},
+{
+"id": "October 2017|S2 (IAL)|2",
+"paper": "October 2017",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 18,
+"note": "",
+"qi": [
+[
+"2017OctoberIALS2-2q.webp",
+835,
+993
+]
+],
+"mi": [
+[
+"2017OctoberIALS2-2m.webp",
+980,
+2045
+]
+]
+},
+{
+"id": "October 2017|S2 (IAL)|5",
+"paper": "October 2017",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2017OctoberIALS2-5q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2017OctoberIALS2-5m.webp",
+980,
+1134
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|1",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALS2-1q.webp",
+835,
+374
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-1m.webp",
+980,
+884
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|7",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALS2-7q.webp",
+835,
+987
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-7m.webp",
+980,
+1206
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|6",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2018JuneIALS2-6q.webp",
+835,
+606
+]
+],
+"mi": [
+[
+"2018JuneIALS2-6m.webp",
+980,
+1228
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|3",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2018OctoberIALS2-3q.webp",
+835,
+748
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-3m.webp",
+980,
+1194
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|5",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018OctoberIALS2-5q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-5m.webp",
+980,
+1080
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|3",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALS2-3q.webp",
+835,
+862
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-3m.webp",
+980,
+982
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|7",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALS2-7q.webp",
+835,
+639
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-7m.webp",
+980,
+1555
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|1",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020OctoberIALS2-1q.webp",
+835,
+767
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-1m.webp",
+980,
+980
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|2",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2020OctoberIALS2-2q.webp",
+835,
+1135
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-2m.webp",
+980,
+1277
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|5",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2020OctoberIALS2-5q.webp",
+835,
+603
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-5m.webp",
+980,
+1228
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|2",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALS2-2q.webp",
+835,
+579
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-2m.webp",
+980,
+951
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|4",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALS2-4q.webp",
+835,
+439
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-4m.webp",
+980,
+1091
+]
+]
+},
+{
+"id": "June 2021|S2 (IAL)|3",
+"paper": "June 2021",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2021JuneIALS2-3q.webp",
+905,
+602
+]
+],
+"mi": [
+[
+"2021JuneIALS2-3m.webp",
+980,
+1295
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|3",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021OctoberIALS2-3q.webp",
+835,
+612
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-3m.webp",
+980,
+963
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|6",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2021OctoberIALS2-6q.webp",
+835,
+903
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-6m.webp",
+980,
+2420
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|2",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALS2-2q.webp",
+835,
+511
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-2m.webp",
+980,
+891
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|4",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALS2-4q.webp",
+835,
+701
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-4m.webp",
+980,
+1637
+]
+]
+},
+{
+"id": "June 2022|S2 (IAL)|2",
+"paper": "June 2022",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JuneIALS2-2q.webp",
+905,
+476
+]
+],
+"mi": [
+[
+"2022JuneIALS2-2m.webp",
+980,
+1293
+]
+]
+},
+{
+"id": "June 2022|S2 (IAL)|6",
+"paper": "June 2022",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2022JuneIALS2-6q.webp",
+905,
+549
+]
+],
+"mi": [
+[
+"2022JuneIALS2-6m.webp",
+980,
+1270
+]
+]
+},
+{
+"id": "October 2022|S2 (IAL)|2",
+"paper": "October 2022",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2022OctoberIALS2-2q.webp",
+905,
+538
+]
+],
+"mi": [
+[
+"2022OctoberIALS2-2m.webp",
+980,
+1754
+]
+]
+},
+{
+"id": "October 2022|S2 (IAL)|5",
+"paper": "October 2022",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022OctoberIALS2-5q.webp",
+905,
+532
+]
+],
+"mi": [
+[
+"2022OctoberIALS2-5m.webp",
+980,
+1021
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|4",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALS2-4q.webp",
+905,
+833
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-4m.webp",
+980,
+1225
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|6",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 18,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALS2-6q.webp",
+905,
+662
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-6m.webp",
+980,
+1699
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|3",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JuneIALS2-3q.webp",
+905,
+923
+]
+],
+"mi": [
+[
+"2023JuneIALS2-3m.webp",
+980,
+1187
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|5",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2023JuneIALS2-5q.webp",
+905,
+868
+]
+],
+"mi": [
+[
+"2023JuneIALS2-5m.webp",
+980,
+1172
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|2",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023OctoberIALS2-2q.webp",
+905,
+619
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-2m.webp",
+980,
+987
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|6",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023OctoberIALS2-6q.webp",
+905,
+491
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-6m.webp",
+980,
+1178
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|4",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALS2-4q.webp",
+905,
+535
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-4m.webp",
+980,
+1899
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|7",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALS2-7q.webp",
+905,
+449
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-7m.webp",
+980,
+1194
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|2",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JuneIALS2-2q.webp",
+905,
+639
+]
+],
+"mi": [
+[
+"2024JuneIALS2-2m.webp",
+980,
+1046
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|6",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2024JuneIALS2-6q.webp",
+905,
+580
+]
+],
+"mi": [
+[
+"2024JuneIALS2-6m.webp",
+980,
+1667
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|5",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024OctoberIALS2-5q.webp",
+905,
+540
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-5m.webp",
+980,
+1174
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|7",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2024OctoberIALS2-7q.webp",
+905,
+1210
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-7m.webp",
+980,
+1787
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|4",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALS2-4q.webp",
+905,
+582
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-4m.webp",
+980,
+1161
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|7",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALS2-7q.webp",
+905,
+470
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-7m.webp",
+980,
+2406
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|1",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JuneIALS2-1q.webp",
+905,
+742
+]
+],
+"mi": [
+[
+"2025JuneIALS2-1m.webp",
+980,
+1176
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|5",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JuneIALS2-5q.webp",
+905,
+612
+]
+],
+"mi": [
+[
+"2025JuneIALS2-5m.webp",
+980,
+1458
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "Continuous uniform distribution",
+"sections": [
+[
+"5.1",
+"The continuous uniform distribution"
+],
+[
+"5.2",
+"Modelling with the continuous uniform distribution"
+]
+],
+"qs": [
+{
+"id": "June 2014|S2 (IAL)|3",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneIALS2-3q.webp",
+835,
+251
+]
+],
+"mi": [
+[
+"2014JuneIALS2-3m.webp",
+980,
+845
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|3",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JuneIALS2-3q.webp",
+835,
+325
+]
+],
+"mi": [
+[
+"2015JuneIALS2-3m.webp",
+980,
+3428
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|2",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALS2-2q.webp",
+835,
+387
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-2m.webp",
+980,
+1186
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|5",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016OctoberIALS2-5q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-5m.webp",
+980,
+930
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|2",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALS2-2q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-2m.webp",
+980,
+876
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|7",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneIALS2-7q.webp",
+835,
+423
+]
+],
+"mi": [
+[
+"2017JuneIALS2-7m.webp",
+980,
+1210
+]
+]
+},
+{
+"id": "October 2017|S2 (IAL)|4",
+"paper": "October 2017",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017OctoberIALS2-4q.webp",
+835,
+766
+]
+],
+"mi": [
+[
+"2017OctoberIALS2-4m.webp",
+980,
+1149
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|3",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALS2-3q.webp",
+835,
+665
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-3m.webp",
+980,
+1063
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|3",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018JuneIALS2-3q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2018JuneIALS2-3m.webp",
+980,
+1098
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|6",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018OctoberIALS2-6q.webp",
+835,
+514
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-6m.webp",
+980,
+741
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|5",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALS2-5q.webp",
+835,
+651
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-5m.webp",
+980,
+1250
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|5",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALS2-5q.webp",
+835,
+497
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-5m.webp",
+980,
+1107
+]
+]
+},
+{
+"id": "June 2021|S2 (IAL)|5",
+"paper": "June 2021",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2021JuneIALS2-5q.webp",
+905,
+937
+]
+],
+"mi": [
+[
+"2021JuneIALS2-5m.webp",
+980,
+1291
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|2",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2021OctoberIALS2-2q.webp",
+835,
+672
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-2m.webp",
+980,
+1151
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|7",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALS2-7q.webp",
+835,
+214
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-7m.webp",
+980,
+1132
+]
+]
+},
+{
+"id": "June 2022|S2 (IAL)|3",
+"paper": "June 2022",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JuneIALS2-3q.webp",
+905,
+605
+]
+],
+"mi": [
+[
+"2022JuneIALS2-3m.webp",
+980,
+1275
+]
+]
+},
+{
+"id": "October 2022|S2 (IAL)|7",
+"paper": "October 2022",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2022OctoberIALS2-7q.webp",
+905,
+364
+]
+],
+"mi": [
+[
+"2022OctoberIALS2-7m.webp",
+980,
+2540
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|6",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2023JuneIALS2-6q.webp",
+905,
+584
+]
+],
+"mi": [
+[
+"2023JuneIALS2-6m.webp",
+980,
+1125
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|3",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023OctoberIALS2-3q.webp",
+905,
+690
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-3m.webp",
+980,
+1011
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|5",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALS2-5q.webp",
+905,
+497
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-5m.webp",
+980,
+1016
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|5",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024JuneIALS2-5q.webp",
+905,
+661
+]
+],
+"mi": [
+[
+"2024JuneIALS2-5m.webp",
+980,
+1090
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|4",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024OctoberIALS2-4q.webp",
+905,
+572
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-4m.webp",
+980,
+962
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|3",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALS2-3q.webp",
+905,
+521
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-3m.webp",
+980,
+2025
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|6",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JuneIALS2-6q.webp",
+905,
+522
+]
+],
+"mi": [
+[
+"2025JuneIALS2-6m.webp",
+980,
+1039
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Sampling and sampling distributions",
+"sections": [
+[
+"6.1",
+"Populations and samples"
+],
+[
+"6.2",
+"The concept of a statistic"
+],
+[
+"6.3",
+"The sampling distribution of a statistic"
+]
+],
+"qs": [
+{
+"id": "January 2014|S2 (IAL)|2",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 6 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2014JanuaryIALS2-2q.webp",
+835,
+522
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-2m.webp",
+980,
+1198
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|3",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALS2-3q.webp",
+835,
+594
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-3m.webp",
+980,
+1716
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|5",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JuneIALS2-5q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2015JuneIALS2-5m.webp",
+980,
+1356
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|1",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALS2-1q.webp",
+835,
+471
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-1m.webp",
+980,
+537
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|5",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2016JuneIALS2-5q.webp",
+835,
+470
+]
+],
+"mi": [
+[
+"2016JuneIALS2-5m.webp",
+980,
+1242
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|7",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2016OctoberIALS2-7q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-7m.webp",
+980,
+1154
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|6",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneIALS2-6q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2017JuneIALS2-6m.webp",
+980,
+906
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|2",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALS2-2q.webp",
+835,
+570
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-2m.webp",
+980,
+863
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|4",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2018JuneIALS2-4q.webp",
+835,
+526
+]
+],
+"mi": [
+[
+"2018JuneIALS2-4m.webp",
+980,
+545
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|6",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALS2-6q.webp",
+835,
+833
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-6m.webp",
+980,
+980
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|6",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2020OctoberIALS2-6q.webp",
+835,
+448
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-6m.webp",
+980,
+1186
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|6",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALS2-6q.webp",
+835,
+880
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-6m.webp",
+980,
+1134
+]
+]
+},
+{
+"id": "June 2021|S2 (IAL)|4",
+"paper": "June 2021",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JuneIALS2-4q.webp",
+905,
+249
+]
+],
+"mi": [
+[
+"2021JuneIALS2-4m.webp",
+980,
+961
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|5",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021OctoberIALS2-5q.webp",
+835,
+424
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-5m.webp",
+980,
+1034
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|6",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALS2-6q.webp",
+835,
+396
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-6m.webp",
+980,
+1130
+]
+]
+},
+{
+"id": "June 2022|S2 (IAL)|7",
+"paper": "June 2022",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2022JuneIALS2-7q.webp",
+905,
+581
+]
+],
+"mi": [
+[
+"2022JuneIALS2-7m.webp",
+980,
+1276
+]
+]
+},
+{
+"id": "October 2022|S2 (IAL)|6",
+"paper": "October 2022",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022OctoberIALS2-6q.webp",
+905,
+403
+]
+],
+"mi": [
+[
+"2022OctoberIALS2-6m.webp",
+980,
+1377
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|2",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALS2-2q.webp",
+905,
+793
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-2m.webp",
+980,
+1145
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|2",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2023JuneIALS2-2q.webp",
+905,
+598
+]
+],
+"mi": [
+[
+"2023JuneIALS2-2m.webp",
+980,
+677
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|4",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023OctoberIALS2-4q.webp",
+905,
+399
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-4m.webp",
+980,
+805
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|6",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALS2-6q.webp",
+905,
+507
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-6m.webp",
+980,
+1006
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|3",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 15,
+"note": "Only some parts of this question use Chapter 6 content. The other parts need Chapter 7 (Hypothesis testing), so you can leave them until then. This question is also in the Chapter 7 pack.",
+"qi": [
+[
+"2024JuneIALS2-3q.webp",
+905,
+885
+]
+],
+"mi": [
+[
+"2024JuneIALS2-3m.webp",
+980,
+1251
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|4",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JuneIALS2-4q.webp",
+905,
+497
+]
+],
+"mi": [
+[
+"2024JuneIALS2-4m.webp",
+980,
+1078
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|6",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2024OctoberIALS2-6q.webp",
+905,
+567
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-6m.webp",
+980,
+1100
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|2",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALS2-2q.webp",
+905,
+987
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-2m.webp",
+980,
+1629
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|4",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2025JuneIALS2-4q.webp",
+905,
+500
+]
+],
+"mi": [
+[
+"2025JuneIALS2-4m.webp",
+980,
+1260
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Hypothesis testing",
+"sections": [
+[
+"7.1",
+"Hypothesis testing"
+],
+[
+"7.2",
+"Finding critical values"
+],
+[
+"7.3",
+"One-tailed tests"
+],
+[
+"7.4",
+"Two-tailed tests"
+],
+[
+"7.5",
+"Testing the mean \u03bb of a Poisson distribution"
+],
+[
+"7.6",
+"Using approximations"
+]
+],
+"qs": [
+{
+"id": "January 2014|S2 (IAL)|2",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALS2-2q.webp",
+835,
+522
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-2m.webp",
+980,
+1198
+]
+]
+},
+{
+"id": "January 2014|S2 (IAL)|4",
+"paper": "January 2014",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JanuaryIALS2-4q.webp",
+835,
+466
+]
+],
+"mi": [
+[
+"2014JanuaryIALS2-4m.webp",
+980,
+926
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|1",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneIALS2-1q.webp",
+835,
+398
+]
+],
+"mi": [
+[
+"2014JuneIALS2-1m.webp",
+980,
+1094
+]
+]
+},
+{
+"id": "June 2014|S2 (IAL)|5",
+"paper": "June 2014",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneIALS2-5q.webp",
+835,
+373
+]
+],
+"mi": [
+[
+"2014JuneIALS2-5m.webp",
+980,
+849
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|4",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALS2-4q.webp",
+835,
+321
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-4m.webp",
+980,
+735
+]
+]
+},
+{
+"id": "January 2015|S2 (IAL)|6",
+"paper": "January 2015",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2015JanuaryIALS2-6q.webp",
+835,
+790
+]
+],
+"mi": [
+[
+"2015JanuaryIALS2-6m.webp",
+980,
+1147
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|2",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2015JuneIALS2-2q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2015JuneIALS2-2m.webp",
+980,
+2042
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|4",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2015JuneIALS2-4q.webp",
+835,
+374
+]
+],
+"mi": [
+[
+"2015JuneIALS2-4m.webp",
+980,
+663
+]
+]
+},
+{
+"id": "June 2015|S2 (IAL)|6",
+"paper": "June 2015",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2015JuneIALS2-6q.webp",
+835,
+718
+]
+],
+"mi": [
+[
+"2015JuneIALS2-6m.webp",
+980,
+2098
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|5",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALS2-5q.webp",
+835,
+667
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-5m.webp",
+980,
+1134
+]
+]
+},
+{
+"id": "January 2016|S2 (IAL)|7",
+"paper": "January 2016",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2016JanuaryIALS2-7q.webp",
+835,
+398
+]
+],
+"mi": [
+[
+"2016JanuaryIALS2-7m.webp",
+980,
+1096
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|3",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneIALS2-3q.webp",
+835,
+545
+]
+],
+"mi": [
+[
+"2016JuneIALS2-3m.webp",
+980,
+837
+]
+]
+},
+{
+"id": "June 2016|S2 (IAL)|7",
+"paper": "June 2016",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2016JuneIALS2-7q.webp",
+835,
+716
+]
+],
+"mi": [
+[
+"2016JuneIALS2-7m.webp",
+980,
+1224
+]
+]
+},
+{
+"id": "October 2016|S2 (IAL)|1",
+"paper": "October 2016",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016OctoberIALS2-1q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2016OctoberIALS2-1m.webp",
+980,
+935
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|5",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALS2-5q.webp",
+835,
+668
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-5m.webp",
+980,
+1157
+]
+]
+},
+{
+"id": "January 2017|S2 (IAL)|6",
+"paper": "January 2017",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JanuaryIALS2-6q.webp",
+835,
+227
+]
+],
+"mi": [
+[
+"2017JanuaryIALS2-6m.webp",
+980,
+1116
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|1",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017JuneIALS2-1q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2017JuneIALS2-1m.webp",
+980,
+1043
+]
+]
+},
+{
+"id": "June 2017|S2 (IAL)|4",
+"paper": "June 2017",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017JuneIALS2-4q.webp",
+835,
+888
+]
+],
+"mi": [
+[
+"2017JuneIALS2-4m.webp",
+980,
+1108
+]
+]
+},
+{
+"id": "October 2017|S2 (IAL)|3",
+"paper": "October 2017",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2017OctoberIALS2-3q.webp",
+835,
+815
+]
+],
+"mi": [
+[
+"2017OctoberIALS2-3m.webp",
+980,
+1158
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|4",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALS2-4q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-4m.webp",
+980,
+1102
+]
+]
+},
+{
+"id": "January 2018|S2 (IAL)|6",
+"paper": "January 2018",
+"unit": "S2 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JanuaryIALS2-6q.webp",
+835,
+546
+]
+],
+"mi": [
+[
+"2018JanuaryIALS2-6m.webp",
+980,
+918
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|2",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JuneIALS2-2q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2018JuneIALS2-2m.webp",
+980,
+1206
+]
+]
+},
+{
+"id": "June 2018|S2 (IAL)|7",
+"paper": "June 2018",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneIALS2-7q.webp",
+835,
+521
+]
+],
+"mi": [
+[
+"2018JuneIALS2-7m.webp",
+980,
+961
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|1",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018OctoberIALS2-1q.webp",
+835,
+397
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-1m.webp",
+980,
+762
+]
+]
+},
+{
+"id": "October 2018|S2 (IAL)|4",
+"paper": "October 2018",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018OctoberIALS2-4q.webp",
+835,
+644
+]
+],
+"mi": [
+[
+"2018OctoberIALS2-4m.webp",
+980,
+905
+]
+]
+},
+{
+"id": "January 2019|S2 (IAL)|4",
+"paper": "January 2019",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2019JanuaryIALS2-4q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2019JanuaryIALS2-4m.webp",
+980,
+1241
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|3",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2020OctoberIALS2-3q.webp",
+835,
+768
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-3m.webp",
+980,
+1109
+]
+]
+},
+{
+"id": "October 2020|S2 (IAL)|4",
+"paper": "October 2020",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2020OctoberIALS2-4q.webp",
+835,
+939
+]
+],
+"mi": [
+[
+"2020OctoberIALS2-4m.webp",
+980,
+1245
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|1",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALS2-1q.webp",
+835,
+856
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-1m.webp",
+980,
+1199
+]
+]
+},
+{
+"id": "January 2021|S2 (IAL)|3",
+"paper": "January 2021",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 17,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALS2-3q.webp",
+835,
+714
+]
+],
+"mi": [
+[
+"2021JanuaryIALS2-3m.webp",
+980,
+1229
+]
+]
+},
+{
+"id": "June 2021|S2 (IAL)|1",
+"paper": "June 2021",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2021JuneIALS2-1q.webp",
+905,
+581
+]
+],
+"mi": [
+[
+"2021JuneIALS2-1m.webp",
+980,
+1262
+]
+]
+},
+{
+"id": "June 2021|S2 (IAL)|2",
+"paper": "June 2021",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2021JuneIALS2-2q.webp",
+905,
+789
+]
+],
+"mi": [
+[
+"2021JuneIALS2-2m.webp",
+980,
+1274
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|1",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2021OctoberIALS2-1q.webp",
+835,
+742
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-1m.webp",
+980,
+1012
+]
+]
+},
+{
+"id": "October 2021|S2 (IAL)|4",
+"paper": "October 2021",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2021OctoberIALS2-4q.webp",
+835,
+889
+]
+],
+"mi": [
+[
+"2021OctoberIALS2-4m.webp",
+980,
+1265
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|3",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALS2-3q.webp",
+835,
+579
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-3m.webp",
+980,
+908
+]
+]
+},
+{
+"id": "January 2022|S2 (IAL)|5",
+"paper": "January 2022",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALS2-5q.webp",
+835,
+644
+]
+],
+"mi": [
+[
+"2022JanuaryIALS2-5m.webp",
+980,
+1871
+]
+]
+},
+{
+"id": "June 2022|S2 (IAL)|4",
+"paper": "June 2022",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2022JuneIALS2-4q.webp",
+905,
+420
+]
+],
+"mi": [
+[
+"2022JuneIALS2-4m.webp",
+980,
+1272
+]
+]
+},
+{
+"id": "October 2022|S2 (IAL)|3",
+"paper": "October 2022",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022OctoberIALS2-3q.webp",
+905,
+560
+]
+],
+"mi": [
+[
+"2022OctoberIALS2-3m.webp",
+980,
+1015
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|1",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALS2-1q.webp",
+905,
+637
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-1m.webp",
+980,
+991
+]
+]
+},
+{
+"id": "January 2023|S2 (IAL)|3",
+"paper": "January 2023",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALS2-3q.webp",
+905,
+605
+]
+],
+"mi": [
+[
+"2023JanuaryIALS2-3m.webp",
+980,
+1114
+]
+]
+},
+{
+"id": "June 2023|S2 (IAL)|4",
+"paper": "June 2023",
+"unit": "S2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2023JuneIALS2-4q.webp",
+905,
+829
+]
+],
+"mi": [
+[
+"2023JuneIALS2-4m.webp",
+980,
+1150
+]
+]
+},
+{
+"id": "October 2023|S2 (IAL)|5",
+"paper": "October 2023",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2023OctoberIALS2-5q.webp",
+905,
+613
+]
+],
+"mi": [
+[
+"2023OctoberIALS2-5m.webp",
+980,
+1253
+]
+]
+},
+{
+"id": "January 2024|S2 (IAL)|3",
+"paper": "January 2024",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALS2-3q.webp",
+905,
+833
+]
+],
+"mi": [
+[
+"2024JanuaryIALS2-3m.webp",
+980,
+1180
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|1",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "1",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2024JuneIALS2-1q.webp",
+905,
+661
+]
+],
+"mi": [
+[
+"2024JuneIALS2-1m.webp",
+980,
+1119
+]
+]
+},
+{
+"id": "June 2024|S2 (IAL)|3",
+"paper": "June 2024",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2024JuneIALS2-3q.webp",
+905,
+885
+]
+],
+"mi": [
+[
+"2024JuneIALS2-3m.webp",
+980,
+1251
+]
+]
+},
+{
+"id": "October 2024|S2 (IAL)|3",
+"paper": "October 2024",
+"unit": "S2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2024OctoberIALS2-3q.webp",
+905,
+777
+]
+],
+"mi": [
+[
+"2024OctoberIALS2-3m.webp",
+980,
+1166
+]
+]
+},
+{
+"id": "January 2025|S2 (IAL)|5",
+"paper": "January 2025",
+"unit": "S2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALS2-5q.webp",
+905,
+696
+]
+],
+"mi": [
+[
+"2025JanuaryIALS2-5m.webp",
+980,
+1143
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|2",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JuneIALS2-2q.webp",
+905,
+770
+]
+],
+"mi": [
+[
+"2025JuneIALS2-2m.webp",
+980,
+999
+]
+]
+},
+{
+"id": "June 2025|S2 (IAL)|7",
+"paper": "June 2025",
+"unit": "S2 (IAL)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2025JuneIALS2-7q.webp",
+905,
+928
+]
+],
+"mi": [
+[
+"2025JuneIALS2-7m.webp",
+980,
+1207
+]
+]
+}
+]
+}
+]
+}
+]
+}
