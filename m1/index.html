@@ -201,7 +201,6 @@ function home(){
     return `<a class="ch" href="#ch-${n}"><div class="num">${n}</div><h3>${esc(title(n))}</h3><small>${st.c} questions · ${st.m} marks</small>
     <div class="bar" title="Attempted"><i class="d" style="width:${pct(st.d,st.c)}%"></i></div>
     <div class="meta"><span>${st.d} of ${st.c} tried</span><span>${st.att?pct(st.got,st.att)+"% of marks":"not started"}</span></div></a>`}).join("")}
-  <a class="ch" href="#mocks" style="background:var(--blue);color:#fff"><div class="num" style="color:#fff">A–C</div><h3>Practice mock papers</h3><small style="color:#fff;opacity:.85">Full 75-mark papers, timed, with mark schemes</small></a>
   </div></div></main>`}
 let chFilter="all",chSearch="";
 function chapter(n){
