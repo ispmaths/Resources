@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S3 revision</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#15161b);--ink:light-dark(#17181c,#eceef2);--mut:light-dark(#5d6170,#a3a8b6);
+--line:light-dark(#e3e4ea,#2c2e37);--card:light-dark(#f5f6f9,#1e2027);
+--red:#6f4e37;--red2:light-dark(#6f4e37,#a8876f);--blue:light-dark(#22408f,#8fa8ee);--sun:#ffcf3d;--ok:light-dark(#1d7a4d,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:800}
+h3{font-size:18px;font-weight:600}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:10px;min-height:44px;padding:0 16px;background:var(--card);font-weight:600}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.pri{background:var(--red);color:#fff}
+.ghost{background:transparent;border:1.5px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header.top{background:var(--red);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:64px}
+header.top .brand{font:800 20px Archivo,sans-serif;text-decoration:none;margin-right:auto;padding:10px 0}
+header.top nav{display:flex;gap:4px;flex-wrap:wrap}
+header.top nav a{text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:600;min-height:44px;display:flex;align-items:center}
+header.top nav a.on,header.top nav a:hover{background:rgba(255,255,255,.16)}
+.hero{background:var(--red);color:#fff;padding:18px 0 34px}
+.hero p{max-width:62ch;margin:10px 0 0;opacity:.92}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.stats b{display:block;font:800 34px Archivo,sans-serif}
+.stats span{font-size:14px;opacity:.9}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;background:var(--card);padding:4px;border-radius:12px}
+.seg button{background:transparent;min-height:40px;padding:0 14px}
+.seg button.on{background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.15);color:var(--red2)}
+.hero .seg{background:rgba(255,255,255,.14)}.hero .seg button{color:#fff}.hero .seg button.on{background:#fff;color:var(--red)}
+main{padding:28px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.ch{display:block;text-decoration:none;background:var(--card);border-radius:16px;padding:18px;position:relative;overflow:hidden}
+.ch:hover{outline:2px solid var(--red)}
+.ch .num{font:800 54px/1 Archivo,sans-serif;color:var(--red2)}
+.ch h3{margin:6px 0 4px;font-size:19px}
+.ch small{color:var(--mut);font-size:14px}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:14px;display:flex}
+.bar i{display:block;height:100%}
+.bar .d{background:var(--blue)}.bar .s{background:var(--sun)}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mut);margin-top:6px;flex-wrap:wrap}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sp{justify-content:space-between}
+.sections{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.sections li{background:var(--card);border-radius:8px;padding:4px 10px;font-size:14px}
+.spec{color:var(--mut);font-size:15px;margin-top:10px;max-width:80ch}
+.tools{position:sticky;top:0;z-index:3;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:18px}
+select,input[type=search]{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px}
+.q{border:1.5px solid var(--line);border-radius:16px;margin:0 0 18px;overflow:hidden;scroll-margin-top:90px}
+.q.done{border-color:color-mix(in srgb,var(--blue) 45%,var(--line))}
+.qh{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 16px;background:var(--card)}
+.qh .tag{background:var(--red);color:#fff;border-radius:8px;padding:2px 9px;font:600 14px Inter}
+.qh .src{font-weight:600}
+.qh .mk{margin-left:auto;color:var(--mut);font-size:14px}
+.pill{font-size:13px;border-radius:99px;padding:2px 10px;background:var(--line)}
+.pill.ok{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}
+.pill.fl{background:color-mix(in srgb,var(--sun) 35%,transparent)}
+.note{margin:0;padding:10px 16px;font-size:14px;color:var(--mut);border-bottom:1px solid var(--line)}
+.paper{background:#fff;padding:10px 6px;text-align:center}
+.paper img{width:100%;max-width:760px;height:auto;display:block;margin:0 auto}
+.paper img:not([src]){background:#eef0f4}.paper img.ld{animation:pulse 1.2s infinite}@keyframes pulse{50%{opacity:.5}}
+.ms{border-top:3px solid var(--blue)}
+.ms .lbl{background:var(--blue);color:#fff;font-weight:600;font-size:14px;padding:4px 16px}
+.qf{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.chips button{min-width:40px;min-height:40px;padding:0 8px;border:1.5px solid var(--line);background:var(--bg)}
+.chips button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips span{font-size:14px;color:var(--mut);margin-right:4px}
+.flag.on{background:var(--sun);color:#17181c}
+.empty{padding:40px;text-align:center;color:var(--mut);background:var(--card);border-radius:16px}
+.mock{background:var(--card);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.mock .big{font:800 42px Archivo,sans-serif;color:var(--red2)}
+.timer{font:800 28px Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}
+.tbl th{font-size:13px;color:var(--mut);font-weight:600}
+.panel{background:var(--card);border-radius:16px;padding:20px;margin-bottom:18px}
+textarea{width:100%;min-height:90px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:10px;font:14px/1.4 ui-monospace,monospace;color:inherit}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:20px 0 40px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+.sticky-timer{position:sticky;top:0;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:16px}
+.scroll{overflow-x:auto}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){.wrap{padding:0 14px}.qh .mk{margin-left:0}.paper{padding:6px 0}}
+header.top .allm{text-decoration:none;font-weight:600;font-size:14px;padding:6px 12px;border:1.5px solid rgba(255,255,255,.45);border-radius:999px;margin-right:6px}header.top .allm:hover{background:rgba(255,255,255,.16)}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="allm" href="../" aria-label="All modules">&larr; All modules</a><a class="brand" href="#">S3 revision</a>
+  <nav id="nav">
+    <a href="#" data-r="home">Chapters</a>
+    <a href="#practice" data-r="practice">Practice</a>
+    <a href="#mocks" data-r="mocks">Mock papers</a>
+    <a href="#progress" data-r="progress">My progress</a>
+  </nav>
+</div></header>
+<div id="view"><div class="wrap" style="padding:40px 20px">Loading questions…</div></div>
+<footer><div class="wrap">
+  Past paper questions and mark schemes are © Pearson Education Ltd, cropped from Edexcel S3 (6691) and IAL S3 papers. The practice mock papers are original and unofficial. <span id="saveinfo">Your progress is saved in this browser.</span>
+</div></footer>
+<div class="toast" id="toast"></div>
+<script>
+{
+const CH_SPEC={1:"Populations, sampling frames and why we sample: simple random, systematic and stratified sampling, using random number tables, and quota and opportunity sampling.",
+2:"Means and variances of linear combinations of independent random variables, and the distribution of sums and differences of independent normal variables.",
+3:"Statistics and estimators, bias and unbiased estimators, standard error, the distribution of the sample mean, and confidence intervals for a normal mean.",
+4:"The Central Limit Theorem, approximate confidence intervals, and hypothesis tests for a mean and for the difference between two means, including large samples.",
+5:"Spearman's rank correlation coefficient and hypothesis tests for zero correlation using the product moment and rank correlation coefficients.",
+6:"Chi-squared goodness of fit tests for discrete and continuous distributions, degrees of freedom, and contingency tables to test for independence."};
+const NCH=6;
+const KEY="s3rev.v1";
+let P=null,M=null,CH={};                     // pack and mock data
+let S={q:{},mocks:[],set:"new"};       // saved state
+try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
+let db=null,docRef=null,syncTimer=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),1800)}
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(docRef){clearTimeout(syncTimer);syncTimer=setTimeout(()=>docRef.set({json:JSON.stringify(S),at:Date.now()}).catch(()=>{}),1200)}
+}
+// ------- data helpers
+const sets=()=>S.set==="all"?P.sets:P.sets.filter(s=>s.key===S.set);
+function chQs(n){const out=[];for(const s of sets()){const c=s.chapters.find(c=>c.n===n);c.qs.forEach((q,i)=>out.push(Object.assign({set:s.key,pos:i+1},q)))}return out}
+function uniq(list){const seen=new Set;return list.filter(q=>!seen.has(q.id)&&seen.add(q.id))}
+function stats(list){let d=0,m=0,got=0,att=0;for(const q of uniq(list)){m+=q.marks;const r=S.q[q.id];if(r&&r.s!=null){d++;got+=r.s;att+=q.marks}}return{c:uniq(list).length,d,m,got,att}}
+const allQs=()=>{let o=[];for(let n=1;n<=NCH;n++)o=o.concat(chQs(n).map(q=>Object.assign(q,{ch:n})));return o};
+const title=n=>P.sets[0].chapters[n-1].title;
+const short=p=>p.replace("January","Jan").replace("October","Oct").replace(" (withdrawn paper)"," (withdrawn)");
+const pct=(a,b)=>b?Math.round(100*a/b):0;
+function setSeg(){return `<div class="seg" role="group" aria-label="Which papers">${[["new","IAL S3 papers 2014–25"],["old","Old S3 papers 2002–18"],["all","Both"]].map(([k,l])=>`<button data-set="${k}" class="${S.set===k?"on":""}">${l}</button>`).join("")}</div>`}
+function img(list,alt){return list.map(([f,w,h])=>`<img data-n="${f}" width="${w}" height="${h}" alt="${esc(alt)}">`).join("")}
+// images live in bundled chunk files; fetch a chunk when one of its images nears the screen
+const chunkP={};
+function chunk(name){return chunkP[name]||(chunkP[name]=fetch(name).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete chunkP[name];throw e}))}
+function loadImg(el){const f=el.dataset.n,c=CH[f];if(!c||el.src)return;el.classList.add("ld");el.onload=()=>el.classList.remove("ld");el.onerror=()=>{el.classList.remove("ld");el.alt="Image didn't load. Reload the page to try again."};el.src=c}
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){io.unobserve(e.target);loadImg(e.target)}},{root:document,rootMargin:"1200px 0px"});
+function hydrate(root){if(root.matches&&root.matches("img[data-n]:not([src])"))io.observe(root);root.querySelectorAll("img[data-n]:not([src])").forEach(el=>io.observe(el))}
+new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1)hydrate(n)}).observe(document.body,{childList:true,subtree:true});
+// ------- question card
+function card(q,opts={}){
+  const r=S.q[q.id]||{};const src=`${q.paper} · ${q.unit} · Q${q.q}`;
+  return `<article class="q ${r.s!=null?"done":""}" id="q-${q.set}-${q.ch||""}-${q.pos}" data-id="${esc(q.id)}">
+  <div class="qh">${opts.label?`<span class="tag">${esc(opts.label)}</span>`:""}<span class="src">${esc(src)}</span>
+    ${r.s!=null?`<span class="pill ok">${r.s}/${q.marks}</span>`:""}${r.f?`<span class="pill fl">Revisit</span>`:""}
+    <span class="mk">${q.marks} marks</span></div>
+  ${q.note?`<p class="note">† ${esc(q.note)}</p>`:""}
+  <div class="paper">${img(q.qi,"Question: "+src)}</div>
+  <div class="ms" hidden><div class="lbl">Mark scheme</div><div class="paper" data-mi='${esc(JSON.stringify(q.mi))}'></div></div>
+  <div class="qf">
+    <button class="pri showms">Show mark scheme</button>
+    <div class="chips" aria-label="Your score"><span>My score</span>${Array.from({length:q.marks+1},(_,i)=>`<button data-sc="${i}" class="${r.s===i?"on":""}" aria-pressed="${r.s===i}">${i}</button>`).join("")}</div>
+    <button class="ghost flag ${r.f?"on":""}" aria-pressed="${!!r.f}">${r.f?"Marked to revisit":"Revisit later"}</button>
+    ${opts.extra||""}
+  </div></article>`}
+function bindCards(root,onScore){
+  root.addEventListener("click",e=>{
+    const art=e.target.closest("article.q");if(!art)return;const id=art.dataset.id;
+    if(e.target.closest(".showms")){const ms=art.querySelector(".ms"),pp=ms.querySelector(".paper");
+      if(!pp.innerHTML)pp.innerHTML=img(JSON.parse(pp.dataset.mi),"Mark scheme");
+      ms.hidden=!ms.hidden;e.target.textContent=ms.hidden?"Show mark scheme":"Hide mark scheme";return}
+    const sc=e.target.closest("[data-sc]");
+    if(sc){const v=+sc.dataset.sc;const r=S.q[id]||(S.q[id]={});r.s=(r.s===v?null:v);r.t=Date.now();if(r.s==null&&!r.f)delete S.q[id];save();refreshCard(art,id);onScore&&onScore();return}
+    if(e.target.closest(".flag")){const r=S.q[id]||(S.q[id]={});r.f=!r.f;if(!r.f&&r.s==null)delete S.q[id];save();refreshCard(art,id);toast(r.f?"Marked to revisit":"Removed from revisit list")}
+  })}
+function refreshCard(art,id){
+  // update every copy of this question on the page
+  for(const a of document.querySelectorAll("article.q")){if(a.dataset.id!==id)continue;const r=S.q[id]||{};
+    a.classList.toggle("done",r.s!=null);
+    a.querySelectorAll("[data-sc]").forEach(b=>{const on=+b.dataset.sc===r.s;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+    const f=a.querySelector(".flag");f.classList.toggle("on",!!r.f);f.textContent=r.f?"Marked to revisit":"Revisit later";f.setAttribute("aria-pressed",!!r.f);
+    const qh=a.querySelector(".qh");qh.querySelectorAll(".pill").forEach(p=>p.remove());
+    const mk=qh.querySelector(".mk");const m=mk.textContent.split(" ")[0];
+    if(r.s!=null)mk.insertAdjacentHTML("beforebegin",`<span class="pill ok">${r.s}/${m}</span>`);
+    if(r.f)mk.insertAdjacentHTML("beforebegin",`<span class="pill fl">Revisit</span>`)}}
+// ------- views
+function home(){
+  const all=allQs(),t=stats(all);
+  return `<section class="hero"><div class="wrap">
+    <h1>Statistics 3, chapter by chapter</h1>
+    <p>Every past paper question sorted into the six chapters of the S3 textbook. Try a question, check it against the real mark scheme, then record your score so you can see where to focus.</p>
+    <div class="stats"><div><b>${t.c}</b><span>questions</span></div><div><b>${t.d}</b><span>attempted</span></div><div><b>${t.att?pct(t.got,t.att)+"%":"–"}</b><span>of marks scored</span></div><div><b>3</b><span>practice mocks</span></div></div>
+    <div style="margin-top:22px">${setSeg()}</div></div></section>
+  <main><div class="wrap"><div class="grid">${Array.from({length:NCH},(_,i)=>i+1).map(n=>{const st=stats(chQs(n));
+    return `<a class="ch" href="#ch-${n}"><div class="num">${n}</div><h3>${esc(title(n))}</h3><small>${st.c} questions · ${st.m} marks</small>
+    <div class="bar" title="Attempted"><i class="d" style="width:${pct(st.d,st.c)}%"></i></div>
+    <div class="meta"><span>${st.d} of ${st.c} tried</span><span>${st.att?pct(st.got,st.att)+"% of marks":"not started"}</span></div></a>`}).join("")}
+  </div></div></main>`}
+let chFilter="all",chSearch="";
+function chapter(n){
+  const list=chQs(n).map(q=>Object.assign(q,{ch:n})),st=stats(list),secs=P.sets[0].chapters[n-1].sections;
+  return `<section class="hero"><div class="wrap">
+    <div class="row sp"><a href="#" style="color:#fff;font-weight:600">← All chapters</a><div class="row">${n>1?`<a style="color:#fff" href="#ch-${n-1}">← Ch ${n-1}</a>`:""}${n<NCH?`<a style="color:#fff" href="#ch-${n+1}">Ch ${n+1} →</a>`:""}</div></div>
+    <h1 style="margin-top:14px">${n}. ${esc(title(n))}</h1>
+    <p>${esc(CH_SPEC[n])}</p>
+    <ul class="sections">${secs.map(([a,b])=>`<li style="background:rgba(255,255,255,.14)">${a} ${esc(b)}</li>`).join("")}</ul>
+    <div class="stats"><div><b>${st.c}</b><span>questions</span></div><div><b>${st.d}</b><span>attempted</span></div><div><b>${st.att?pct(st.got,st.att)+"%":"–"}</b><span>of marks scored</span></div></div>
+    <div style="margin-top:18px">${setSeg()}</div></div></section>
+  <main><div class="wrap">
+    <div class="tools row"><select id="flt" aria-label="Show"><option value="all">All questions</option><option value="todo">Not tried yet</option><option value="low">Scored under 70%</option><option value="flag">Marked to revisit</option></select>
+      <input type="search" id="srch" placeholder="Search a year, e.g. 2019" value="${esc(chSearch)}" aria-label="Search">
+      <button class="ghost" id="rnd">Random question</button><span id="cnt" style="color:var(--mut);font-size:14px"></span></div>
+    <div id="qs"></div></div></main>`}
+function drawChapter(n){
+  const list=chQs(n).map(q=>Object.assign(q,{ch:n}));
+  const f=list.filter(q=>{const r=S.q[q.id];
+    if(chFilter==="todo"&&r&&r.s!=null)return false;
+    if(chFilter==="low"&&!(r&&r.s!=null&&r.s<0.7*q.marks))return false;
+    if(chFilter==="flag"&&!(r&&r.f))return false;
+    if(chSearch&&!(q.paper+" "+q.unit).toLowerCase().includes(chSearch.toLowerCase()))return false;return true});
+  $("#cnt").textContent=`${f.length} shown`;
+  $("#qs").innerHTML=f.length?f.map(q=>card(q,{label:(S.set==="all"?(q.set==="new"?"IAL ":"Old S3 "):"")+"Q"+q.pos})).join(""):(list.length?`<div class="empty">No questions match. Try another filter.</div>`:`<div class="empty">No questions in this set for this chapter. Try the IAL papers.</div>`);
+}
+// ------- practice
+let PR=null;
+function practice(){
+  if(PR&&PR.i<PR.list.length){const q=PR.list[PR.i];
+    return `<main><div class="wrap"><div class="row sp" style="margin-bottom:14px"><h2>Practice · ${PR.i+1} of ${PR.list.length}</h2><button class="ghost" id="prq">End session</button></div>
+    <p style="color:var(--mut);margin:0 0 14px">Chapter ${q.ch}: ${esc(title(q.ch))}. Have a go on paper, then check the mark scheme and pick your score.</p>
+    <div id="pc">${card(q,{label:"Ch "+q.ch,extra:`<button class="pri" id="nx" style="margin-left:auto">${PR.i+1<PR.list.length?"Next question →":"Finish"}</button>`})}</div></div></main>`}
+  if(PR&&PR.i>=PR.list.length){const got=PR.list.reduce((a,q)=>a+((S.q[q.id]||{}).s||0),0),tot=PR.list.reduce((a,q)=>a+q.marks,0);
+    return `<main><div class="wrap"><div class="panel"><h2>Session done</h2><p class="timer" style="margin:14px 0">${got} / ${tot} marks</p>
+    <table class="tbl"><tr><th>Question</th><th>Chapter</th><th>Score</th></tr>${PR.list.map(q=>{const r=S.q[q.id]||{};return `<tr><td>${esc(short(q.paper))} ${esc(q.unit)} Q${q.q}</td><td>${q.ch}</td><td>${r.s!=null?r.s:"–"} / ${q.marks}</td></tr>`}).join("")}</table>
+    <div class="row" style="margin-top:16px"><button class="pri" id="again">New session</button></div></div></div></main>`}
+  return `<main><div class="wrap"><h2>Practice session</h2><p style="color:var(--mut);max-width:62ch">Get a random mix of questions, one at a time. Questions you haven't tried come first.</p>
+    <div class="panel"><h3 style="margin-bottom:10px">Chapters</h3><div class="chips" id="pch">${Array.from({length:NCH},(_,i)=>i+1).map(n=>`<button data-c="${n}" class="on" aria-pressed="true" style="padding:0 12px">${n}. ${esc(title(n))}</button>`).join("")}</div>
+    <h3 style="margin:18px 0 10px">How many questions</h3><div class="chips" id="pn">${[3,5,8,12].map(k=>`<button data-k="${k}" class="${k===5?"on":""}">${k}</button>`).join("")}</div>
+    <h3 style="margin:18px 0 10px">Papers</h3>${setSeg()}
+    <h3 style="margin:18px 0 10px">Include</h3><select id="pinc"><option value="todo">Not tried yet first</option><option value="low">Only ones I scored under 70% or marked to revisit</option><option value="any">Anything</option></select>
+    <div style="margin-top:20px"><button class="pri" id="go">Start practice</button></div></div></div></main>`}
+function startPractice(){
+  const chs=[...document.querySelectorAll("#pch .on")].map(b=>+b.dataset.c),k=+($("#pn .on")||{dataset:{k:5}}).dataset.k,inc=$("#pinc").value;
+  let pool=uniq(allQs().filter(q=>chs.includes(q.ch)));
+  const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  if(inc==="low")pool=pool.filter(q=>{const r=S.q[q.id];return r&&(r.f||(r.s!=null&&r.s<0.7*q.marks))});
+  let list=shuf(pool);
+  if(inc==="todo")list=list.filter(q=>!(S.q[q.id]&&S.q[q.id].s!=null)).concat(list.filter(q=>S.q[q.id]&&S.q[q.id].s!=null));
+  if(!list.length){toast("No questions match. Pick more chapters or another option.");return}
+  PR={list:list.slice(0,k),i:0};render()}
+// ------- mocks
+let MK=null; // {key, start, end, phase:'sit'|'mark', sc:{}}
+try{MK=JSON.parse(sessionStorage.getItem("s3rev.mock")||"null")}catch(e){}
+const saveMK=()=>{try{sessionStorage.setItem("s3rev.mock",JSON.stringify(MK))}catch(e){}};
+function mocks(){
+  return `<section class="hero"><div class="wrap"><h1>Practice mock papers</h1><p>Three full S3 papers written for practice, in the style of the real exam: 7 questions, 75 marks, 1 hour 30 minutes. They are not Pearson papers. Sit one against the clock, then mark it yourself with the mark scheme.</p></div></section>
+  <main><div class="wrap"><div class="grid">${M.map(m=>{const h=S.mocks.filter(a=>a.key===m.key);const best=h.length?Math.max(...h.map(a=>a.total)):null;
+    return `<div class="mock"><div class="big">Paper ${m.key}</div><div>${m.total} marks · ${m.qs.length} questions · 1 h 30 min</div>
+    <div style="color:var(--mut);font-size:14px">${h.length?`Best ${best}/75 (${pct(best,75)}%) · ${h.length} attempt${h.length>1?"s":""}`:"Not attempted yet"}</div>
+    <div class="row"><button class="pri" data-start="${m.key}">${MK&&MK.key===m.key?"Continue":"Start timed paper"}</button><button class="ghost" data-view="${m.key}">Mark scheme only</button></div></div>`}).join("")}</div>
+  ${S.mocks.length?`<div class="panel" style="margin-top:22px"><h3 style="margin-bottom:10px">Your mock results</h3><div class="scroll"><table class="tbl"><tr><th>Paper</th><th>Date</th><th>Score</th><th>Time used</th></tr>${S.mocks.slice().reverse().map(a=>`<tr><td>${a.key}</td><td>${new Date(a.at).toLocaleDateString()}</td><td>${a.total}/75 (${pct(a.total,75)}%)</td><td>${a.mins!=null?a.mins+" min":"–"}</td></tr>`).join("")}</table></div></div>`:""}
+  </div></main>`}
+function mockView(){
+  const m=M.find(x=>x.key===MK.key),mark=MK.phase==="mark";
+  const tot=Object.values(MK.sc).reduce((a,b)=>a+b,0);
+  return `<div class="sticky-timer"><div class="wrap row sp"><div><b>Mock paper ${m.key}</b> · ${mark?"Marking":"In progress"}</div>
+    <div class="row">${mark?`<span class="timer">${tot} / 75</span><button class="pri" id="msave">Save result</button>`:`<span class="timer" id="clock">1:30:00</span><button class="pri" id="mfin">Finish and mark</button>`}<button class="ghost" id="mquit">Leave</button></div></div></div>
+  <main style="padding-top:8px"><div class="wrap">${mark?`<p style="color:var(--mut);margin-top:0">Compare your working with each mark scheme and pick the marks you earned. Then save your result.</p>`:`<p style="color:var(--mut);margin-top:0">Work on paper. You have 1 hour 30 minutes. A formula booklet and calculator are allowed.</p>`}
+  ${m.qs.map(q=>`<article class="q"><div class="qh"><span class="tag">Q${q.n}</span><span class="mk">${q.marks} marks</span></div><div class="paper">${img(q.qi,"Question "+q.n)}</div>
+   ${mark?`<div class="ms"><div class="lbl">Mark scheme</div><div class="paper">${img(q.mi,"Mark scheme for question "+q.n)}</div></div>
+   <div class="qf"><div class="chips" data-mq="${q.n}"><span>My score</span>${Array.from({length:q.marks+1},(_,i)=>`<button data-ms="${i}" class="${MK.sc[q.n]===i?"on":""}">${i}</button>`).join("")}</div></div>`:""}</article>`).join("")}
+  ${mark?"":`<div class="row"><button class="pri" id="mfin2">Finish and mark</button></div>`}</div></main>`}
+let clockT=null;
+function tick(){const el=$("#clock");if(!el||!MK){clearInterval(clockT);return}
+  const left=MK.end-Date.now(),a=Math.abs(left),h=Math.floor(a/3.6e6),mm=Math.floor(a%3.6e6/6e4),ss=Math.floor(a%6e4/1e3);
+  el.textContent=(left<0?"+":"")+h+":"+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");el.style.color=left<0?"var(--red2)":left<6e5?"var(--red2)":""}
+// ------- progress
+function progress(){
+  const rows=Array.from({length:NCH},(_,i)=>i+1).map(n=>({n,...stats(chQs(n))}));
+  const flagged=uniq(allQs()).filter(q=>(S.q[q.id]||{}).f);
+  const weak=rows.filter(r=>r.d>=2).sort((a,b)=>a.got/a.att-b.got/b.att).slice(0,3);
+  return `<main><div class="wrap"><h2>My progress</h2><div style="margin:14px 0 20px">${setSeg()}</div>
+  <div class="panel"><h3 style="margin-bottom:12px">By chapter</h3>${rows.map(r=>`<div style="margin-bottom:14px"><div class="row sp"><a href="#ch-${r.n}" style="font-weight:600">${r.n}. ${esc(title(r.n))}</a><span style="color:var(--mut);font-size:14px">${r.d}/${r.c} tried · ${r.att?pct(r.got,r.att)+"% of marks":"–"}</span></div>
+    <div class="bar"><i class="d" style="width:${pct(r.d,r.c)}%"></i></div></div>`).join("")}
+    <p style="color:var(--mut);font-size:14px;margin:0">The bar shows how many questions you have tried. The percentage is the marks you scored out of the marks for the questions you tried.</p></div>
+  ${weak.length?`<div class="panel"><h3 style="margin-bottom:8px">Focus next on</h3>${weak.map(r=>`<p style="margin:6px 0"><a href="#ch-${r.n}">${r.n}. ${esc(title(r.n))}</a>: ${pct(r.got,r.att)}% of marks so far</p>`).join("")}</div>`:""}
+  <div class="panel"><h3 style="margin-bottom:8px">Marked to revisit (${flagged.length})</h3>${flagged.length?`<div class="scroll"><table class="tbl"><tr><th>Question</th><th>Chapter</th><th>Score</th></tr>${flagged.map(q=>{const r=S.q[q.id];return `<tr><td>${esc(short(q.paper))} ${esc(q.unit)} Q${q.q}</td><td><a href="#ch-${q.ch}">${q.ch}</a></td><td>${r.s!=null?r.s+"/"+q.marks:"–"}</td></tr>`}).join("")}</table></div>`:`<p style="color:var(--mut);margin:0">Use “Revisit later” on any question to list it here.</p>`}</div>
+  <div class="panel"><h3 style="margin-bottom:8px">Move your progress to another device</h3><p style="color:var(--mut);margin-top:0;font-size:15px" id="syncnote">Progress is kept in this browser. To move it, copy your backup code here and paste it into the same box on the other device.</p>
+    <textarea id="bk" aria-label="Backup code">${esc(btoa(unescape(encodeURIComponent(JSON.stringify({q:S.q,mocks:S.mocks})))))}</textarea>
+    <div class="row" style="margin-top:10px"><button class="ghost" id="bkc">Copy code</button><button class="ghost" id="bkr">Restore from pasted code</button><button class="ghost" id="reset">Clear my progress</button></div></div>
+  </div></main>`}
+// ------- router
+function route(){const h=location.hash.slice(1);
+  if(/^ch-[1-8]$/.test(h))return["ch",+h.slice(3)];
+  if(h==="practice"||h==="mocks"||h==="progress")return[h];
+  if(h==="mock"&&MK)return["mock"];return["home"]}
+function render(){
+  const [r,n]=route(),v=$("#view");v.onclick=null;
+  document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.dataset.r===(r==="ch"?"home":r==="mock"?"mocks":r)));
+  if(r==="home")v.innerHTML=home();
+  if(r==="ch"){v.innerHTML=chapter(n);$("#flt").value=chFilter;drawChapter(n);
+    $("#flt").onchange=e=>{chFilter=e.target.value;drawChapter(n)};
+    $("#srch").oninput=e=>{chSearch=e.target.value;drawChapter(n)};
+    $("#rnd").onclick=()=>{const a=[...document.querySelectorAll("#qs article.q:not(.done)")];const pick=(a.length?a:[...document.querySelectorAll("#qs article.q")]);if(!pick.length)return;const el=pick[Math.floor(Math.random()*pick.length)];el.scrollIntoView({behavior:"smooth"});el.querySelector("button").focus({preventScroll:true})};
+    bindCards($("#qs"))}
+  if(r==="practice"){v.innerHTML=practice();
+    if($("#pc"))bindCards($("#pc"));
+    $("#nx")&&($("#nx").onclick=()=>{PR.i++;render();scrollTo(0,0)});
+    $("#prq")&&($("#prq").onclick=()=>{PR.list=PR.list.slice(0,PR.i+1);PR.i=PR.list.length;render()});
+    $("#again")&&($("#again").onclick=()=>{PR=null;render()});
+    $("#pch")&&($("#pch").onclick=e=>{const b=e.target.closest("button");if(b){b.classList.toggle("on");b.setAttribute("aria-pressed",b.classList.contains("on"))}});
+    $("#pn")&&($("#pn").onclick=e=>{const b=e.target.closest("button");if(b){$("#pn").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b))}});
+    $("#go")&&($("#go").onclick=startPractice)}
+  if(r==="progress"){v.innerHTML=progress();
+    if(docRef)$("#syncnote").textContent="Your progress is saved to your account and in this browser. You can also copy a backup code and paste it into the same box on another device.";
+    $("#bkc").onclick=()=>{navigator.clipboard.writeText($("#bk").value).then(()=>toast("Copied"),()=>{$("#bk").select();toast("Select the code and copy it")})};
+    $("#bkr").onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("#bk").value.trim()))));if(!o.q)throw 0;S.q=o.q;S.mocks=o.mocks||[];save();render();toast("Progress restored")}catch(e){toast("That code didn't work. Paste the whole code.")}};
+    $("#reset").onclick=e=>{if(e.target.dataset.sure){S.q={};S.mocks=[];save();render();toast("Progress cleared")}else{e.target.dataset.sure=1;e.target.textContent="Tap again to clear everything"}}}
+  if(r==="mocks"){v.innerHTML=mocks();
+    v.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const k=b.dataset.start;if(!(MK&&MK.key===k))MK={key:k,start:Date.now(),end:Date.now()+90*6e4,phase:"sit",sc:{}};saveMK();location.hash="mock"});
+    v.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{MK={key:b.dataset.view,start:null,end:null,phase:"mark",sc:{}};saveMK();location.hash="mock"})}
+  if(r==="mock"){v.innerHTML=mockView();clearInterval(clockT);if(MK.phase==="sit"){tick();clockT=setInterval(tick,1000)}
+    const fin=()=>{MK.phase="mark";MK.mins=Math.round((Date.now()-MK.start)/6e4);saveMK();render();scrollTo(0,0)};
+    $("#mfin")&&($("#mfin").onclick=fin);$("#mfin2")&&($("#mfin2").onclick=fin);
+    $("#mquit").onclick=()=>{if(MK.phase==="mark"&&!Object.keys(MK.sc).length){MK=null;saveMK()}location.hash="mocks"};
+    v.onclick=e=>{const b=e.target.closest("[data-ms]");if(!b)return;const q=+b.closest("[data-mq]").dataset.mq;MK.sc[q]=+b.dataset.ms;saveMK();
+      b.parentNode.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));$(".sticky-timer .timer").textContent=Object.values(MK.sc).reduce((a,c)=>a+c,0)+" / 75"};
+    $("#msave")&&($("#msave").onclick=()=>{const m=M.find(x=>x.key===MK.key);if(Object.keys(MK.sc).length<m.qs.length){const b=$("#msave");if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Some questions unmarked. Save anyway?";return}}
+      S.mocks.push({key:MK.key,at:Date.now(),total:Object.values(MK.sc).reduce((a,c)=>a+c,0),mins:MK.mins??null,sc:MK.sc});save();MK=null;saveMK();toast("Result saved");location.hash="mocks"})}
+  v.querySelectorAll("[data-set]").forEach(b=>b.onclick=()=>{S.set=b.dataset.set;save();const y=scrollY;render();scrollTo(0,y)});
+}
+addEventListener("hashchange",()=>{render();if(!location.hash.startsWith("#q"))scrollTo(0,0)});
+// ------- load
+Promise.all(["packs.json","mocks.json","chunks.json"].map(u=>fetch(u).then(r=>r.json()))).then(([p,m,c])=>{P=p;M=m;CH=c;render();connect()})
+  .catch(()=>{$("#view").innerHTML=`<div class="wrap" style="padding:40px 20px">The questions could not be loaded. Reload the page to try again.</div>`});
+// ------- optional account sync
+async function connect(){
+  try{
+    if(!window.claude||!claude.use)return;
+    const [d,u]=await Promise.all([claude.use("db"),claude.use("user")]);if(!d||!u)return;
+    const id=await u.id();if(!id)return;
+    const ref=d.doc("data/users/"+id+"/progress");
+    const snap=await ref.get();
+    if(snap.exists){const o=JSON.parse(snap.data().json||"{}");
+      // merge: keep the newer entry for each question
+      for(const [k,v] of Object.entries(o.q||{})){const mine=S.q[k];if(!mine||(v.t||0)>(mine.t||0))S.q[k]=v}
+      const seen=new Set(S.mocks.map(a=>a.at));for(const a of o.mocks||[])if(!seen.has(a.at))S.mocks.push(a);
+      S.mocks.sort((a,b)=>a.at-b.at)}
+    docRef=ref;await ref.set({json:JSON.stringify(S),at:Date.now()});
+    try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+    $("#saveinfo").textContent="Your progress is saved to your account.";
+    const [r]=route();if(r!=="mock")render();
+  }catch(e){docRef=null}
+}
+}
+</script>
+</body>
+</html>
