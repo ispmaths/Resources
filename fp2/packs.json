@@ -1,0 +1,5669 @@
+{
+"sets": [
+{
+"key": "old",
+"label": "Old FP2 (6668) papers (2009\u20132018)",
+"chapters": [
+{
+"n": 1,
+"title": "Inequalities",
+"sections": [
+[
+"1.1",
+"Algebraic methods"
+],
+[
+"1.2",
+"Using graphs to solve inequalities"
+],
+[
+"1.3",
+"Modulus inequalities"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|7",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-7q.webp",
+844,
+229
+]
+],
+"mi": [
+[
+"2009JuneFP2-7m.webp",
+979,
+1151
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|3",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-3q.webp",
+842,
+236
+]
+],
+"mi": [
+[
+"2010JuneFP2-3m.webp",
+979,
+388
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|1",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-1q.webp",
+844,
+114
+]
+],
+"mi": [
+[
+"2011JuneFP2-1m.webp",
+979,
+330
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|1",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-1q.webp",
+844,
+104
+]
+],
+"mi": [
+[
+"2012JuneFP2-1m.webp",
+979,
+766
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|6",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-6q.webp",
+844,
+343
+]
+],
+"mi": [
+[
+"2013JuneFP2-6m.webp",
+979,
+2097
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|2",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-2q.webp",
+844,
+140
+]
+],
+"mi": [
+[
+"2013JuneRFP2-2m.webp",
+979,
+2166
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|2",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-2q.webp",
+845,
+104
+]
+],
+"mi": [
+[
+"2014JuneFP2-2m.webp",
+1009,
+784
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|2",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-2q.webp",
+845,
+125
+]
+],
+"mi": [
+[
+"2014JuneRFP2-2m.webp",
+980,
+942
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|1",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-1q.webp",
+844,
+265
+]
+],
+"mi": [
+[
+"2015JuneFP2-1m.webp",
+980,
+917
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|2",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-2q.webp",
+835,
+120
+]
+],
+"mi": [
+[
+"2017JuneFP2-2m.webp",
+980,
+2188
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|4",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-4q.webp",
+835,
+105
+]
+],
+"mi": [
+[
+"2018JuneFP2-4m.webp",
+980,
+1458
+]
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Series",
+"sections": [
+[
+"2.1",
+"The method of differences"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|1",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-1q.webp",
+844,
+177
+]
+],
+"mi": [
+[
+"2009JuneFP2-1m.webp",
+979,
+940
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|1",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-1q.webp",
+842,
+298
+]
+],
+"mi": [
+[
+"2010JuneFP2-1m.webp",
+979,
+434
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|4",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-4q.webp",
+844,
+386
+]
+],
+"mi": [
+[
+"2011JuneFP2-4m.webp",
+979,
+797
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|6",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-6q.webp",
+844,
+376
+]
+],
+"mi": [
+[
+"2012JuneFP2-6m.webp",
+979,
+1078
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|1",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-1q.webp",
+844,
+267
+]
+],
+"mi": [
+[
+"2013JuneFP2-1m.webp",
+979,
+922
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|3",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-3q.webp",
+844,
+335
+]
+],
+"mi": [
+[
+"2013JuneRFP2-3m.webp",
+979,
+2551
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|1",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-1q.webp",
+845,
+218
+]
+],
+"mi": [
+[
+"2014JuneFP2-1m.webp",
+1009,
+1015
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|1",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-1q.webp",
+845,
+212
+]
+],
+"mi": [
+[
+"2014JuneRFP2-1m.webp",
+980,
+848
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|4",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-4q.webp",
+844,
+307
+]
+],
+"mi": [
+[
+"2015JuneFP2-4m.webp",
+980,
+1125
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|1",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-1q.webp",
+835,
+453
+]
+],
+"mi": [
+[
+"2017JuneFP2-1m.webp",
+980,
+1545
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|1",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-1q.webp",
+835,
+349
+]
+],
+"mi": [
+[
+"2018JuneFP2-1m.webp",
+980,
+656
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Complex numbers",
+"sections": [
+[
+"3.1",
+"Exponential form of complex numbers"
+],
+[
+"3.2",
+"Multiplying and dividing complex numbers"
+],
+[
+"3.3",
+"De Moivre's theorem"
+],
+[
+"3.4",
+"Trigonometric identities"
+],
+[
+"3.5",
+"nth roots of a complex number"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|2",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-2q.webp",
+844,
+152
+]
+],
+"mi": [
+[
+"2009JuneFP2-2m.webp",
+979,
+986
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|4",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-4q.webp",
+842,
+330
+]
+],
+"mi": [
+[
+"2010JuneFP2-4m.webp",
+979,
+422
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|7",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-7q.webp",
+844,
+309
+]
+],
+"mi": [
+[
+"2011JuneFP2-7m.webp",
+979,
+734
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|3",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-3q.webp",
+844,
+233
+]
+],
+"mi": [
+[
+"2012JuneFP2-3m.webp",
+979,
+652
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|2",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-2q.webp",
+844,
+482
+]
+],
+"mi": [
+[
+"2013JuneFP2-2m.webp",
+979,
+1463
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|4",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-4q.webp",
+844,
+265
+]
+],
+"mi": [
+[
+"2013JuneFP2-4m.webp",
+979,
+1807
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|6",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-6q.webp",
+844,
+516
+]
+],
+"mi": [
+[
+"2013JuneRFP2-6m.webp",
+979,
+1937
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|4",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-4q.webp",
+845,
+291
+]
+],
+"mi": [
+[
+"2014JuneFP2-4m.webp",
+1009,
+781
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|7",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-7q.webp",
+845,
+464
+]
+],
+"mi": [
+[
+"2014JuneRFP2-7m.webp",
+980,
+1672
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|2",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-2q.webp",
+844,
+342
+]
+],
+"mi": [
+[
+"2015JuneFP2-2m.webp",
+980,
+1149
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|3",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-3q.webp",
+835,
+154
+]
+],
+"mi": [
+[
+"2017JuneFP2-3m.webp",
+980,
+546
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|3",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-3q.webp",
+835,
+407
+]
+],
+"mi": [
+[
+"2018JuneFP2-3m.webp",
+980,
+1638
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Further Argand diagrams",
+"sections": [
+[
+"4.1",
+"Loci in an Argand diagram"
+],
+[
+"4.2",
+"Further loci in an Argand diagram"
+],
+[
+"4.3",
+"Regions in an Argand diagram"
+],
+[
+"4.4",
+"Further regions in an Argand diagram"
+],
+[
+"4.5",
+"Transformations of the complex plane"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|6",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-6q.webp",
+844,
+348
+]
+],
+"mi": [
+[
+"2009JuneFP2-6m.webp",
+979,
+1140
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|6",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-6q.webp",
+842,
+339
+]
+],
+"mi": [
+[
+"2010JuneFP2-6m.webp",
+979,
+650
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|5",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-5q.webp",
+844,
+497
+]
+],
+"mi": [
+[
+"2011JuneFP2-5m.webp",
+979,
+977
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|8",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-8q.webp",
+844,
+424
+]
+],
+"mi": [
+[
+"2012JuneFP2-8m.webp",
+979,
+1264
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|1",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-1q.webp",
+844,
+225
+]
+],
+"mi": [
+[
+"2013JuneRFP2-1m.webp",
+979,
+1798
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|6",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-6q.webp",
+845,
+546
+]
+],
+"mi": [
+[
+"2014JuneFP2-6m.webp",
+1009,
+1721
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|6",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-6q.webp",
+845,
+504
+]
+],
+"mi": [
+[
+"2014JuneRFP2-6m.webp",
+980,
+4714
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|5",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-5q.webp",
+844,
+411
+]
+],
+"mi": [
+[
+"2015JuneFP2-5m.webp",
+980,
+2175
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|8",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-8q.webp",
+835,
+365
+]
+],
+"mi": [
+[
+"2017JuneFP2-8m.webp",
+980,
+2122
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|2",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-2q.webp",
+835,
+227
+]
+],
+"mi": [
+[
+"2018JuneFP2-2m.webp",
+980,
+2218
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "First-order differential equations",
+"sections": [
+[
+"5.1",
+"Solving first-order differential equations with separable variables"
+],
+[
+"5.2",
+"First-order linear differential equations dy/dx + Py = Q"
+],
+[
+"5.3",
+"Reducible first-order differential equations"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|3",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-3q.webp",
+844,
+177
+]
+],
+"mi": [
+[
+"2009JuneFP2-3m.webp",
+979,
+961
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|7",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-7q.webp",
+842,
+391
+]
+],
+"mi": [
+[
+"2010JuneFP2-7m.webp",
+979,
+555
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|3",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-3q.webp",
+844,
+170
+]
+],
+"mi": [
+[
+"2011JuneFP2-3m.webp",
+979,
+530
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|7",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-7q.webp",
+844,
+423
+]
+],
+"mi": [
+[
+"2012JuneFP2-7m.webp",
+979,
+1089
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|5",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-5q.webp",
+844,
+382
+]
+],
+"mi": [
+[
+"2013JuneFP2-5m.webp",
+979,
+2339
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|5",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-5q.webp",
+844,
+306
+]
+],
+"mi": [
+[
+"2013JuneRFP2-5m.webp",
+979,
+2637
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|7",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-7q.webp",
+845,
+332
+]
+],
+"mi": [
+[
+"2014JuneFP2-7m.webp",
+1009,
+1232
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|3",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-3q.webp",
+845,
+244
+]
+],
+"mi": [
+[
+"2014JuneRFP2-3m.webp",
+980,
+1175
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|3",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-3q.webp",
+844,
+121
+]
+],
+"mi": [
+[
+"2015JuneFP2-3m.webp",
+980,
+960
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|7",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-7q.webp",
+835,
+279
+]
+],
+"mi": [
+[
+"2017JuneFP2-7m.webp",
+980,
+1175
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|8",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-8q.webp",
+835,
+440
+]
+],
+"mi": [
+[
+"2018JuneFP2-8m.webp",
+980,
+2638
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Second-order differential equations",
+"sections": [
+[
+"6.1",
+"Second-order homogeneous differential equations"
+],
+[
+"6.2",
+"Second-order non-homogeneous differential equations"
+],
+[
+"6.3",
+"Using boundary conditions"
+],
+[
+"6.4",
+"Reducible second-order differential equations"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|8",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-8q.webp",
+844,
+373
+]
+],
+"mi": [
+[
+"2009JuneFP2-8m.webp",
+979,
+1895
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|8",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-8q.webp",
+842,
+507
+]
+],
+"mi": [
+[
+"2010JuneFP2-8m.webp",
+979,
+883
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|8",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-8q.webp",
+844,
+515
+]
+],
+"mi": [
+[
+"2011JuneFP2-8m.webp",
+979,
+1054
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|4",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-4q.webp",
+844,
+104
+]
+],
+"mi": [
+[
+"2012JuneFP2-4m.webp",
+979,
+757
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|7",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-7q.webp",
+844,
+384
+]
+],
+"mi": [
+[
+"2013JuneFP2-7m.webp",
+979,
+3302
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|7",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-7q.webp",
+844,
+372
+]
+],
+"mi": [
+[
+"2013JuneRFP2-7m.webp",
+979,
+2246
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|5",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-5q.webp",
+845,
+203
+]
+],
+"mi": [
+[
+"2014JuneFP2-5m.webp",
+1009,
+1052
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|8",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-8q.webp",
+845,
+396
+]
+],
+"mi": [
+[
+"2014JuneRFP2-8m.webp",
+980,
+2307
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|8",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-8q.webp",
+844,
+457
+]
+],
+"mi": [
+[
+"2015JuneFP2-8m.webp",
+980,
+3084
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|5",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-5q.webp",
+835,
+238
+]
+],
+"mi": [
+[
+"2017JuneFP2-5m.webp",
+980,
+1292
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|6",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-6q.webp",
+835,
+190
+]
+],
+"mi": [
+[
+"2018JuneFP2-6m.webp",
+980,
+1142
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Maclaurin and Taylor series",
+"sections": [
+[
+"7.1",
+"Higher derivatives"
+],
+[
+"7.2",
+"Maclaurin series"
+],
+[
+"7.3",
+"Series expansions of compound functions"
+],
+[
+"7.4",
+"Taylor series"
+],
+[
+"7.5",
+"Series solutions of differential equations"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|5",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-5q.webp",
+844,
+275
+]
+],
+"mi": [
+[
+"2009JuneFP2-5m.webp",
+979,
+1167
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|2",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-2q.webp",
+842,
+271
+]
+],
+"mi": [
+[
+"2010JuneFP2-2m.webp",
+979,
+196
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|2",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-2q.webp",
+844,
+495
+]
+],
+"mi": [
+[
+"2011JuneFP2-2m.webp",
+979,
+623
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|5",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-5q.webp",
+844,
+316
+]
+],
+"mi": [
+[
+"2012JuneFP2-5m.webp",
+979,
+902
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|3",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-3q.webp",
+844,
+182
+]
+],
+"mi": [
+[
+"2013JuneFP2-3m.webp",
+979,
+1947
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|4",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-4q.webp",
+844,
+353
+]
+],
+"mi": [
+[
+"2013JuneRFP2-4m.webp",
+979,
+2839
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|3",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-3q.webp",
+845,
+138
+]
+],
+"mi": [
+[
+"2014JuneFP2-3m.webp",
+1009,
+1092
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|5",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-5q.webp",
+845,
+306
+]
+],
+"mi": [
+[
+"2014JuneRFP2-5m.webp",
+980,
+1618
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|7",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-7q.webp",
+844,
+434
+]
+],
+"mi": [
+[
+"2015JuneFP2-7m.webp",
+980,
+1439
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|4",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-4q.webp",
+835,
+429
+]
+],
+"mi": [
+[
+"2017JuneFP2-4m.webp",
+980,
+1988
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|5",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-5q.webp",
+835,
+287
+]
+],
+"mi": [
+[
+"2018JuneFP2-5m.webp",
+980,
+2293
+]
+]
+}
+]
+},
+{
+"n": 8,
+"title": "Polar coordinates",
+"sections": [
+[
+"8.1",
+"Polar coordinates and equations"
+],
+[
+"8.2",
+"Sketching curves"
+],
+[
+"8.3",
+"Area enclosed by a polar curve"
+],
+[
+"8.4",
+"Tangents to polar curves"
+]
+],
+"qs": [
+{
+"id": "June 2009|FP2 (6668)|4",
+"paper": "June 2009",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2009JuneFP2-4q.webp",
+844,
+528
+]
+],
+"mi": [
+[
+"2009JuneFP2-4m.webp",
+979,
+1072
+]
+]
+},
+{
+"id": "June 2010|FP2 (6668)|5",
+"paper": "June 2010",
+"unit": "FP2 (6668)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2010JuneFP2-5q.webp",
+842,
+730
+]
+],
+"mi": [
+[
+"2010JuneFP2-5m.webp",
+979,
+589
+]
+]
+},
+{
+"id": "June 2011|FP2 (6668)|6",
+"paper": "June 2011",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2011JuneFP2-6q.webp",
+844,
+765
+]
+],
+"mi": [
+[
+"2011JuneFP2-6m.webp",
+979,
+656
+]
+]
+},
+{
+"id": "June 2012|FP2 (6668)|2",
+"paper": "June 2012",
+"unit": "FP2 (6668)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2012JuneFP2-2q.webp",
+844,
+202
+]
+],
+"mi": [
+[
+"2012JuneFP2-2m.webp",
+979,
+518
+]
+]
+},
+{
+"id": "June 2013|FP2 (6668)|8",
+"paper": "June 2013",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2013JuneFP2-8q.webp",
+844,
+797
+]
+],
+"mi": [
+[
+"2013JuneFP2-8m.webp",
+979,
+2902
+]
+]
+},
+{
+"id": "June 2013 (R)|FP2 (6668)|8",
+"paper": "June 2013 (R)",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2013JuneRFP2-8q.webp",
+844,
+614
+]
+],
+"mi": [
+[
+"2013JuneRFP2-8m.webp",
+979,
+8554
+],
+[
+"2013JuneRFP2-8m-2.webp",
+979,
+695
+]
+]
+},
+{
+"id": "June 2014|FP2 (6668)|8",
+"paper": "June 2014",
+"unit": "FP2 (6668)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneFP2-8q.webp",
+845,
+972
+]
+],
+"mi": [
+[
+"2014JuneFP2-8m.webp",
+1009,
+915
+]
+]
+},
+{
+"id": "June 2014 (R)|FP2 (6668)|4",
+"paper": "June 2014 (R)",
+"unit": "FP2 (6668)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2014JuneRFP2-4q.webp",
+845,
+530
+]
+],
+"mi": [
+[
+"2014JuneRFP2-4m.webp",
+980,
+1142
+]
+]
+},
+{
+"id": "June 2015|FP2 (6668)|6",
+"paper": "June 2015",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2015JuneFP2-6q.webp",
+844,
+713
+]
+],
+"mi": [
+[
+"2015JuneFP2-6m.webp",
+980,
+1143
+]
+]
+},
+{
+"id": "June 2017|FP2 (6668)|6",
+"paper": "June 2017",
+"unit": "FP2 (6668)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneFP2-6q.webp",
+835,
+526
+]
+],
+"mi": [
+[
+"2017JuneFP2-6m.webp",
+980,
+1057
+]
+]
+},
+{
+"id": "June 2018|FP2 (6668)|7",
+"paper": "June 2018",
+"unit": "FP2 (6668)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2018JuneFP2-7q.webp",
+835,
+596
+]
+],
+"mi": [
+[
+"2018JuneFP2-7m.webp",
+980,
+2774
+]
+]
+}
+]
+}
+]
+},
+{
+"key": "new",
+"label": "IAL F2 papers (2014\u20132025)",
+"chapters": [
+{
+"n": 1,
+"title": "Inequalities",
+"sections": [
+[
+"1.1",
+"Algebraic methods"
+],
+[
+"1.2",
+"Using graphs to solve inequalities"
+],
+[
+"1.3",
+"Modulus inequalities"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|3",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-3q.webp",
+805,
+231
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-3m.webp",
+980,
+414
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|2",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-2q.webp",
+835,
+139
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-2m.webp",
+1009,
+934
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|1",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-1q.webp",
+835,
+123
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-1m.webp",
+980,
+1111
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|2",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-2q.webp",
+835,
+124
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-2m.webp",
+1009,
+1479
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|2",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-2q.webp",
+835,
+124
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-2m.webp",
+980,
+2256
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|1",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-1q.webp",
+835,
+129
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-1m.webp",
+980,
+1733
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|3",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-3q.webp",
+835,
+138
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-3m.webp",
+980,
+1117
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|3",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-3q.webp",
+835,
+139
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-3m.webp",
+980,
+844
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|5",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-5q.webp",
+835,
+148
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-5m.webp",
+980,
+1746
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|2",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-2q.webp",
+835,
+185
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-2m.webp",
+980,
+1058
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|3",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-3q.webp",
+835,
+887
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-3m.webp",
+980,
+1653
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|2",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-2q.webp",
+905,
+297
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-2m.webp",
+980,
+848
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|5",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-5q.webp",
+905,
+229
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-5m.webp",
+980,
+1869
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|3",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-3q.webp",
+905,
+545
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-3m.webp",
+980,
+1133
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|1",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-1q.webp",
+905,
+147
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-1m.webp",
+980,
+1135
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|5",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-5q.webp",
+905,
+238
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-5m.webp",
+980,
+1030
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|2",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-2q.webp",
+905,
+506
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-2m.webp",
+980,
+2263
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|8",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-8q.webp",
+905,
+955
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-8m.webp",
+980,
+1987
+]
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Series",
+"sections": [
+[
+"2.1",
+"The method of differences"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|1",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-1q.webp",
+805,
+291
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-1m.webp",
+980,
+456
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|1",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-1q.webp",
+835,
+352
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-1m.webp",
+1009,
+887
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|2",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-2q.webp",
+835,
+281
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-2m.webp",
+980,
+539
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|1",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-1q.webp",
+835,
+370
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-1m.webp",
+1009,
+747
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|3",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-3q.webp",
+835,
+279
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-3m.webp",
+980,
+1145
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|5",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-5q.webp",
+835,
+291
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-5m.webp",
+980,
+1846
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|2",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-2q.webp",
+835,
+630
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-2m.webp",
+980,
+1157
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|2",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-2q.webp",
+835,
+364
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-2m.webp",
+980,
+950
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|1",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-1q.webp",
+835,
+444
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-1m.webp",
+980,
+1270
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|9",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "9",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-9q.webp",
+835,
+316
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-9m.webp",
+980,
+1050
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|6",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-6q.webp",
+835,
+802
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-6m.webp",
+980,
+2039
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|1",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-1q.webp",
+905,
+421
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-1m.webp",
+980,
+35
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|2",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-2q.webp",
+905,
+402
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-2m.webp",
+980,
+1303
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|1",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-1q.webp",
+905,
+683
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-1m.webp",
+980,
+1163
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|3",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-3q.webp",
+905,
+584
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-3m.webp",
+980,
+1438
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|3",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-3q.webp",
+905,
+575
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-3m.webp",
+980,
+1295
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|4",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-4q.webp",
+905,
+285
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-4m.webp",
+980,
+2804
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|5",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-5q.webp",
+905,
+573
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-5m.webp",
+980,
+1846
+]
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Complex numbers",
+"sections": [
+[
+"3.1",
+"Exponential form of complex numbers"
+],
+[
+"3.2",
+"Multiplying and dividing complex numbers"
+],
+[
+"3.3",
+"De Moivre's theorem"
+],
+[
+"3.4",
+"Trigonometric identities"
+],
+[
+"3.5",
+"nth roots of a complex number"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|4",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-4q.webp",
+805,
+320
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-4m.webp",
+980,
+442
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|3",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-3q.webp",
+835,
+177
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-3m.webp",
+1009,
+416
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|8",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-8q.webp",
+835,
+646
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-8m.webp",
+980,
+1279
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|8",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-8q.webp",
+835,
+335
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-8m.webp",
+1009,
+1664
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|1",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-1q.webp",
+835,
+153
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-1m.webp",
+980,
+942
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|8",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-8q.webp",
+835,
+626
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-8m.webp",
+980,
+2519
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|7",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-7q.webp",
+835,
+262
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-7m.webp",
+980,
+2230
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|4",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-4q.webp",
+835,
+285
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-4m.webp",
+980,
+1155
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|8",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 16,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-8q.webp",
+835,
+720
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-8m.webp",
+980,
+2202
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|7",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-7q.webp",
+835,
+293
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-7m.webp",
+980,
+1638
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|1",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-1q.webp",
+835,
+156
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-1m.webp",
+980,
+363
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|1",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-1q.webp",
+835,
+435
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-1m.webp",
+980,
+1041
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|8",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-8q.webp",
+905,
+500
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-8m.webp",
+980,
+1846
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|7",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-7q.webp",
+905,
+437
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-7m.webp",
+980,
+1872
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|2",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "Only some parts of this question use Chapter 3 content. The other parts need Chapter 4 (Further Argand diagrams), so you can leave them until then. This question is also in the Chapter 4 pack.",
+"qi": [
+[
+"2023JuneIALFP2-2q.webp",
+905,
+573
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-2m.webp",
+980,
+2341
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|2",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-2q.webp",
+905,
+412
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-2m.webp",
+980,
+1963
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|9",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "9",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-9q.webp",
+905,
+363
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-9m.webp",
+980,
+1986
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|7",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-7q.webp",
+905,
+557
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-7m.webp",
+980,
+1813
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|1",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-1q.webp",
+905,
+223
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-1m.webp",
+980,
+1305
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|9",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "9",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-9q.webp",
+905,
+320
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-9m.webp",
+980,
+1373
+]
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Further Argand diagrams",
+"sections": [
+[
+"4.1",
+"Loci in an Argand diagram"
+],
+[
+"4.2",
+"Further loci in an Argand diagram"
+],
+[
+"4.3",
+"Regions in an Argand diagram"
+],
+[
+"4.4",
+"Further regions in an Argand diagram"
+],
+[
+"4.5",
+"Transformations of the complex plane"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|6",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-6q.webp",
+805,
+330
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-6m.webp",
+980,
+657
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|4",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-4q.webp",
+835,
+251
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-4m.webp",
+1009,
+564
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|7",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-7q.webp",
+835,
+251
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-7m.webp",
+1009,
+631
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|4",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-4q.webp",
+835,
+350
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-4m.webp",
+980,
+1075
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|5",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-5q.webp",
+835,
+237
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-5m.webp",
+1009,
+992
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|9",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "9",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-9q.webp",
+835,
+261
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-9m.webp",
+1009,
+1074
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|4",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-4q.webp",
+835,
+373
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-4m.webp",
+980,
+4332
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|5",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-5q.webp",
+835,
+356
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-5m.webp",
+980,
+997
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|1",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 3,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-1q.webp",
+835,
+255
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-1m.webp",
+980,
+512
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|2",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-2q.webp",
+835,
+306
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-2m.webp",
+980,
+1157
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|3",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-3q.webp",
+835,
+277
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-3m.webp",
+980,
+1166
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|6",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-6q.webp",
+835,
+433
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-6m.webp",
+980,
+657
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|7",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-7q.webp",
+835,
+375
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-7m.webp",
+980,
+2499
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|3",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-3q.webp",
+905,
+315
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-3m.webp",
+980,
+5423
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|6",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-6q.webp",
+905,
+559
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-6m.webp",
+980,
+3594
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|2",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-2q.webp",
+905,
+573
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-2m.webp",
+980,
+2341
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|5",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-5q.webp",
+905,
+507
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-5m.webp",
+980,
+2208
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|7",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-7q.webp",
+905,
+556
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-7m.webp",
+980,
+3706
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|1",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 4,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-1q.webp",
+905,
+391
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-1m.webp",
+980,
+1257
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|6",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-6q.webp",
+905,
+273
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-6m.webp",
+980,
+2595
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|8",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-8q.webp",
+905,
+648
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-8m.webp",
+980,
+4001
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|3",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-3q.webp",
+905,
+377
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-3m.webp",
+980,
+2251
+]
+]
+}
+]
+},
+{
+"n": 5,
+"title": "First-order differential equations",
+"sections": [
+[
+"5.1",
+"Solving first-order differential equations with separable variables"
+],
+[
+"5.2",
+"First-order linear differential equations dy/dx + Py = Q"
+],
+[
+"5.3",
+"Reducible first-order differential equations"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|7",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-7q.webp",
+805,
+380
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-7m.webp",
+980,
+586
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|6",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-6q.webp",
+835,
+188
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-6m.webp",
+1009,
+637
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|3",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-3q.webp",
+835,
+397
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-3m.webp",
+980,
+1284
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|3",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-3q.webp",
+835,
+188
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-3m.webp",
+1009,
+982
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|6",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-6q.webp",
+835,
+173
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-6m.webp",
+980,
+871
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|2",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-2q.webp",
+835,
+252
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-2m.webp",
+980,
+1186
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|6",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-6q.webp",
+835,
+185
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-6m.webp",
+980,
+831
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|4",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-4q.webp",
+835,
+456
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-4m.webp",
+980,
+1766
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|8",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-8q.webp",
+835,
+353
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-8m.webp",
+980,
+1751
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|4",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-4q.webp",
+835,
+235
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-4m.webp",
+980,
+677
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|8",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-8q.webp",
+835,
+595
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-8m.webp",
+980,
+2499
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|4",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-4q.webp",
+905,
+248
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-4m.webp",
+980,
+968
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|3",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-3q.webp",
+905,
+486
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-3m.webp",
+980,
+1322
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|7",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-7q.webp",
+905,
+330
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-7m.webp",
+980,
+1767
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|8",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-8q.webp",
+905,
+567
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-8m.webp",
+980,
+3559
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|4",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-4q.webp",
+905,
+318
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-4m.webp",
+980,
+1885
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|1",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-1q.webp",
+905,
+413
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-1m.webp",
+980,
+1724
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|6",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-6q.webp",
+905,
+526
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-6m.webp",
+980,
+1224
+]
+]
+}
+]
+},
+{
+"n": 6,
+"title": "Second-order differential equations",
+"sections": [
+[
+"6.1",
+"Second-order homogeneous differential equations"
+],
+[
+"6.2",
+"Second-order non-homogeneous differential equations"
+],
+[
+"6.3",
+"Using boundary conditions"
+],
+[
+"6.4",
+"Reducible second-order differential equations"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|8",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-8q.webp",
+805,
+492
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-8m.webp",
+980,
+857
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|8",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-8q.webp",
+835,
+354
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-8m.webp",
+1009,
+823
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|6",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-6q.webp",
+835,
+241
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-6m.webp",
+980,
+1004
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|6",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-6q.webp",
+835,
+232
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-6m.webp",
+1009,
+813
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|4",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-4q.webp",
+835,
+479
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-4m.webp",
+980,
+1137
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|6",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-6q.webp",
+835,
+411
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-6m.webp",
+980,
+1764
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|8",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-8q.webp",
+835,
+433
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-8m.webp",
+980,
+3244
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|6",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-6q.webp",
+835,
+243
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-6m.webp",
+980,
+1896
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|6",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-6q.webp",
+835,
+261
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-6m.webp",
+980,
+1145
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|7",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-7q.webp",
+835,
+377
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-7m.webp",
+980,
+924
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|2",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 6,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-2q.webp",
+835,
+143
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-2m.webp",
+980,
+757
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|7",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-7q.webp",
+905,
+316
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-7m.webp",
+980,
+1492
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|9",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "9",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-9q.webp",
+905,
+652
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-9m.webp",
+980,
+2230
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|4",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-4q.webp",
+905,
+355
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-4m.webp",
+980,
+1253
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|6",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 14,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-6q.webp",
+905,
+533
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-6m.webp",
+980,
+2526
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|8",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-8q.webp",
+905,
+572
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-8m.webp",
+980,
+1792
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|6",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-6q.webp",
+905,
+276
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-6m.webp",
+980,
+1670
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|4",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-4q.webp",
+905,
+399
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-4m.webp",
+980,
+1501
+]
+]
+}
+]
+},
+{
+"n": 7,
+"title": "Maclaurin and Taylor series",
+"sections": [
+[
+"7.1",
+"Higher derivatives"
+],
+[
+"7.2",
+"Maclaurin series"
+],
+[
+"7.3",
+"Series expansions of compound functions"
+],
+[
+"7.4",
+"Taylor series"
+],
+[
+"7.5",
+"Series solutions of differential equations"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|2",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-2q.webp",
+805,
+264
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-2m.webp",
+980,
+207
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|5",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 12,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-5q.webp",
+835,
+513
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-5m.webp",
+1009,
+786
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|5",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-5q.webp",
+835,
+447
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-5m.webp",
+980,
+1160
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|4",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-4q.webp",
+835,
+291
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-4m.webp",
+1009,
+757
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|5",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-5q.webp",
+835,
+252
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-5m.webp",
+980,
+1107
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|3",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-3q.webp",
+835,
+511
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-3m.webp",
+980,
+1083
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|1",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-1q.webp",
+835,
+434
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-1m.webp",
+980,
+1006
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|5",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-5q.webp",
+835,
+474
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-5m.webp",
+980,
+3009
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|4",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-4q.webp",
+835,
+439
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-4m.webp",
+980,
+871
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|5",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-5q.webp",
+835,
+399
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-5m.webp",
+980,
+772
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|5",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-5q.webp",
+835,
+347
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-5m.webp",
+980,
+2207
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|5",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-5q.webp",
+905,
+360
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-5m.webp",
+980,
+1401
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|1",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "1",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-1q.webp",
+905,
+494
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-1m.webp",
+980,
+1270
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|4",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-4q.webp",
+905,
+412
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-4m.webp",
+980,
+1301
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|6",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-6q.webp",
+905,
+539
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-6m.webp",
+980,
+2022
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|4",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-4q.webp",
+905,
+581
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-4m.webp",
+980,
+1805
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|2",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-2q.webp",
+905,
+466
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-2m.webp",
+980,
+1317
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|7",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 7,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-7q.webp",
+905,
+326
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-7m.webp",
+980,
+1228
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|3",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-3q.webp",
+905,
+385
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-3m.webp",
+980,
+1494
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|2",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "2",
+"marks": 5,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-2q.webp",
+905,
+189
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-2m.webp",
+980,
+834
+]
+]
+}
+]
+},
+{
+"n": 8,
+"title": "Polar coordinates",
+"sections": [
+[
+"8.1",
+"Polar coordinates and equations"
+],
+[
+"8.2",
+"Sketching curves"
+],
+[
+"8.3",
+"Area enclosed by a polar curve"
+],
+[
+"8.4",
+"Tangents to polar curves"
+]
+],
+"qs": [
+{
+"id": "Specimen paper|F2 (IAL)|5",
+"paper": "Specimen paper",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"SpecimenIALFP2-5q.webp",
+805,
+594
+]
+],
+"mi": [
+[
+"SpecimenIALFP2-5m.webp",
+980,
+600
+]
+]
+},
+{
+"id": "June 2014|F2 (IAL)|9",
+"paper": "June 2014",
+"unit": "F2 (IAL)",
+"q": "9",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2014JuneIALFP2-9q.webp",
+835,
+765
+]
+],
+"mi": [
+[
+"2014JuneIALFP2-9m.webp",
+1009,
+1018
+]
+]
+},
+{
+"id": "June 2015|F2 (IAL)|7",
+"paper": "June 2015",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2015JuneIALFP2-7q.webp",
+835,
+646
+]
+],
+"mi": [
+[
+"2015JuneIALFP2-7m.webp",
+980,
+1080
+]
+]
+},
+{
+"id": "June 2016|F2 (IAL)|7",
+"paper": "June 2016",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2016JuneIALFP2-7q.webp",
+835,
+998
+]
+],
+"mi": [
+[
+"2016JuneIALFP2-7m.webp",
+1009,
+1871
+]
+]
+},
+{
+"id": "June 2017|F2 (IAL)|7",
+"paper": "June 2017",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 15,
+"note": "",
+"qi": [
+[
+"2017JuneIALFP2-7q.webp",
+835,
+774
+]
+],
+"mi": [
+[
+"2017JuneIALFP2-7m.webp",
+980,
+1733
+]
+]
+},
+{
+"id": "June 2018|F2 (IAL)|8",
+"paper": "June 2018",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2018JuneIALFP2-8q.webp",
+835,
+765
+]
+],
+"mi": [
+[
+"2018JuneIALFP2-8m.webp",
+980,
+2435
+]
+]
+},
+{
+"id": "June 2020|F2 (IAL)|7",
+"paper": "June 2020",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2020JuneIALFP2-7q.webp",
+835,
+961
+]
+],
+"mi": [
+[
+"2020JuneIALFP2-7m.webp",
+980,
+1561
+]
+]
+},
+{
+"id": "January 2021|F2 (IAL)|7",
+"paper": "January 2021",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2021JanuaryIALFP2-7q.webp",
+835,
+991
+]
+],
+"mi": [
+[
+"2021JanuaryIALFP2-7m.webp",
+980,
+1858
+]
+]
+},
+{
+"id": "June 2021|F2 (IAL)|3",
+"paper": "June 2021",
+"unit": "F2 (IAL)",
+"q": "3",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2021JuneIALFP2-3q.webp",
+835,
+345
+]
+],
+"mi": [
+[
+"2021JuneIALFP2-3m.webp",
+980,
+2083
+]
+]
+},
+{
+"id": "October 2021|F2 (IAL)|8",
+"paper": "October 2021",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 11,
+"note": "",
+"qi": [
+[
+"2021OctoberIALFP2-8q.webp",
+835,
+1041
+]
+],
+"mi": [
+[
+"2021OctoberIALFP2-8m.webp",
+980,
+1214
+]
+]
+},
+{
+"id": "January 2022|F2 (IAL)|4",
+"paper": "January 2022",
+"unit": "F2 (IAL)",
+"q": "4",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2022JanuaryIALFP2-4q.webp",
+835,
+1640
+]
+],
+"mi": [
+[
+"2022JanuaryIALFP2-4m.webp",
+980,
+1534
+]
+]
+},
+{
+"id": "June 2022|F2 (IAL)|6",
+"paper": "June 2022",
+"unit": "F2 (IAL)",
+"q": "6",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2022JuneIALFP2-6q.webp",
+905,
+824
+]
+],
+"mi": [
+[
+"2022JuneIALFP2-6m.webp",
+980,
+1769
+]
+]
+},
+{
+"id": "January 2023|F2 (IAL)|8",
+"paper": "January 2023",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2023JanuaryIALFP2-8q.webp",
+905,
+984
+]
+],
+"mi": [
+[
+"2023JanuaryIALFP2-8m.webp",
+980,
+2285
+]
+]
+},
+{
+"id": "June 2023|F2 (IAL)|8",
+"paper": "June 2023",
+"unit": "F2 (IAL)",
+"q": "8",
+"marks": 13,
+"note": "",
+"qi": [
+[
+"2023JuneIALFP2-8q.webp",
+905,
+904
+]
+],
+"mi": [
+[
+"2023JuneIALFP2-8m.webp",
+980,
+2293
+]
+]
+},
+{
+"id": "January 2024|F2 (IAL)|5",
+"paper": "January 2024",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JanuaryIALFP2-5q.webp",
+905,
+882
+]
+],
+"mi": [
+[
+"2024JanuaryIALFP2-5m.webp",
+980,
+1235
+]
+]
+},
+{
+"id": "June 2024|F2 (IAL)|10",
+"paper": "June 2024",
+"unit": "F2 (IAL)",
+"q": "10",
+"marks": 9,
+"note": "",
+"qi": [
+[
+"2024JuneIALFP2-10q.webp",
+905,
+1042
+]
+],
+"mi": [
+[
+"2024JuneIALFP2-10m.webp",
+980,
+1847
+]
+]
+},
+{
+"id": "January 2025|F2 (IAL)|5",
+"paper": "January 2025",
+"unit": "F2 (IAL)",
+"q": "5",
+"marks": 10,
+"note": "",
+"qi": [
+[
+"2025JanuaryIALFP2-5q.webp",
+905,
+854
+]
+],
+"mi": [
+[
+"2025JanuaryIALFP2-5m.webp",
+980,
+3120
+]
+]
+},
+{
+"id": "June 2025|F2 (IAL)|7",
+"paper": "June 2025",
+"unit": "F2 (IAL)",
+"q": "7",
+"marks": 8,
+"note": "",
+"qi": [
+[
+"2025JuneIALFP2-7q.webp",
+905,
+802
+]
+],
+"mi": [
+[
+"2025JuneIALFP2-7m.webp",
+980,
+1775
+]
+]
+}
+]
+}
+]
+}
+]
+}
