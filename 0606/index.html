@@ -290,7 +290,7 @@ function progress(){
   </div></main>`}
 // ------- router
 function route(){const h=location.hash.slice(1);
-  if(/^ch-[1-8]$/.test(h))return["ch",+h.slice(3)];
+  if(/^ch-[0-9]+$/.test(h)&&+h.slice(3)>=1&&+h.slice(3)<=NCH)return["ch",+h.slice(3)];
   if(h==="practice"||h==="mocks"||h==="progress")return[h];
   if(h==="mock"&&MK)return["mock"];return["home"]}
 function render(){
