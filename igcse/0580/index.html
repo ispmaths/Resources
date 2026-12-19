@@ -117,7 +117,7 @@ header.top .allm{text-decoration:none;font-weight:600;font-size:14px;padding:6px
 {
 const CH_SPEC={"1": "Types of number, multiples, factors and primes, HCF and LCM, directed numbers, powers, roots and index laws, order of operations, rounding and estimating.", "2": "Using letters for unknowns, substitution, simplifying expressions, expanding brackets and working with indices in algebra.", "3": "Angle facts on lines and parallel lines, triangles, quadrilaterals, polygons, parts of a circle and constructions.", "4": "Types of data, tallies, frequency tables, two-way tables, bar charts, pie charts, pictograms and stem-and-leaf diagrams.", "5": "Fractions and mixed numbers, operations on fractions, percentages, percentage change, reverse percentages and standard form.", "6": "Solving linear equations, factorising expressions and changing the subject of a formula.", "7": "Perimeter and area of 2D shapes, arcs and sectors, nets, and surface area and volume of prisms, cylinders, pyramids, cones and spheres.", "8": "Basic probability, relative frequency and expected outcomes, sample space diagrams, and combining independent and mutually exclusive events.", "9": "Number sequences and nth terms, rational and irrational numbers, surds, sets and Venn diagram notation.", "10": "Gradients, y = mx + c, midpoints and lengths of line segments, expanding and factorising quadratics and solving quadratic equations.", "11": "Pythagoras' theorem, similar triangles and shapes (lengths, areas and volumes) and congruence.", "12": "Mean, median, mode and range, frequency tables, estimating the mean of grouped data, quartiles and interquartile range.", "13": "Metric units and conversions, time and timetables, upper and lower bounds, conversion graphs and exchange rates.", "14": "Simultaneous equations, linear inequalities and regions, completing the square, the quadratic formula and algebraic fractions.", "15": "Scale drawings, bearings, right-angled trigonometry, the sine and cosine rules, area of a triangle and 3D trigonometry.", "16": "Scatter diagrams, correlation and lines of best fit.", "17": "Wages and earnings, simple and compound interest, profit and loss, and exponential growth and decay.", "18": "Quadratic, reciprocal, cubic and exponential graphs, solving equations graphically, gradients of curves and differentiation.", "19": "Line and rotational symmetry, symmetry of solids, and circle theorems.", "20": "Histograms with unequal class widths, cumulative frequency curves, medians, quartiles and percentiles.", "21": "Ratio, map scales, rates and speed, distance-time and speed-time graphs, and direct and inverse proportion.", "22": "Forming and solving equations from problems, rearranging formulae, function notation, composite and inverse functions.", "23": "Reflections, rotations, translations and enlargements, describing transformations, and vectors.", "24": "Tree diagrams, probability with and without replacement, Venn diagrams and conditional probability."};
 const NCH=24;
-const KEY="igcse0580rev.v1";
+const KEY="igcse0580rev.v1";const MT=k=>(M&&M.find(x=>x.key===k)||{total:100}).total;
 let P=null,M=null,CH={};                     // pack and mock data
 let S={q:{},mocks:[],set:"ext"};       // saved state
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
@@ -153,7 +153,7 @@ function card(q,opts={}){
   return `<article class="q ${r.s!=null?"done":""}" id="q-${q.set}-${q.ch||""}-${q.pos}" data-id="${esc(q.id)}">
   <div class="qh">${opts.label?`<span class="tag">${esc(opts.label)}</span>`:""}<span class="src">${esc(src)}</span>
     ${r.s!=null?`<span class="pill ok">${r.s}/${q.marks}</span>`:""}${r.f?`<span class="pill fl">Revisit</span>`:""}
-    <span class="mk">${q.marks} marks</span></div>
+    <span class="mk">${q.marks} mark${q.marks==1?"":"s"}</span></div>
   ${q.note?`<p class="note">† ${esc(q.note)}</p>`:""}
   <div class="paper">${img(q.qi,"Question: "+src)}</div>
   <div class="ms" hidden><div class="lbl">Mark scheme</div><div class="paper" data-mi='${esc(JSON.stringify(q.mi))}'></div></div>
@@ -189,7 +189,7 @@ function home(){
   return `<section class="hero"><div class="wrap">
     <h1>IGCSE Maths, chapter by chapter</h1>
     <p>Every 0580 question from the 2025 papers, sorted into the twenty-four chapters of the coursebook. Pick Core or Extended papers. Try a question, check it against the real mark scheme, then record your score so you can see where to focus.</p>
-    <div class="stats"><div><b>${t.c}</b><span>questions</span></div><div><b>${t.d}</b><span>attempted</span></div><div><b>${t.att?pct(t.got,t.att)+"%":"–"}</b><span>of marks scored</span></div><div><b>6</b><span>mock papers</span></div></div>
+    <div class="stats"><div><b>${t.c}</b><span>questions</span></div><div><b>${t.d}</b><span>attempted</span></div><div><b>${t.att?pct(t.got,t.att)+"%":"–"}</b><span>of marks scored</span></div><div><b>12</b><span>mock papers</span></div></div>
     <div style="margin-top:22px">${setSeg()}</div></div></section>
   <main><div class="wrap"><div class="grid">${Array.from({length:NCH},(_,i)=>i+1).map(n=>{const st=stats(chQs(n));
     return `<a class="ch" href="#ch-${n}"><div class="num">${n}</div><h3>${esc(title(n))}</h3><small>${st.c} questions · ${st.m} marks</small>
@@ -252,20 +252,20 @@ let MK=null; // {key, start, end, phase:'sit'|'mark', sc:{}}
 try{MK=JSON.parse(sessionStorage.getItem("igcse0580rev.mock")||"null")}catch(e){}
 const saveMK=()=>{try{sessionStorage.setItem("igcse0580rev.mock",JSON.stringify(MK))}catch(e){}};
 function mocks(){
-  return `<section class="hero"><div class="wrap"><h1>Practice mock papers</h1><p>Three Extended mocks written for practice, each with a Paper 2 (non-calculator) and a Paper 4 (calculator) in the style of the real exam: 100 marks, 2 hours each. They are not Cambridge papers. Sit one against the clock, then mark it yourself with the mark scheme.</p></div></section>
+  return `<section class="hero"><div class="wrap"><h1>Practice mock papers</h1><p>Three mocks written for practice, each with four papers in the style of the real exam. Core: Paper 1 (non-calculator) and Paper 3 (calculator), 80 marks, 1 hour 30 minutes. Extended: Paper 2 (non-calculator) and Paper 4 (calculator), 100 marks, 2 hours. They are not Cambridge papers. Sit one against the clock, then mark it yourself with the mark scheme.</p></div></section>
   <main><div class="wrap"><div class="grid">${M.map(m=>{const h=S.mocks.filter(a=>a.key===m.key);const best=h.length?Math.max(...h.map(a=>a.total)):null;
-    return `<div class="mock"><div class="big" style="font-size:30px">${m.title}</div><div>${m.sub} · ${m.total} marks · ${m.qs.length} questions · 2 hours</div>
+    return `<div class="mock"><div class="big" style="font-size:30px">${m.title}</div><div>${m.sub} · ${m.total} marks · ${m.qs.length} questions · ${m.dur}</div>
     <div style="color:var(--mut);font-size:14px">${h.length?`Best ${best}/${m.total} (${pct(best,m.total)}%) · ${h.length} attempt${h.length>1?"s":""}`:"Not attempted yet"}</div>
     <div class="row"><button class="pri" data-start="${m.key}">${MK&&MK.key===m.key?"Continue":"Start timed paper"}</button><button class="ghost" data-view="${m.key}">Mark scheme only</button></div></div>`}).join("")}</div>
-  ${S.mocks.length?`<div class="panel" style="margin-top:22px"><h3 style="margin-bottom:10px">Your mock results</h3><div class="scroll"><table class="tbl"><tr><th>Paper</th><th>Date</th><th>Score</th><th>Time used</th></tr>${S.mocks.slice().reverse().map(a=>`<tr><td>${(M.find(x=>x.key===a.key)||{title:a.key}).title}</td><td>${new Date(a.at).toLocaleDateString()}</td><td>${a.total}/100 (${pct(a.total,100)}%)</td><td>${a.mins!=null?a.mins+" min":"–"}</td></tr>`).join("")}</table></div></div>`:""}
+  ${S.mocks.length?`<div class="panel" style="margin-top:22px"><h3 style="margin-bottom:10px">Your mock results</h3><div class="scroll"><table class="tbl"><tr><th>Paper</th><th>Date</th><th>Score</th><th>Time used</th></tr>${S.mocks.slice().reverse().map(a=>`<tr><td>${(M.find(x=>x.key===a.key)||{title:a.key}).title}</td><td>${new Date(a.at).toLocaleDateString()}</td><td>${a.total}/${MT(a.key)} (${pct(a.total,MT(a.key))}%)</td><td>${a.mins!=null?a.mins+" min":"–"}</td></tr>`).join("")}</table></div></div>`:""}
   </div></main>`}
 function mockView(){
   const m=M.find(x=>x.key===MK.key),mark=MK.phase==="mark";
   const tot=Object.values(MK.sc).reduce((a,b)=>a+b,0);
   return `<div class="sticky-timer"><div class="wrap row sp"><div><b>${m.title}</b> · ${mark?"Marking":"In progress"}</div>
-    <div class="row">${mark?`<span class="timer">${tot} / ${m.total}</span><button class="pri" id="msave">Save result</button>`:`<span class="timer" id="clock">2:00:00</span><button class="pri" id="mfin">Finish and mark</button>`}<button class="ghost" id="mquit">Leave</button></div></div></div>
-  <main style="padding-top:8px"><div class="wrap">${mark?`<p style="color:var(--mut);margin-top:0">Compare your working with each mark scheme and pick the marks you earned. Then save your result.</p>`:`<p style="color:var(--mut);margin-top:0">Work on paper. You have 2 hours. ${m.sub==="Calculator"?"You may use a calculator.":"You must not use a calculator."}</p>`}
-  ${m.qs.map(q=>`<article class="q"><div class="qh"><span class="tag">Q${q.n}</span><span class="mk">${q.marks} marks</span></div><div class="paper">${img(q.qi,"Question "+q.n)}</div>
+    <div class="row">${mark?`<span class="timer">${tot} / ${m.total}</span><button class="pri" id="msave">Save result</button>`:`<span class="timer" id="clock">${m.mins===90?"1:30:00":"2:00:00"}</span><button class="pri" id="mfin">Finish and mark</button>`}<button class="ghost" id="mquit">Leave</button></div></div></div>
+  <main style="padding-top:8px"><div class="wrap">${mark?`<p style="color:var(--mut);margin-top:0">Compare your working with each mark scheme and pick the marks you earned. Then save your result.</p>`:`<p style="color:var(--mut);margin-top:0">Work on paper. You have ${m.dur}. ${m.sub==="Calculator"?"You may use a calculator.":"You must not use a calculator."}</p>`}
+  ${m.qs.map(q=>`<article class="q"><div class="qh"><span class="tag">Q${q.n}</span><span class="mk">${q.marks} mark${q.marks==1?"":"s"}</span></div><div class="paper">${img(q.qi,"Question "+q.n)}</div>
    ${mark?`<div class="ms"><div class="lbl">Mark scheme</div><div class="paper">${img(q.mi,"Mark scheme for question "+q.n)}</div></div>
    <div class="qf"><div class="chips" data-mq="${q.n}"><span>My score</span>${Array.from({length:q.marks+1},(_,i)=>`<button data-ms="${i}" class="${MK.sc[q.n]===i?"on":""}">${i}</button>`).join("")}</div></div>`:""}</article>`).join("")}
   ${mark?"":`<div class="row"><button class="pri" id="mfin2">Finish and mark</button></div>`}</div></main>`}
@@ -316,7 +316,7 @@ function render(){
     $("#bkr").onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("#bk").value.trim()))));if(!o.q)throw 0;S.q=o.q;S.mocks=o.mocks||[];save();render();toast("Progress restored")}catch(e){toast("That code didn't work. Paste the whole code.")}};
     $("#reset").onclick=e=>{if(e.target.dataset.sure){S.q={};S.mocks=[];save();render();toast("Progress cleared")}else{e.target.dataset.sure=1;e.target.textContent="Tap again to clear everything"}}}
   if(r==="mocks"){v.innerHTML=mocks();
-    v.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const k=b.dataset.start;if(!(MK&&MK.key===k))MK={key:k,start:Date.now(),end:Date.now()+120*6e4,phase:"sit",sc:{}};saveMK();location.hash="mock"});
+    v.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const k=b.dataset.start;if(!(MK&&MK.key===k))MK={key:k,start:Date.now(),end:Date.now()+(M.find(x=>x.key===k)||{mins:120}).mins*6e4,phase:"sit",sc:{}};saveMK();location.hash="mock"});
     v.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{MK={key:b.dataset.view,start:null,end:null,phase:"mark",sc:{}};saveMK();location.hash="mock"})}
   if(r==="mock"){v.innerHTML=mockView();clearInterval(clockT);if(MK.phase==="sit"){tick();clockT=setInterval(tick,1000)}
     const fin=()=>{MK.phase="mark";MK.mins=Math.round((Date.now()-MK.start)/6e4);saveMK();render();scrollTo(0,0)};
